@@ -4,7 +4,7 @@ import plotly.express as px
 import streamlit as st
 
 st.set_page_config(page_title='Chili Mili | Inventory Analytics', layout='wide')
-ROOT=Path(__file__).resolve().parent/'data'
+ROOT=Path(__file__).resolve().parent
 @st.cache_data
 def load(name):
     return pd.read_csv(ROOT/f'{name}.csv')
