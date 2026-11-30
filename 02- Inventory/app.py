@@ -4,6 +4,43 @@ import plotly.express as px
 import streamlit as st
 
 st.set_page_config(page_title='Chili Mili | Inventory Analytics', layout='wide')
+
+st.markdown("""
+<style>
+[data-testid="stMetric"] {
+    background-color: #F8F2FA;
+    border: 1px solid #E4D3EB;
+    border-left: 5px solid #702082;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(112,32,130,0.08);
+}
+
+[data-testid="stMetricValue"] {
+    color: #702082;
+    font-weight: 700;
+    font-size: 28px;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #351442;
+    font-weight: 600;
+}
+
+h1 {
+    color: #702082 !important;
+}
+
+h2, h3 {
+    color: #319B42 !important;
+}
+
+.block-container {
+    padding-top: 2.5rem;
+}
+</style>
+""", unsafe_allow_html=True)
+
 ROOT=Path(__file__).resolve().parent
 @st.cache_data
 def load(name):
