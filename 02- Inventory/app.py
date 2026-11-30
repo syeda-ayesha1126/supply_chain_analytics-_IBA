@@ -1,6 +1,17 @@
 from pathlib import Path
 import pandas as pd
 import plotly.express as px
+
+px.defaults.color_discrete_sequence = [
+    "#702082",
+    "#319B42",
+    "#E52232",
+    "#A855C7",
+    "#83C341",
+    "#F07885",
+    "#351442"
+]
+
 import streamlit as st
 
 st.set_page_config(page_title='Chili Mili | Inventory Analytics', layout='wide')
