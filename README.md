@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Candyland Supply Chain Analytics - Chilli Mili, Ismail Industries Limited, IBA Karachi, Fall 2026" width="100%">
+  <img src="assets/supply_chain_banner.png" alt="Candyland Supply Chain Analytics - Chilli Mili, Ismail Industries Limited, IBA Karachi, Fall 2026" width="100%">
 </p>
 
 # Supply Chain Analytics: Chilli Mili (Candyland)
