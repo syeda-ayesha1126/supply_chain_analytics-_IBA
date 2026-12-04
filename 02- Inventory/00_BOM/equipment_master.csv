@@ -1,0 +1,11 @@
+equipment_id,equipment_category,provenance_tag
+EQ-001,Weighing system,INFERRED; actual installation unknown
+EQ-002,Mixer/cooker,INFERRED; actual installation unknown
+EQ-003,Dosing system,INFERRED; actual installation unknown
+EQ-004,Depositor/moulds,INFERRED; actual installation unknown
+EQ-005,Cooling system,INFERRED; actual installation unknown
+EQ-006,Demoulding system,INFERRED; actual installation unknown
+EQ-007,Form-fill-seal,INFERRED; actual installation unknown
+EQ-008,Checkweigher/metal detector,INFERRED; actual installation unknown
+EQ-009,Carton sealer,INFERRED; actual installation unknown
+EQ-010,Batch coder,INFERRED; actual installation unknown
