@@ -1,0 +1,18 @@
+supplier,material,category,promised_lead_time,lead_low,lead_high,provenance,historical_lead_time,lead_time_variability
+CAT-RM-001,RM-001,Glucose syrup supplier category,5.00000000,3,7,ASSUMED,5.51282051,1.86382925
+CAT-RM-002,RM-002,Sugar supplier category,5.00000000,3,7,ASSUMED,5.25000000,1.68194749
+CAT-RM-003,RM-003,Halal gelatin supplier category,32.50000000,20,45,ASSUMED,30.91666667,7.64428464
+CAT-RM-004,RM-004,Corn starch supplier category,6.50000000,3,10,ASSUMED,5.72500000,2.25306060
+CAT-RM-006,RM-006,Citric acid supplier category,20.00000000,10,30,ASSUMED,20.45454545,5.06682615
+CAT-RM-007,RM-007,Lactic acid supplier category,20.00000000,10,30,ASSUMED,17.00000000,6.16441400
+CAT-RM-008,RM-008,Fumaric acid supplier category,20.00000000,10,30,ASSUMED,23.50000000,8.34665602
+CAT-RM-009,RM-009,Red chilli powder supplier category,7.50000000,5,10,ASSUMED,7.25000000,1.73205081
+CAT-RM-010,RM-010,Tamarind flavour supplier category,20.00000000,10,30,ASSUMED,21.40000000,7.02926215
+CAT-RM-011,RM-011,Food colour blend supplier category,22.50000000,15,30,ASSUMED,24.35000000,4.53379126
+CAT-RM-012,RM-012,Vegetable fat supplier category,5.00000000,3,7,ASSUMED,4.25000000,1.16496475
+CAT-RM-013,RM-013,Ascorbic acid supplier category,22.50000000,15,30,ASSUMED,24.00000000,5.27157222
+CAT-PKG-001,PKG-001,Printed film supplier category,11.00000000,7,15,ASSUMED,10.81250000,3.25000000
+CAT-PKG-002,PKG-002,Display box supplier category,7.50000000,5,10,ASSUMED,7.66257669,1.74702873
+CAT-PKG-003,PKG-003,Shipping carton supplier category,5.00000000,3,7,ASSUMED,5.40845070,2.27770226
+CAT-PKG-004,PKG-004,Tape supplier category,3.50000000,2,5,ASSUMED,3.80000000,1.39841180
+CAT-PKG-005,PKG-005,Shipping label supplier category,3.50000000,2,5,ASSUMED,5.30769231,3.09258833

@@ -1,0 +1,21 @@
+check,status,detail
+Demand unique daily keys,PASS,26208
+Inventory unique daily keys,PASS,26208
+Fact unique daily keys,PASS,26208
+Minimum observations,PASS,26208
+Minimum time span,PASS,2023-07-03 to 2026-06-28
+Daily key agreement,PASS,
+Policy key uniqueness,PASS,
+Policy foreign keys,PASS,
+Location foreign keys,PASS,
+Demand balance,PASS,
+Stock balance,PASS,
+Nonnegative stock,PASS,
+Inventory position,PASS,
+Day-to-day stock continuity,PASS,
+Order ID uniqueness,PASS,
+Completed order lead times,PASS,
+Open order missingness,PASS,5
+Inventory valuation (half-paisa tolerance),PASS,9.147002128884196e-05
+Production plan bounds,PASS,
+Stockout flag consistency,PASS,

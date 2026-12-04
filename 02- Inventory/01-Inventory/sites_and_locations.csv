@@ -1,0 +1,8 @@
+location,site_type,region,bin,storage_type,provenance
+HUB,plant,HUB,RM/FG,ambient,ASSUMED
+KHI,regional DC,KHI,FG,ambient,ASSUMED
+LHR,regional DC,LHR,FG,ambient,ASSUMED
+ISB,regional DC,ISB,FG,ambient,ASSUMED
+FSD,regional DC,FSD,FG,ambient,ASSUMED
+MUX,regional DC,MUX,FG,ambient,ASSUMED
+PEW,regional DC,PEW,FG,ambient,ASSUMED
