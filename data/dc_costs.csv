@@ -1,7 +1,0 @@
-dc_id,fixed_monthly_pkr,handling_pkr_per_unit,storage_capacity_pouches,throughput_capacity_month,opening_decision_asis,holding_pkr_per_unit_year,provenance
-KHI,25000,0.12,49845.0,199380.0,1,1.553353,fixed/handling ASSUMED (allocated avoidable 3PL cost); storage DERIVED from M2; holding DERIVED from M2
-LHR,22000,0.12,35825.0,143300.0,1,1.553353,fixed/handling ASSUMED (allocated avoidable 3PL cost); storage DERIVED from M2; holding DERIVED from M2
-ISB,18000,0.13,20250.0,81000.0,1,1.553353,fixed/handling ASSUMED (allocated avoidable 3PL cost); storage DERIVED from M2; holding DERIVED from M2
-FSD,18000,0.12,18695.0,74780.0,1,1.553353,fixed/handling ASSUMED (allocated avoidable 3PL cost); storage DERIVED from M2; holding DERIVED from M2
-MUX,18000,0.12,17135.0,68540.0,1,1.553353,fixed/handling ASSUMED (allocated avoidable 3PL cost); storage DERIVED from M2; holding DERIVED from M2
-PEW,18000,0.13,14020.0,56080.0,1,1.553353,fixed/handling ASSUMED (allocated avoidable 3PL cost); storage DERIVED from M2; holding DERIVED from M2
