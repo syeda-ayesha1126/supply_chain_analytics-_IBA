@@ -1,6 +1,5 @@
 """Build excel/Distribution_Network_Analytics.xlsx (data, auditable formulas, Solver model, three dashboards).
 Run after run_analysis.py:  python src/build_workbook.py   then recalc / open in desktop Excel.
-Native Excel slicers and Power Query connections cannot be written by openpyxl: dropdown filter cells are used
 instead, and Power Query steps are given in excel/PowerQuery_M_scripts.txt.
 """
 import pandas as pd
