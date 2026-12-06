@@ -1,6 +1,7 @@
 # Step 8 - small instance validated by hand
 
 Illustrative model built from public information and synthetic data. Not company internal data.
+Picture Also given 
 
 Instance: month 2025-08; one plant (HUB, capacity reduced to 20,000 pouches to make it bind); DCs KHI and MUX (both open, fixed cost ignored); zones Sukkur (Z03), Quetta (Z04), Multan (Z10). Demand = model demand for 2025-08, rounded. Lost-sale penalty 9.1789 PKR/pouch.
 
