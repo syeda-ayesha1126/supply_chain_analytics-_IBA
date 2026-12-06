@@ -1,0 +1,323 @@
+table,grain,field,inferred_storage_type,unit_hint,null_count,field_label,missingness_rule
+00_BOM/Requirements_1000.csv,see table keys,id,object,see field / dimensionless,0,id,Review missing values; do not replace blindly
+00_BOM/Requirements_1000.csv,see table keys,name,object,see field / dimensionless,0,name,Review missing values; do not replace blindly
+00_BOM/Requirements_1000.csv,see table keys,uom,object,see field / dimensionless,0,uom,Review missing values; do not replace blindly
+00_BOM/Requirements_1000.csv,see table keys,net_standard,float64,see field / dimensionless,0,net standard,Review missing values; do not replace blindly
+00_BOM/Requirements_1000.csv,see table keys,low_gross,float64,see field / dimensionless,0,low gross,Review missing values; do not replace blindly
+00_BOM/Requirements_1000.csv,see table keys,base_gross,float64,see field / dimensionless,0,base gross,Review missing values; do not replace blindly
+00_BOM/Requirements_1000.csv,see table keys,high_gross,float64,see field / dimensionless,0,high gross,Review missing values; do not replace blindly
+00_BOM/Requirements_1000.csv,see table keys,synthetic_unit_cost_PKR,float64,PKR,0,synthetic unit cost PKR,Review missing values; do not replace blindly
+00_BOM/bom_header.csv,"bom_id, version",bom_id,object,see field / dimensionless,0,bom id,Review missing values; do not replace blindly
+00_BOM/bom_header.csv,"bom_id, version",version,float64,see field / dimensionless,0,version,Review missing values; do not replace blindly
+00_BOM/bom_header.csv,"bom_id, version",effective_from,object,see field / dimensionless,0,effective from,Review missing values; do not replace blindly
+00_BOM/bom_header.csv,"bom_id, version",parent_sku,object,see field / dimensionless,0,parent sku,Review missing values; do not replace blindly
+00_BOM/bom_header.csv,"bom_id, version",output_qty,int64,see field / dimensionless,0,output qty,Review missing values; do not replace blindly
+00_BOM/bom_header.csv,"bom_id, version",output_uom,object,see field / dimensionless,0,output uom,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",bom_id,object,see field / dimensionless,0,bom id,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",version,float64,see field / dimensionless,0,version,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",effective_from,object,see field / dimensionless,0,effective from,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",parent_sku,object,see field / dimensionless,0,parent sku,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",component_id,object,see field / dimensionless,0,component id,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",component_name,object,see field / dimensionless,0,component name,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",level,int64,see field / dimensionless,0,level,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",component_type,object,see field / dimensionless,0,component type,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",quantity_per_parent,float64,SKU UOM,0,quantity per parent,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",parent_output_uom,object,see field / dimensionless,0,parent output uom,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",component_uom,object,see field / dimensionless,0,component uom,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",conversion_factor,int64,see field / dimensionless,0,conversion factor,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",gross_usage,float64,SKU UOM,0,gross usage,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",scrap_yield_percent,float64,see field / dimensionless,0,scrap yield percent,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",net_requirement,float64,SKU UOM,0,net requirement,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",sourcing_type,object,see field / dimensionless,0,sourcing type,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",lead_time_days,int64,days,0,lead time days,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",unit_cost_PKR,float64,PKR,0,unit cost PKR,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",MOQ,float64,see field / dimensionless,3,MOQ,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",criticality,object,see field / dimensionless,0,criticality,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",provenance_tag,object,see field / dimensionless,0,provenance tag,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",source_or_assumption,object,see field / dimensionless,0,source or assumption,Review missing values; do not replace blindly
+00_BOM/bom_lines.csv,"parent_sku, component_id, version",low_base_high_range,object,see field / dimensionless,0,low base high range,Review missing values; do not replace blindly
+00_BOM/equipment_master.csv,equipment_id,equipment_id,object,see field / dimensionless,0,equipment id,Review missing values; do not replace blindly
+00_BOM/equipment_master.csv,equipment_id,equipment_category,object,see field / dimensionless,0,equipment category,Review missing values; do not replace blindly
+00_BOM/equipment_master.csv,equipment_id,provenance_tag,object,see field / dimensionless,0,provenance tag,Review missing values; do not replace blindly
+00_BOM/equipment_material_links.csv,"equipment_id, material_id",equipment_id,object,see field / dimensionless,0,equipment id,Review missing values; do not replace blindly
+00_BOM/equipment_material_links.csv,"equipment_id, material_id",material_id,object,see field / dimensionless,0,material id,Review missing values; do not replace blindly
+00_BOM/equipment_material_links.csv,"equipment_id, material_id",link_type,object,see field / dimensionless,0,link type,Review missing values; do not replace blindly
+00_BOM/equipment_material_links.csv,"equipment_id, material_id",quantity,float64,SKU UOM,10,quantity,Review missing values; do not replace blindly
+00_BOM/equipment_material_links.csv,"equipment_id, material_id",uom,object,see field / dimensionless,0,uom,Review missing values; do not replace blindly
+00_BOM/equipment_material_links.csv,"equipment_id, material_id",basis,object,see field / dimensionless,0,basis,Review missing values; do not replace blindly
+00_BOM/material_master.csv,material_id,material_id,object,see field / dimensionless,0,material id,Review missing values; do not replace blindly
+00_BOM/material_master.csv,material_id,name,object,see field / dimensionless,0,name,Review missing values; do not replace blindly
+00_BOM/material_master.csv,material_id,type,object,see field / dimensionless,0,type,Review missing values; do not replace blindly
+00_BOM/material_master.csv,material_id,base_uom,object,see field / dimensionless,0,base uom,Review missing values; do not replace blindly
+00_BOM/material_master.csv,material_id,unit_cost_PKR,float64,PKR,16,unit cost PKR,Review missing values; do not replace blindly
+00_BOM/material_master.csv,material_id,MOQ,float64,see field / dimensionless,16,MOQ,Review missing values; do not replace blindly
+00_BOM/material_master.csv,material_id,lead_low_days,int64,days,0,lead low days,Review missing values; do not replace blindly
+00_BOM/material_master.csv,material_id,lead_high_days,int64,days,0,lead high days,Review missing values; do not replace blindly
+00_BOM/material_master.csv,material_id,sourcing,object,see field / dimensionless,0,sourcing,Review missing values; do not replace blindly
+00_BOM/material_master.csv,material_id,provenance_tag,object,see field / dimensionless,0,provenance tag,Review missing values; do not replace blindly
+00_BOM/product_master.csv,sku,sku,object,see field / dimensionless,0,sku,Review missing values; do not replace blindly
+00_BOM/product_master.csv,sku,name,object,see field / dimensionless,0,name,Review missing values; do not replace blindly
+00_BOM/product_master.csv,sku,uom,object,see field / dimensionless,0,uom,Review missing values; do not replace blindly
+00_BOM/product_master.csv,sku,packs_per_full_unit,float64,see field / dimensionless,1,packs per full unit,Review missing values; do not replace blindly
+00_BOM/routing_process.csv,operation_id,operation_id,object,see field / dimensionless,0,operation id,Review missing values; do not replace blindly
+00_BOM/routing_process.csv,operation_id,sku,object,see field / dimensionless,0,sku,Review missing values; do not replace blindly
+00_BOM/routing_process.csv,operation_id,operation,object,see field / dimensionless,0,operation,Review missing values; do not replace blindly
+00_BOM/routing_process.csv,operation_id,equipment_id,object,see field / dimensionless,2,equipment id,Review missing values; do not replace blindly
+00_BOM/routing_process.csv,operation_id,provenance_tag,object,see field / dimensionless,0,provenance tag,Review missing values; do not replace blindly
+00_BOM/supplier_category_map.csv,material_id,material_id,object,see field / dimensionless,0,material id,Review missing values; do not replace blindly
+00_BOM/supplier_category_map.csv,material_id,supplier_category,object,see field / dimensionless,0,supplier category,Review missing values; do not replace blindly
+00_BOM/supplier_category_map.csv,material_id,origin,object,see field / dimensionless,0,origin,Review missing values; do not replace blindly
+00_BOM/supplier_category_map.csv,material_id,lead_low_days,int64,days,0,lead low days,Review missing values; do not replace blindly
+00_BOM/supplier_category_map.csv,material_id,lead_high_days,int64,days,0,lead high days,Review missing values; do not replace blindly
+00_BOM/supplier_category_map.csv,material_id,MOQ,float64,see field / dimensionless,16,MOQ,Review missing values; do not replace blindly
+00_BOM/supplier_category_map.csv,material_id,MOQ_uom,object,see field / dimensionless,0,MOQ uom,Review missing values; do not replace blindly
+01_Inventory/costs_and_policy.csv,"sku, location",sku,object,see field / dimensionless,0,sku,Review missing values; do not replace blindly
+01_Inventory/costs_and_policy.csv,"sku, location",location,object,see field / dimensionless,0,location,Review missing values; do not replace blindly
+01_Inventory/costs_and_policy.csv,"sku, location",uom,object,see field / dimensionless,0,uom,Review missing values; do not replace blindly
+01_Inventory/costs_and_policy.csv,"sku, location",unit_value_PKR,float64,PKR,0,unit value PKR,Review missing values; do not replace blindly
+01_Inventory/costs_and_policy.csv,"sku, location",order_cost_PKR,int64,PKR,0,order cost PKR,Review missing values; do not replace blindly
+01_Inventory/costs_and_policy.csv,"sku, location",annual_holding_cost_rate,float64,see field / dimensionless,0,annual holding cost rate,Review missing values; do not replace blindly
+01_Inventory/costs_and_policy.csv,"sku, location",storage_cost_per_unit_year,int64,PKR,0,storage cost per unit year,Review missing values; do not replace blindly
+01_Inventory/costs_and_policy.csv,"sku, location",shortage_cost_per_unit,float64,PKR,0,shortage cost per unit,Review missing values; do not replace blindly
+01_Inventory/costs_and_policy.csv,"sku, location",MOQ,float64,see field / dimensionless,0,MOQ,Review missing values; do not replace blindly
+01_Inventory/costs_and_policy.csv,"sku, location",lot_size,float64,see field / dimensionless,0,lot size,Review missing values; do not replace blindly
+01_Inventory/costs_and_policy.csv,"sku, location",current_ROP,float64,see field / dimensionless,0,current ROP,Review missing values; do not replace blindly
+01_Inventory/costs_and_policy.csv,"sku, location",current_review_policy,object,see field / dimensionless,0,current review policy,Review missing values; do not replace blindly
+01_Inventory/costs_and_policy.csv,"sku, location",capacity,float64,see field / dimensionless,0,capacity,Review missing values; do not replace blindly
+01_Inventory/costs_and_policy.csv,"sku, location",lead_low,int64,see field / dimensionless,0,lead low,Review missing values; do not replace blindly
+01_Inventory/costs_and_policy.csv,"sku, location",lead_high,int64,see field / dimensionless,0,lead high,Review missing values; do not replace blindly
+01_Inventory/costs_and_policy.csv,"sku, location",provenance,object,see field / dimensionless,0,provenance,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",date,object,see field / dimensionless,0,date,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",sku,object,see field / dimensionless,0,sku,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",location,object,see field / dimensionless,0,location,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",gross_demand,float64,SKU UOM,0,gross demand,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",fulfilled_demand,float64,SKU UOM,0,fulfilled demand,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",lost_sales,float64,see field / dimensionless,0,lost sales,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",returns,int64,see field / dimensionless,0,returns,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",promotion,int64,see field / dimensionless,0,promotion,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",seasonality,int64,see field / dimensionless,0,seasonality,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",stockout_flag,int64,see field / dimensionless,0,stockout flag,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",m1_reference_units,float64,see field / dimensionless,19656,m1 reference units,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",week_start,object,see field / dimensionless,0,week start,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",bom_version,float64,see field / dimensionless,0,bom version,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",provenance,object,see field / dimensionless,0,provenance,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",opening_stock,float64,SKU UOM,0,opening stock,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",receipts,float64,SKU UOM,0,receipts,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",issues,float64,SKU UOM,0,issues,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",adjustments,int64,see field / dimensionless,0,adjustments,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",closing_stock,float64,SKU UOM,0,closing stock,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",inventory_position,float64,see field / dimensionless,0,inventory position,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",allocated_stock,int64,SKU UOM,0,allocated stock,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",on_order,float64,see field / dimensionless,0,on order,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",backorders,int64,see field / dimensionless,0,backorders,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",uom,object,see field / dimensionless,0,uom,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",unit_value_PKR,float64,PKR,0,unit value PKR,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",order_cost_PKR,int64,PKR,0,order cost PKR,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",annual_holding_cost_rate,float64,see field / dimensionless,0,annual holding cost rate,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",storage_cost_per_unit_year,int64,PKR,0,storage cost per unit year,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",shortage_cost_per_unit,float64,PKR,0,shortage cost per unit,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",MOQ,float64,see field / dimensionless,0,MOQ,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",lot_size,float64,see field / dimensionless,0,lot size,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",current_ROP,float64,see field / dimensionless,0,current ROP,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",current_review_policy,object,see field / dimensionless,0,current review policy,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",capacity,float64,see field / dimensionless,0,capacity,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",lead_low,int64,see field / dimensionless,0,lead low,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",lead_high,int64,see field / dimensionless,0,lead high,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",provenance_policy,object,see field / dimensionless,0,provenance policy,Review missing values; do not replace blindly
+01_Inventory/dashboard_fact.csv,"date, sku, location",inventory_value_PKR,float64,PKR,0,inventory value PKR,Review missing values; do not replace blindly
+01_Inventory/demand_daily.csv,"date, sku, location",date,object,see field / dimensionless,0,date,Review missing values; do not replace blindly
+01_Inventory/demand_daily.csv,"date, sku, location",sku,object,see field / dimensionless,0,sku,Review missing values; do not replace blindly
+01_Inventory/demand_daily.csv,"date, sku, location",location,object,see field / dimensionless,0,location,Review missing values; do not replace blindly
+01_Inventory/demand_daily.csv,"date, sku, location",gross_demand,float64,SKU UOM,0,gross demand,Review missing values; do not replace blindly
+01_Inventory/demand_daily.csv,"date, sku, location",fulfilled_demand,float64,SKU UOM,0,fulfilled demand,Review missing values; do not replace blindly
+01_Inventory/demand_daily.csv,"date, sku, location",lost_sales,float64,see field / dimensionless,0,lost sales,Review missing values; do not replace blindly
+01_Inventory/demand_daily.csv,"date, sku, location",returns,int64,see field / dimensionless,0,returns,Review missing values; do not replace blindly
+01_Inventory/demand_daily.csv,"date, sku, location",promotion,int64,see field / dimensionless,0,promotion,Review missing values; do not replace blindly
+01_Inventory/demand_daily.csv,"date, sku, location",seasonality,int64,see field / dimensionless,0,seasonality,Review missing values; do not replace blindly
+01_Inventory/demand_daily.csv,"date, sku, location",stockout_flag,int64,see field / dimensionless,0,stockout flag,Review missing values; do not replace blindly
+01_Inventory/demand_daily.csv,"date, sku, location",m1_reference_units,float64,see field / dimensionless,19656,m1 reference units,Review missing values; do not replace blindly
+01_Inventory/demand_daily.csv,"date, sku, location",week_start,object,see field / dimensionless,0,week start,Review missing values; do not replace blindly
+01_Inventory/demand_daily.csv,"date, sku, location",bom_version,float64,see field / dimensionless,0,bom version,Review missing values; do not replace blindly
+01_Inventory/demand_daily.csv,"date, sku, location",provenance,object,see field / dimensionless,0,provenance,Review missing values; do not replace blindly
+01_Inventory/exceptions.csv,"date, sku, location, exception_type (event grain)",date,object,see field / dimensionless,0,date,Review missing values; do not replace blindly
+01_Inventory/exceptions.csv,"date, sku, location, exception_type (event grain)",sku,object,see field / dimensionless,0,sku,Review missing values; do not replace blindly
+01_Inventory/exceptions.csv,"date, sku, location, exception_type (event grain)",location,object,see field / dimensionless,0,location,Review missing values; do not replace blindly
+01_Inventory/exceptions.csv,"date, sku, location, exception_type (event grain)",exception_type,object,see field / dimensionless,0,exception type,Review missing values; do not replace blindly
+01_Inventory/exceptions.csv,"date, sku, location, exception_type (event grain)",quantity,float64,SKU UOM,0,quantity,Review missing values; do not replace blindly
+01_Inventory/exceptions.csv,"date, sku, location, exception_type (event grain)",provenance,object,see field / dimensionless,0,provenance,Review missing values; do not replace blindly
+01_Inventory/inventory_daily.csv,"date, sku, location",date,object,see field / dimensionless,0,date,Review missing values; do not replace blindly
+01_Inventory/inventory_daily.csv,"date, sku, location",sku,object,see field / dimensionless,0,sku,Review missing values; do not replace blindly
+01_Inventory/inventory_daily.csv,"date, sku, location",location,object,see field / dimensionless,0,location,Review missing values; do not replace blindly
+01_Inventory/inventory_daily.csv,"date, sku, location",opening_stock,float64,SKU UOM,0,opening stock,Review missing values; do not replace blindly
+01_Inventory/inventory_daily.csv,"date, sku, location",receipts,float64,SKU UOM,0,receipts,Review missing values; do not replace blindly
+01_Inventory/inventory_daily.csv,"date, sku, location",issues,float64,SKU UOM,0,issues,Review missing values; do not replace blindly
+01_Inventory/inventory_daily.csv,"date, sku, location",adjustments,int64,see field / dimensionless,0,adjustments,Review missing values; do not replace blindly
+01_Inventory/inventory_daily.csv,"date, sku, location",closing_stock,float64,SKU UOM,0,closing stock,Review missing values; do not replace blindly
+01_Inventory/inventory_daily.csv,"date, sku, location",inventory_position,float64,see field / dimensionless,0,inventory position,Review missing values; do not replace blindly
+01_Inventory/inventory_daily.csv,"date, sku, location",allocated_stock,int64,SKU UOM,0,allocated stock,Review missing values; do not replace blindly
+01_Inventory/inventory_daily.csv,"date, sku, location",on_order,float64,see field / dimensionless,0,on order,Review missing values; do not replace blindly
+01_Inventory/inventory_daily.csv,"date, sku, location",backorders,int64,see field / dimensionless,0,backorders,Review missing values; do not replace blindly
+01_Inventory/inventory_daily.csv,"date, sku, location",bom_version,float64,see field / dimensionless,0,bom version,Review missing values; do not replace blindly
+01_Inventory/inventory_daily.csv,"date, sku, location",provenance,object,see field / dimensionless,0,provenance,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",bom_id,object,see field / dimensionless,0,bom id,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",version,float64,see field / dimensionless,0,version,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",effective_from,object,see field / dimensionless,0,effective from,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",parent_sku,object,see field / dimensionless,0,parent sku,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",component_id,object,see field / dimensionless,0,component id,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",component_name,object,see field / dimensionless,0,component name,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",level,int64,see field / dimensionless,0,level,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",component_type,object,see field / dimensionless,0,component type,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",quantity_per_parent,float64,SKU UOM,0,quantity per parent,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",parent_output_uom,object,see field / dimensionless,0,parent output uom,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",component_uom,object,see field / dimensionless,0,component uom,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",conversion_factor,int64,see field / dimensionless,0,conversion factor,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",gross_usage,float64,SKU UOM,0,gross usage,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",scrap_yield_percent,float64,see field / dimensionless,0,scrap yield percent,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",net_requirement,float64,SKU UOM,0,net requirement,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",sourcing_type,object,see field / dimensionless,0,sourcing type,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",lead_time_days,int64,days,0,lead time days,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",unit_cost_PKR,float64,PKR,0,unit cost PKR,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",MOQ,float64,see field / dimensionless,3,MOQ,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",criticality,object,see field / dimensionless,0,criticality,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",provenance_tag,object,see field / dimensionless,0,provenance tag,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",source_or_assumption,object,see field / dimensionless,0,source or assumption,Review missing values; do not replace blindly
+01_Inventory/product_and_bom.csv,"parent_sku, component_id, version",low_base_high_range,object,see field / dimensionless,0,low base high range,Review missing values; do not replace blindly
+01_Inventory/production_daily.csv,"date, sku, location",date,object,see field / dimensionless,0,date,Review missing values; do not replace blindly
+01_Inventory/production_daily.csv,"date, sku, location",sku,object,see field / dimensionless,0,sku,Review missing values; do not replace blindly
+01_Inventory/production_daily.csv,"date, sku, location",location,object,see field / dimensionless,0,location,Review missing values; do not replace blindly
+01_Inventory/production_daily.csv,"date, sku, location",planned_packs,int64,see field / dimensionless,0,planned packs,Review missing values; do not replace blindly
+01_Inventory/production_daily.csv,"date, sku, location",completed_packs,int64,see field / dimensionless,0,completed packs,Review missing values; do not replace blindly
+01_Inventory/production_daily.csv,"date, sku, location",process_water_kg,float64,see field / dimensionless,0,process water kg,Review missing values; do not replace blindly
+01_Inventory/production_daily.csv,"date, sku, location",bom_version,float64,see field / dimensionless,0,bom version,Review missing values; do not replace blindly
+01_Inventory/production_daily.csv,"date, sku, location",provenance,object,see field / dimensionless,0,provenance,Review missing values; do not replace blindly
+01_Inventory/replenishment_orders.csv,order_id,order_id,object,see field / dimensionless,0,order id,Review missing values; do not replace blindly
+01_Inventory/replenishment_orders.csv,order_id,sku,object,see field / dimensionless,0,sku,Review missing values; do not replace blindly
+01_Inventory/replenishment_orders.csv,order_id,location,object,see field / dimensionless,0,location,Review missing values; do not replace blindly
+01_Inventory/replenishment_orders.csv,order_id,supplier,object,see field / dimensionless,0,supplier,Review missing values; do not replace blindly
+01_Inventory/replenishment_orders.csv,order_id,order_date,object,see field / dimensionless,0,order date,Review missing values; do not replace blindly
+01_Inventory/replenishment_orders.csv,order_id,approval_date,object,see field / dimensionless,0,approval date,Review missing values; do not replace blindly
+01_Inventory/replenishment_orders.csv,order_id,ordered_quantity,float64,SKU UOM,0,ordered quantity,Review missing values; do not replace blindly
+01_Inventory/replenishment_orders.csv,order_id,expected_date,object,see field / dimensionless,0,expected date,Review missing values; do not replace blindly
+01_Inventory/replenishment_orders.csv,order_id,actual_receipt_date,object,see field / dimensionless,5,actual receipt date,Open receipt dates/lead times intentionally blank
+01_Inventory/replenishment_orders.csv,order_id,received_quantity,float64,SKU UOM,0,received quantity,Review missing values; do not replace blindly
+01_Inventory/replenishment_orders.csv,order_id,lead_time_days,float64,days,5,lead time days,Review missing values; do not replace blindly
+01_Inventory/replenishment_orders.csv,order_id,partial_delivery,int64,see field / dimensionless,0,partial delivery,Review missing values; do not replace blindly
+01_Inventory/replenishment_orders.csv,order_id,requested_quantity,float64,SKU UOM,0,requested quantity,Review missing values; do not replace blindly
+01_Inventory/replenishment_orders.csv,order_id,bom_version,float64,see field / dimensionless,0,bom version,Review missing values; do not replace blindly
+01_Inventory/replenishment_orders.csv,order_id,provenance,object,see field / dimensionless,0,provenance,Review missing values; do not replace blindly
+01_Inventory/replenishment_orders.csv,order_id,actual_lead_time_days,float64,days,5,actual lead time days,Open receipt dates/lead times intentionally blank
+01_Inventory/sites_and_locations.csv,location,location,object,see field / dimensionless,0,location,Review missing values; do not replace blindly
+01_Inventory/sites_and_locations.csv,location,site_type,object,see field / dimensionless,0,site type,Review missing values; do not replace blindly
+01_Inventory/sites_and_locations.csv,location,region,object,see field / dimensionless,0,region,Review missing values; do not replace blindly
+01_Inventory/sites_and_locations.csv,location,bin,object,see field / dimensionless,0,bin,Review missing values; do not replace blindly
+01_Inventory/sites_and_locations.csv,location,storage_type,object,see field / dimensionless,0,storage type,Review missing values; do not replace blindly
+01_Inventory/sites_and_locations.csv,location,provenance,object,see field / dimensionless,0,provenance,Review missing values; do not replace blindly
+01_Inventory/suppliers_and_lead_times.csv,"supplier, material",supplier,object,see field / dimensionless,0,supplier,Review missing values; do not replace blindly
+01_Inventory/suppliers_and_lead_times.csv,"supplier, material",material,object,see field / dimensionless,0,material,Review missing values; do not replace blindly
+01_Inventory/suppliers_and_lead_times.csv,"supplier, material",category,object,see field / dimensionless,0,category,Review missing values; do not replace blindly
+01_Inventory/suppliers_and_lead_times.csv,"supplier, material",promised_lead_time,float64,days,0,promised lead time,Review missing values; do not replace blindly
+01_Inventory/suppliers_and_lead_times.csv,"supplier, material",lead_low,int64,see field / dimensionless,0,lead low,Review missing values; do not replace blindly
+01_Inventory/suppliers_and_lead_times.csv,"supplier, material",lead_high,int64,see field / dimensionless,0,lead high,Review missing values; do not replace blindly
+01_Inventory/suppliers_and_lead_times.csv,"supplier, material",provenance,object,see field / dimensionless,0,provenance,Review missing values; do not replace blindly
+01_Inventory/suppliers_and_lead_times.csv,"supplier, material",historical_lead_time,float64,days,0,historical lead time,Review missing values; do not replace blindly
+01_Inventory/suppliers_and_lead_times.csv,"supplier, material",lead_time_variability,float64,days,0,lead time variability,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,SKU,object,see field / dimensionless,0,SKU,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Location,object,see field / dimensionless,0,Location,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,UOM,object,see field / dimensionless,0,UOM,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Days,int64,days,0,Days,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Mean demand,float64,SKU UOM,0,Mean demand,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Demand SD,float64,SKU UOM,0,Demand SD,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Completed orders,int64,see field / dimensionless,0,Completed orders,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Mean lead days,float64,days,0,Mean lead days,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Lead SD,float64,see field / dimensionless,0,Lead SD,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Z,float64,see field / dimensionless,0,Z,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Unit PKR,float64,PKR,0,Unit PKR,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Order PKR,float64,PKR,0,Order PKR,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Holding PKR/year,float64,PKR,0,Holding PKR/year,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,MOQ,float64,see field / dimensionless,0,MOQ,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Lot multiple,float64,see field / dimensionless,0,Lot multiple,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Capacity,float64,see field / dimensionless,0,Capacity,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Current ROP,float64,see field / dimensionless,0,Current ROP,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Avg stock,float64,SKU UOM,0,Avg stock,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Last stock,float64,SKU UOM,0,Last stock,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Last position,float64,see field / dimensionless,0,Last position,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Gross demand,float64,SKU UOM,0,Gross demand,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Fulfilled,float64,see field / dimensionless,0,Fulfilled,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Issues,float64,SKU UOM,0,Issues,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Stockout days,int64,days,0,Stockout days,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Safety stock,float64,SKU UOM,0,Safety stock,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Calculated ROP,float64,see field / dimensionless,0,Calculated ROP,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,EOQ,float64,see field / dimensionless,0,EOQ,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Lot adjusted EOQ,float64,see field / dimensionless,0,Lot adjusted EOQ,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Fill rate,float64,see field / dimensionless,0,Fill rate,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Annual turns,float64,see field / dimensionless,0,Annual turns,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Days supply,float64,days,0,Days supply,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Annual demand value,float64,see field / dimensionless,0,Annual demand value,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,CV,float64,see field / dimensionless,0,CV,Review missing values; do not replace blindly
+02_Analytics/inventory_metrics.csv,see table keys,Closing value PKR,float64,PKR,0,Closing value PKR,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,SKU,object,see field / dimensionless,0,SKU,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Location,object,see field / dimensionless,0,Location,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,UOM,object,see field / dimensionless,0,UOM,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Days,int64,days,0,Days,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Mean demand,float64,SKU UOM,0,Mean demand,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Demand SD,float64,SKU UOM,0,Demand SD,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Completed orders,int64,see field / dimensionless,0,Completed orders,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Mean lead days,float64,days,0,Mean lead days,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Lead SD,float64,see field / dimensionless,0,Lead SD,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Z,float64,see field / dimensionless,0,Z,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Unit PKR,float64,PKR,0,Unit PKR,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Order PKR,float64,PKR,0,Order PKR,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Holding PKR/year,float64,PKR,0,Holding PKR/year,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,MOQ,float64,see field / dimensionless,0,MOQ,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Lot multiple,float64,see field / dimensionless,0,Lot multiple,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Capacity,float64,see field / dimensionless,0,Capacity,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Current ROP,float64,see field / dimensionless,0,Current ROP,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Avg stock,float64,SKU UOM,0,Avg stock,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Last stock,float64,SKU UOM,0,Last stock,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Last position,float64,see field / dimensionless,0,Last position,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Gross demand,float64,SKU UOM,0,Gross demand,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Fulfilled,float64,see field / dimensionless,0,Fulfilled,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Issues,float64,SKU UOM,0,Issues,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Stockout days,int64,days,0,Stockout days,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Safety stock,float64,SKU UOM,0,Safety stock,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Calculated ROP,float64,see field / dimensionless,0,Calculated ROP,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,EOQ,float64,see field / dimensionless,0,EOQ,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Lot adjusted EOQ,float64,see field / dimensionless,0,Lot adjusted EOQ,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Fill rate,float64,see field / dimensionless,0,Fill rate,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Annual turns,float64,see field / dimensionless,0,Annual turns,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Days supply,float64,days,0,Days supply,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Annual demand value,float64,see field / dimensionless,0,Annual demand value,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,CV,float64,see field / dimensionless,0,CV,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Closing value PKR,float64,PKR,0,Closing value PKR,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,scope,object,see field / dimensionless,0,scope,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,ABC,object,see field / dimensionless,0,ABC,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Cumulative share,float64,see field / dimensionless,0,Cumulative share,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,XYZ,object,see field / dimensionless,0,XYZ,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Class,object,see field / dimensionless,0,Class,Review missing values; do not replace blindly
+03_Policy/abc_xyz.csv,see table keys,Action,object,see field / dimensionless,0,Action,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,scenario,object,see field / dimensionless,0,scenario,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,sku,object,see field / dimensionless,0,sku,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,location,object,see field / dimensionless,0,location,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,uom,object,see field / dimensionless,0,uom,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,training_days,int64,days,0,training days,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,test_days,int64,days,0,test days,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,lead_history_count,int64,see field / dimensionless,0,lead history count,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,ROP,float64,see field / dimensionless,0,ROP,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,order_lot,float64,see field / dimensionless,0,order lot,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,demand,float64,SKU UOM,0,demand,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,fulfilled,float64,see field / dimensionless,0,fulfilled,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,fill_rate,float64,see field / dimensionless,0,fill rate,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,stockout_days,int64,days,0,stockout days,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,orders,int64,see field / dimensionless,0,orders,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,avg_inventory_value,float64,see field / dimensionless,0,avg inventory value,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,holding_cost,float64,PKR,0,holding cost,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,ordering_cost,int64,PKR,0,ordering cost,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,shortage_cost,float64,PKR,0,shortage cost,Review missing values; do not replace blindly
+03_Policy/scenario_detail.csv,see table keys,total_cost,float64,PKR,0,total cost,Review missing values; do not replace blindly
+03_Policy/scenario_summary.csv,see table keys,scenario,object,see field / dimensionless,0,scenario,Review missing values; do not replace blindly
+03_Policy/scenario_summary.csv,see table keys,avg_inventory_value,float64,see field / dimensionless,0,avg inventory value,Review missing values; do not replace blindly
+03_Policy/scenario_summary.csv,see table keys,holding_cost,float64,PKR,0,holding cost,Review missing values; do not replace blindly
+03_Policy/scenario_summary.csv,see table keys,ordering_cost,int64,PKR,0,ordering cost,Review missing values; do not replace blindly
+03_Policy/scenario_summary.csv,see table keys,shortage_cost,float64,PKR,0,shortage cost,Review missing values; do not replace blindly
+03_Policy/scenario_summary.csv,see table keys,total_cost,float64,PKR,0,total cost,Review missing values; do not replace blindly
+03_Policy/scenario_summary.csv,see table keys,regional_fill_rate,float64,see field / dimensionless,0,regional fill rate,Review missing values; do not replace blindly

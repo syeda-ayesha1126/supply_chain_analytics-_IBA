@@ -1,0 +1,4 @@
+file,rows,columns,result,comparison
+abc_xyz.csv,24,40,PASS,"All fields; numeric tolerance rtol=1e-10, atol=1e-8"
+scenario_detail.csv,192,19,PASS,"All fields; numeric tolerance rtol=1e-10, atol=1e-8"
+scenario_summary.csv,8,7,PASS,"All fields; numeric tolerance rtol=1e-10, atol=1e-8"
