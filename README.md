@@ -18,14 +18,14 @@
 
 ---
 
-## 👋 About this portfolio
+##  About this portfolio
 Over one semester, I followed a single real product, **CandyLand Chili Mili** (an 18 g snack pouch made by **Ismail Industries Limited**, PSX: ISIL), through every stage of the supply chain: how much to make, how much to stock, and how to move it to customers.
 
 Each milestone builds on the previous one, so the forecast from Milestone 1 drives the inventory model in Milestone 2, which feeds the distribution network in Milestone 3.
 
 > ⚠️ All models use synthetic data calibrated to public information. None of it is company internal data.
 
-## 🗺️ Milestones at a glance
+##  Milestones at a glance
 
 | # | Milestone | Business question | Key result | Explore |
 |:-:|---|---|---|---|
