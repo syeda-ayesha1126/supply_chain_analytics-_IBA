@@ -1,53 +1,93 @@
-# Distribution Network Optimisation - Portfolio Milestone 3
+<p align="center">
+  <img src="assets/supply_chain_banner.png" alt="Supply Chain Analytics banner" width="100%">
+</p>
 
-**MGT-353 Supply Chain Analytics | IBA Karachi | Instructor: Faisal Jalal**
-**Company:** Ismail Industries Limited (PSX: ISIL) | **Product:** CandyLand Chili Mili 18 g pouch (FG-CM-018), BOM v1.0 (same product and BOM v1.0 as Assignment 1 / Milestone 2)
-**GitHub:** https://github.com/syeda-ayesha1126/supply_chain_analytics-_IBA 
-> Illustrative model built from public information and synthetic data. Not company internal data.
+<h1 align="center">Supply Chain Analytics Portfolio</h1>
 
-## Question
-Is the as-is network (HUB plant -> six regional DCs -> distributors, each zone served by its regional DC) the lowest-cost way to serve
-Chili Mili demand, and when would the answer change?
+<p align="center">
+  <b>Syeda Ayesha</b> · MGT-353 Supply Chain Analytics · IBA Karachi · Fall 2026<br>
+  Instructor: Faisal Jalal
+</p>
 
-## Headline (modelled, conditional on stated assumptions)
-| Plan | Annual cost incl. lost-sales penalty (PKR) | Fill (capacity) | Cost-to-serve PKR/pouch | DCs |
-|---|---:|---:|---:|---|
-| Baseline (as-is rule) | 13,216,738 | 97.0% | 7.906 | KHI+LHR+ISB+FSD+MUX+PEW |
-| LP-A: all 6 DCs, HUB only | 13,216,738 | 97.0% | 7.906 | KHI+LHR+ISB+FSD+MUX+PEW |
-| LP-B: all 6 DCs, HUB + co-packer contracted | 13,749,551 | 100.0% | 8.264 | KHI+LHR+ISB+FSD+MUX+PEW + co-packer |
-| MILP: optimised DCs and co-packer decision | 12,652,892 | 97.0% | 7.557 | KHI+FSD+MUX |
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-pandas%20%7C%20PuLP%20%7C%20plotly-3776AB?logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Excel-Solver%20%7C%20Power%20Query-217346?logo=microsoftexcel&logoColor=white">
+  <img src="https://img.shields.io/badge/Streamlit-live%20dashboard-FF4B4B?logo=streamlit&logoColor=white">
+  <img src="https://img.shields.io/badge/data-synthetic%20%2B%20public-lightgrey">
+</p>
 
-* The MILP keeps **KHI+FSD+MUX** and saves about **PKR 563,847/yr (4.3%)**, mainly from avoidable DC fixed cost (PKR 1,428,000 -> 732,000/yr) partly offset by longer secondary hauls (avg lead 1.09 -> 1.18 days, all inside the service window).
-* With all six DCs open, the as-is zone assignment is already the LP optimum (LP-A = baseline): savings come from the footprint, not re-routing.
-* Contracting the speculative co-packer removes capacity lost sales (fill 100%) but costs about PKR 532,812/yr more at the assumed retainer.
-* Across the top-five sensitivity tests the saving stays positive (PKR 215,847-911,847/yr), but the exact Punjab DC choice changes. Runner-up design KHI+ISB+MUX costs only PKR 20,349/yr more.
+---
 
-## Folder structure
-| Folder | Contents |
+##  About this portfolio
+Over one semester, I followed a single real product, **CandyLand Chili Mili** (an 18 g snack pouch made by **Ismail Industries Limited**, PSX: ISIL), through every stage of the supply chain: how much to make, how much to stock, and how to move it to customers.
+
+Each milestone builds on the previous one, so the forecast from Milestone 1 drives the inventory model in Milestone 2, which feeds the distribution network in Milestone 3.
+
+> ⚠️ All models use synthetic data calibrated to public information. None of it is company internal data.
+
+## 🗺️ Milestones at a glance
+
+| # | Milestone | Business question | Key result | Explore |
+|:-:|---|---|---|---|
+| 1 | [**Demand Forecasting**](01-Forecasting) | How much demand should we plan for the next 12 weeks? | Plan **414,504 units**; commit 80% now, keep 20% flexible. Best model WAPE **6.98%** | [Dashboard](01-Forecasting/MGT353_Forecasting_M1_Ayesha_IsmailIndustries-Dashboard.html) |
+| 2 | [**Inventory Management**](02-%20Inventory) | How much stock should we hold, and when should we reorder? | Fill rate **95.5% → 98.8%**, relevant cost **down about 80%** | [🔴 Live app](https://chilimili-inventory-analytics.streamlit.app/) |
+| 3 | [**Distribution Network**](03-%20Network%20Sourcing) | Is the current 6-DC network the cheapest way to serve demand? | Keep **3 of 6 DCs**, save **PKR 564k/yr (4.3%)** | [🔴 Live dashboard](https://syeda-ayesha1126.github.io/supply_chain_analytics-_IBA/03-%20Network%20Sourcing/dashboards/Distribution_Dashboards_interactive.html) |
+| 4 | [Risk & ESG](04-%20Risk-ESG) | *Coming soon* | | |
+| 5 | [Capstone](05-%20Capstone) | *Coming soon* | | |
+
+```
+ Forecast demand  ──▶  Set inventory policy  ──▶  Design distribution network  ──▶  Risk & ESG  ──▶  Capstone
+   (Milestone 1)          (Milestone 2)               (Milestone 3)                (M4)          (M5)
+```
+
+## Highlights
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Inventory dashboard (Streamlit)**
+[![Inventory dashboard](02-%20Inventory/04_Dashboards/Screenshot%202026-11-30%20210457.png)](https://chilimili-inventory-analytics.streamlit.app/)
+Separate views for the Inventory Manager, COO and CEO
+
+</td>
+<td width="50%" valign="top">
+
+**Distribution network dashboard**
+[![Network dashboard](03-%20Network%20Sourcing/dashboards/dashboard_ceo.png)](https://syeda-ayesha1126.github.io/supply_chain_analytics-_IBA/03-%20Network%20Sourcing/dashboards/Distribution_Dashboards_interactive.html)
+MILP optimisation of the DC footprint, with sensitivity analysis
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Skills demonstrated
+
+| Area | Techniques |
 |---|---|
-| `inputs_from_M2/` | Unchanged copies of the Milestone 2 files used as upstream inputs (demand, replenishment orders, inventory metrics, BOM) |
-| `src/` | `config.py` (all assumptions), `generate_data.py`, `validate_data.py`, `network_model.py`, `run_analysis.py`, `build_workbook.py`, `export_dashboards_png.py`, `build_docs.py`, `make_zip.py` |
-| `data/` | 10 normalised synthetic CSVs (nodes, demand_monthly, supply, lanes_and_distances, freight_rates, dc_costs, shipments, inventory_params, constraints, scenarios) |
-| `outputs/` | Validation report, model comparison, flows fact table, lane allocation, utilisation, enumeration, scenarios, sensitivity, reversal scan, hand check, reconciliations |
-| `excel/` | `Distribution_Network_Analytics.xlsx` (data, auditable baseline formulas, Solver model, 3 dashboards) and Power Query M scripts |
-| `dashboards/` | PNG exports of the three dashboards (Python-rendered) |
-| `docs/` | Evidence pack, assumptions register, data dictionary, ERD, KPI catalogue, model formulation, limitations, independent checks, AI-use log, management recommendation |
+| **Forecasting** | Naive, moving average and exponential smoothing; regression drivers; holdout validation (WAPE, MAPE, tracking signal) |
+| **Inventory** | Bill of materials, safety stock, reorder point, EOQ, ABC/XYZ, policy simulation, scenario testing |
+| **Network design** | Linear programming (LP) and mixed-integer programming (MILP), cost-to-serve, sensitivity analysis |
+| **Tools** | Python (pandas, PuLP, plotly, Streamlit), Excel (Solver, Power Query, PivotTables), GitHub Pages |
+| **Good practice** | Reproducible scripts (seed 42), automated validation checks, hand-checked solver results, documented assumptions & AI-use logs |
 
-## Reproduce
-```
+##  Other work in this repo
+
+| Folder | What's inside |
+|---|---|
+| [`Assignments/`](Assignments) | Ismail Industries financial ratio analysis and annual report review |
+| [`Team_procuremet/`](Team_procuremet) | Team procurement analytics, with the Excel results verified in Python |
+| [`Data/`](Data) | Synthetic datasets used across the course |
+| [`00- Initial Working/`](00-%20Initial%20Working%20) | Early exploratory notebook |
+
+## ▶️ Run it locally
+```bash
+git clone https://github.com/syeda-ayesha1126/supply_chain_analytics-_IBA.git
+cd supply_chain_analytics-_IBA
 pip install -r requirements.txt
-python src/generate_data.py      # seed 42 -> data/
-python src/validate_data.py      # -> outputs/validation_report.*
-python src/run_analysis.py       # baseline, LP, MILP, enumeration, scenarios, sensitivity, hand check
-python src/build_workbook.py     # -> excel/ (open in desktop Excel; formulas recalculate)
-python src/export_dashboards_png.py
-python src/build_docs.py
-python src/make_zip.py
+streamlit run "02- Inventory/app.py"     # inventory dashboard
 ```
-All scripts were executed for this submission; validation: 28/28 checks passed. Solver: PuLP 2.9 + CBC.
+Each milestone folder has its own README with full reproduction steps.
 
-## Grain and units
-* `shipments.csv`: one row = one order line on one delivery (secondary: DC -> distributor, multiples of a 24-pouch display box; primary: HUB -> DC, M2 replenishment orders). 18,708 rows.
-* `demand_monthly.csv`: month x zone, pouches. Network model: month x lane flows, pouches; 288 pouches = 1 carton = 6.0 kg gross (assumed).
-* Distribution concerns **finished goods only**; raw materials and machine spares belong to the upstream procurement model (M2 BOM/inventory).
-
+---
+<p align="center"><i>Built for MGT-353 at IBA Karachi. Feedback welcome!</i></p>
