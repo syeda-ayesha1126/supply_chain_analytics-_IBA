@@ -30,12 +30,11 @@ Is the current network (HUB plant → six regional DCs → distributors) the **l
 
 **Recommendation:** run a 6-month pilot that consolidates PEW, ISB and LHR flows, keep a KHI back-up site, and don't sign the co-packer retainer unless demand grows about 30%.
 
-[![Interactive dashboard demo – click to open](dashboards/dashboard_demo.gif)](https://syeda-ayesha1126.github.io/supply_chain_analytics-_IBA/03-%20Network%20Sourcing/dashboards/Distribution_Dashboards_interactive.html)
+[![Interactive dashboard demo](dashboards/dashboard_demo.gif)](https://syeda-ayesha1126.github.io/supply_chain_analytics-_IBA/03-%20Network%20Sourcing/dashboards/Distribution_Dashboards_interactive.html)
 
 **[▶ Open the live interactive dashboard](https://syeda-ayesha1126.github.io/supply_chain_analytics-_IBA/03-%20Network%20Sourcing/dashboards/Distribution_Dashboards_interactive.html)**
 
-### CEO view
-![CEO dashboard](dashboards/dashboard_ceo.png)
+
 
 <details>
 <summary><b>📊 More dashboards (COO, Distribution Manager, Excel views)</b></summary>
