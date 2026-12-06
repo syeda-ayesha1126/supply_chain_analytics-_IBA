@@ -18,7 +18,7 @@
 
 ---
 
-##  About this portfolio
+## 👋 About this portfolio
 Over one semester, I followed a single real product, **CandyLand Chili Mili** (an 18 g snack pouch made by **Ismail Industries Limited**, PSX: ISIL), through every stage of the supply chain: how much to make, how much to stock, and how to move it to customers.
 
 Each milestone builds on the previous one, so the forecast from Milestone 1 drives the inventory model in Milestone 2, which feeds the distribution network in Milestone 3.
@@ -40,7 +40,7 @@ Each milestone builds on the previous one, so the forecast from Milestone 1 driv
    (Milestone 1)          (Milestone 2)               (Milestone 3)                (M4)          (M5)
 ```
 
-## Highlights
+##  Highlights
 
 <table>
 <tr>
@@ -54,7 +54,7 @@ Separate views for the Inventory Manager, COO and CEO
 <td width="50%" valign="top">
 
 **Distribution network dashboard**
-[![Network dashboard](03-%20Network%20Sourcing/dashboards/dashboard_ceo.png)](https://syeda-ayesha1126.github.io/supply_chain_analytics-_IBA/03-%20Network%20Sourcing/dashboards/Distribution_Dashboards_interactive.html)
+[![Network dashboard](03-%20Network%20Sourcing/dashboards/dashboard_demo.gif.gif)](https://syeda-ayesha1126.github.io/supply_chain_analytics-_IBA/03-%20Network%20Sourcing/dashboards/Distribution_Dashboards_interactive.html)
 MILP optimisation of the DC footprint, with sensitivity analysis
 
 </td>
