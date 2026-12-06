@@ -1,0 +1,121 @@
+table,column,dtype,example,null_count
+nodes,node_id,str,HUB,0
+nodes,node_type,str,plant,0
+nodes,name,str,"Ismail Industries plant, Hub (Balochistan)",0
+nodes,lat,float64,25.05,0
+nodes,lon,float64,66.9,0
+nodes,m2_region,str,KHI,2
+nodes,status,str,existing,0
+nodes,capacity,float64,140000.0,12
+nodes,capacity_uom,str,pouches/month,12
+nodes,provenance,str,INFERRED,0
+nodes,note,str,Hub location from M2 evidence lead (retailer address); product-to-plant assignment not verified,0
+demand_monthly,month,str,2024-07,0
+demand_monthly,plan_year,str,FY2025,0
+demand_monthly,sku,str,FG-CM-018,0
+demand_monthly,zone_id,str,Z08,0
+demand_monthly,m2_region,str,FSD,0
+demand_monthly,zone_share,float64,0.75,0
+demand_monthly,unconstrained_demand,float64,11136.0,0
+demand_monthly,fulfilled_demand,float64,8487.75,0
+demand_monthly,seasonality_index,float64,0.940203,0
+demand_monthly,promo_flag,int64,0,0
+demand_monthly,season_event_flag,int64,0,0
+demand_monthly,uom,str,pouches,0
+demand_monthly,provenance,str,SYNTHETIC (M2 seed 42) x ASSUMED zone share,0
+supply,plant_id,str,HUB,0
+supply,sku,str,FG-CM-018,0
+supply,dispatch_capacity_month,int64,140000,0
+supply,uom,str,pouches,0
+supply,variable_cost_pkr_per_unit,float64,6.018697,0
+supply,min_commitment_month,int64,0,0
+supply,contract_fee_pkr_month,int64,0,0
+supply,status,str,existing,0
+supply,capacity_provenance,str,"DERIVED/ASSUMED: M2 production_daily max month 137,376 packs, rounded to 140,000 line allocation",0
+supply,cost_provenance,str,DERIVED: BOM v1.0 direct material cost; conversion cost excluded (same for both options except co-pack fee),0
+lanes_and_distances,lane_id,str,P-HUB-KHI,0
+lanes_and_distances,echelon,str,primary,0
+lanes_and_distances,origin,str,HUB,0
+lanes_and_distances,destination,str,KHI,0
+lanes_and_distances,mode,str,road FTL,0
+lanes_and_distances,straight_km,float64,23.9,0
+lanes_and_distances,circuity,float64,1.25,0
+lanes_and_distances,road_km,float64,29.8,0
+lanes_and_distances,lead_time_days,int64,2,0
+lanes_and_distances,max_service_days,float64,2.0,12
+lanes_and_distances,feasible,int64,1,0
+lanes_and_distances,service_restriction,str,none,50
+lanes_and_distances,provenance,str,DERIVED (haversine x ASSUMED circuity),0
+freight_rates,lane_id,str,P-HUB-KHI,0
+freight_rates,currency,str,PKR,0
+freight_rates,pkr_per_unit,float64,0.02,0
+freight_rates,pkr_per_unit_km,float64,0.0007986111111111,0
+freight_rates,unit,str,pouch,0
+freight_rates,truck_rate_pkr_per_km,float64,230.0,0
+freight_rates,truck_capacity_cartons,int64,1000,0
+freight_rates,fuel_index_base,float64,1.0,0
+freight_rates,fuel_share,float64,0.45,0
+freight_rates,min_charge_pkr,float64,0.0,0
+freight_rates,discount_rate,float64,0.0,0
+freight_rates,discount_rule,str,"scenario only: 8% if annual primary volume >= 1,200,000 pouches",72
+freight_rates,provenance,str,ASSUMED (no public tariff used),0
+dc_costs,dc_id,str,KHI,0
+dc_costs,fixed_monthly_pkr,int64,25000,0
+dc_costs,handling_pkr_per_unit,float64,0.12,0
+dc_costs,storage_capacity_pouches,float64,49845.0,0
+dc_costs,throughput_capacity_month,float64,199380.0,0
+dc_costs,opening_decision_asis,int64,1,0
+dc_costs,holding_pkr_per_unit_year,float64,1.553353,0
+dc_costs,provenance,str,fixed/handling ASSUMED (allocated avoidable 3PL cost); storage DERIVED from M2; holding DERIVED from M2,0
+shipments,shipment_id,str,SH000001,0
+shipments,order_id,str,SO000001,0
+shipments,echelon,str,secondary,0
+shipments,lane_id,str,S-FSD-Z08,0
+shipments,origin,str,FSD,0
+shipments,destination,str,Z08,0
+shipments,distributor_id,str,Z08-D02,2248
+shipments,order_date,str,2024-07-23,0
+shipments,dispatch_date,str,2024-07-23,0
+shipments,promised_date,str,2024-07-26,0
+shipments,delivered_date,str,2024-07-25,37
+shipments,ordered_qty_pouches,int64,264,0
+shipments,shipped_qty_pouches,int64,48,0
+shipments,road_km,float64,8.0,0
+shipments,fuel_index,float64,1.0046,0
+shipments,freight_pkr,float64,25.05,0
+shipments,damaged_pouches,int64,0,0
+shipments,status,str,delivered,0
+shipments,cartons_equiv,float64,0.1667,0
+shipments,tonnes,float64,0.001,0
+shipments,on_time,float64,1.0,37
+shipments,in_full,int64,0,0
+shipments,otif,float64,0.0,37
+shipments,sku,str,FG-CM-018,0
+shipments,provenance,str,SYNTHETIC (seed 42),0
+inventory_params,dc_id,str,KHI,0
+inventory_params,sku,str,FG-CM-018,0
+inventory_params,cycle_service_level,float64,0.95,0
+inventory_params,z,float64,1.64485362695147,0
+inventory_params,mean_daily_demand,float64,1384.118131868132,0
+inventory_params,demand_sd_daily,float64,230.841337222472,0
+inventory_params,lead_time_mean_days,float64,3.427854454203262,0
+inventory_params,lead_time_sd_days,float64,1.1303830626106552,0
+inventory_params,safety_stock,float64,2667.80081533606,0
+inventory_params,reorder_point,float64,7412.356318803735,0
+inventory_params,lot_adjusted_eoq,float64,19872.0,0
+inventory_params,annual_holding_rate,float64,0.22,0
+inventory_params,unit_value_pkr,float64,7.06069718,0
+inventory_params,provenance,str,DERIVED from M2 inventory_metrics.csv (not re-invented),0
+constraints,constraint_id,str,C01,0
+constraints,type,str,service time,0
+constraints,applies_to,str,all secondary lanes,0
+constraints,value,str,lead_time_days <= zone max_service_days (2 days; Quetta 3),0
+constraints,uom,str,days,2
+constraints,hardness,str,hard,0
+constraints,provenance,str,ASSUMED,0
+scenarios,scenario_id,str,S0,0
+scenarios,name,str,Base,0
+scenarios,parameter,str,none,0
+scenarios,change,str,0,0
+scenarios,description,str,Base assumptions,0
+scenarios,provenance,str,ASSUMED,0

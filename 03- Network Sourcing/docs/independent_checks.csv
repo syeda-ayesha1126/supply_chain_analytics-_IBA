@@ -1,0 +1,5 @@
+check,method,independent_value,model_value,difference
+1. Primary unit freight HUB->LHR,0.02 + (230/1000/288) x 1280.8 km,1.042861,1.042861,0.0
+2. Baseline DC fixed cost 24 months,(25+22+18+18+18+18)k x 24,2856000.0,2856000.0,0.0
+3. Step 8 instance objective,hand ranking of path costs (outputs/hand_check.md),165873.38,165873.38,0.0
+4. Baseline pooled safety stock = sum of M2 DC safety stocks,sum M2 Safety stock (6 DCs),8363.19,8363.19,0.0

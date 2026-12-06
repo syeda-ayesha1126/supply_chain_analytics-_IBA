@@ -1,0 +1,21 @@
+node_id,node_type,name,lat,lon,m2_region,status,capacity,capacity_uom,provenance,note
+HUB,plant,"Ismail Industries plant, Hub (Balochistan)",25.05,66.9,,existing,140000.0,pouches/month,INFERRED,Hub location from M2 evidence lead (retailer address); product-to-plant assignment not verified
+CPL,plant,"Candidate contract packer, Lahore region",31.4,74.2,,candidate,35000.0,pouches/month,ASSUMED,SPECULATIVE option: no actual co-packer identified; tests a second finished-goods source in the north
+KHI,dc,Karachi regional DC,24.86,67.01,KHI,existing (as-is) / candidate (MILP),199380.0,pouches/month throughput,ASSUMED,M2 regional location; exact site not verified (speculative). City-centre coordinates.
+LHR,dc,Lahore regional DC,31.52,74.36,LHR,existing (as-is) / candidate (MILP),143300.0,pouches/month throughput,ASSUMED,M2 regional location; exact site not verified (speculative). City-centre coordinates.
+ISB,dc,Islamabad/Rawalpindi regional DC,33.65,73.05,ISB,existing (as-is) / candidate (MILP),81000.0,pouches/month throughput,ASSUMED,M2 regional location; exact site not verified (speculative). City-centre coordinates.
+FSD,dc,Faisalabad regional DC,31.42,73.08,FSD,existing (as-is) / candidate (MILP),74780.0,pouches/month throughput,ASSUMED,M2 regional location; exact site not verified (speculative). City-centre coordinates.
+MUX,dc,Multan regional DC,30.2,71.47,MUX,existing (as-is) / candidate (MILP),68540.0,pouches/month throughput,ASSUMED,M2 regional location; exact site not verified (speculative). City-centre coordinates.
+PEW,dc,Peshawar regional DC,34.01,71.58,PEW,existing (as-is) / candidate (MILP),56080.0,pouches/month throughput,ASSUMED,M2 regional location; exact site not verified (speculative). City-centre coordinates.
+Z01,zone,Karachi,24.86,67.01,KHI,demand zone,,,ASSUMED,Share 0.60 of M2 KHI demand (assumed split); max service 2 days
+Z02,zone,Hyderabad,25.4,68.37,KHI,demand zone,,,ASSUMED,Share 0.20 of M2 KHI demand (assumed split); max service 2 days
+Z03,zone,Sukkur,27.7,68.86,KHI,demand zone,,,ASSUMED,Share 0.12 of M2 KHI demand (assumed split); max service 2 days
+Z04,zone,Quetta,30.18,66.99,KHI,demand zone,,,ASSUMED,Share 0.08 of M2 KHI demand (assumed split); max service 3 days
+Z05,zone,Lahore,31.52,74.36,LHR,demand zone,,,ASSUMED,Share 0.70 of M2 LHR demand (assumed split); max service 2 days
+Z06,zone,Gujranwala-Sialkot,32.16,74.19,LHR,demand zone,,,ASSUMED,Share 0.30 of M2 LHR demand (assumed split); max service 2 days
+Z07,zone,Islamabad-Rawalpindi,33.65,73.05,ISB,demand zone,,,ASSUMED,Share 1.00 of M2 ISB demand (assumed split); max service 2 days
+Z08,zone,Faisalabad,31.42,73.08,FSD,demand zone,,,ASSUMED,Share 0.75 of M2 FSD demand (assumed split); max service 2 days
+Z09,zone,Sargodha,32.08,72.67,FSD,demand zone,,,ASSUMED,Share 0.25 of M2 FSD demand (assumed split); max service 2 days
+Z10,zone,Multan,30.2,71.47,MUX,demand zone,,,ASSUMED,Share 0.65 of M2 MUX demand (assumed split); max service 2 days
+Z11,zone,Bahawalpur,29.4,71.68,MUX,demand zone,,,ASSUMED,Share 0.35 of M2 MUX demand (assumed split); max service 2 days
+Z12,zone,Peshawar,34.01,71.58,PEW,demand zone,,,ASSUMED,Share 1.00 of M2 PEW demand (assumed split); max service 2 days

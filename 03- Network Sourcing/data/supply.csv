@@ -1,0 +1,3 @@
+plant_id,sku,dispatch_capacity_month,uom,variable_cost_pkr_per_unit,min_commitment_month,contract_fee_pkr_month,status,capacity_provenance,cost_provenance
+HUB,FG-CM-018,140000,pouches,6.018697,0,0,existing,"DERIVED/ASSUMED: M2 production_daily max month 137,376 packs, rounded to 140,000 line allocation",DERIVED: BOM v1.0 direct material cost; conversion cost excluded (same for both options except co-pack fee)
+CPL,FG-CM-018,35000,pouches,6.818697,10000,60000,candidate,ASSUMED: speculative co-packer slot (range 20k-50k/month),"ASSUMED: BOM materials + PKR 0.80/pouch co-pack fee (range 0.50-1.20); PKR 60,000/month retainer"

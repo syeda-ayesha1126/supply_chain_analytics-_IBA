@@ -1,0 +1,7 @@
+scenario_id,name,parameter,change,description,provenance
+S0,Base,none,0,Base assumptions,ASSUMED
+S1,Fuel +15%,freight,0.15,Freight x (1 + 0.45 x 0.15) = +6.75%,ASSUMED
+S2,Demand +20%,unconstrained demand,0.2,All zones and months x 1.20,ASSUMED
+S3,Plant outage,HUB capacity,-1.0,HUB unavailable for the peak month 2025-08 (capacity 0),ASSUMED
+S4,One DC unavailable,DC availability,FSD,"Central Punjab DC (FSD, retained in the optimised design) unavailable all horizon; KHI closure tested separately",ASSUMED
+S5,Volume freight discount,primary freight,-0.08,"8% off primary lanes when annual primary volume >= 1,200,000",ASSUMED
