@@ -16,7 +16,7 @@ Company: Ismail Industries Limited (PSX: ISIL) · Product: CandyLand Chili Mili 
 ##  The question
 Is the current network (HUB plant → six regional DCs → distributors) the **lowest-cost** way to serve Chili Mili demand, and **when would the answer change?**
 
-##  The answer in 30 seconds
+## The answer in 30 seconds
 
 | | Baseline | Recommended |
 |---|---:|---:|
@@ -30,6 +30,11 @@ Is the current network (HUB plant → six regional DCs → distributors) the **l
 
 **Recommendation:** run a 6-month pilot that consolidates PEW, ISB and LHR flows, keep a KHI back-up site, and don't sign the co-packer retainer unless demand grows about 30%.
 
+[![Interactive dashboard demo – click to open](dashboards/dashboard_demo.gif)](https://syeda-ayesha1126.github.io/supply_chain_analytics-_IBA/03-%20Network%20Sourcing/dashboards/Distribution_Dashboards_interactive.html)
+
+**[▶ Open the live interactive dashboard](https://syeda-ayesha1126.github.io/supply_chain_analytics-_IBA/03-%20Network%20Sourcing/dashboards/Distribution_Dashboards_interactive.html)**
+
+### CEO view
 ![CEO dashboard](dashboards/dashboard_ceo.png)
 
 <details>
@@ -42,14 +47,12 @@ Is the current network (HUB plant → six regional DCs → distributors) the **l
 ![Distribution manager dashboard](dashboards/dashboard_distribution_manager.png)
 
 ### Excel distribution dashboard (slicers)
-![Excel dashboard](dashboards/excel_distribution_dashboard.png)
+![Excel dashboard](dashboards/distr.png)
 
 ### Excel Solver hand check
-![Solver hand check](dashboards/excel_solver_hand_check.png)
+![Solver hand check](dashboards/Screenshot%202026-12-06%20161020.png)
 
 </details>
-
- **[Open the interactive dashboard](dashboards/Distribution_Dashboards_interactive.html)** (download and open in a browser)
 
 ---
 
@@ -66,11 +69,11 @@ Is the current network (HUB plant → six regional DCs → distributors) the **l
 - The co-packer gets fill to 100% but adds about PKR 533k/yr.
 - The runner-up design (KHI+ISB+MUX) costs only PKR 20k/yr more, so the exact Punjab DC choice is sensitive.
 
-##  Methods & tools
+## 🛠️ Methods & tools
 `Python` · `pandas` · `PuLP / CBC` (LP + MILP) · `Excel Solver` · `Power Query` · `matplotlib`
 Full enumeration of DC configurations · scenario & sensitivity analysis · reversal scan · hand-checked solver instance · 28 automated data validations
 
-##  What's in this folder
+## What's in this folder
 
 | Folder | Contents |
 |---|---|
@@ -102,4 +105,4 @@ python src/build_docs.py
 </details>
 
 ---
-⬅️ [Milestone 2: Inventory](../02-inventory) · [Back to portfolio](../README.md)
+⬅️ [Milestone 2: Inventory](../02-%20Inventory) · [Back to portfolio](../README.md)
