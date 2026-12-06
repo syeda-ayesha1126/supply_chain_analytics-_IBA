@@ -1,5 +1,0 @@
-model,max_dc_flow_imbalance,max_demand_balance_gap,max_capacity_excess,component_sum_minus_total,solver_objective,evaluated_total_incl_penalty,objective_minus_evaluated,note
-Baseline (as-is rule),0.0,0.0,2.9103830456733704e-11,0.0,,26433476.271056287,,Solver uses M2 per-DC holding cost as a linear proxy; evaluation re-computes pooled safety stock and EOQ cycle stock
-"LP-A: all 6 DCs, HUB only",0.0008999999990919605,0.0005000000001018634,0.0009999999892897904,0.0,26435399.407423258,26433476.277874038,1923.1295492202044,Solver uses M2 per-DC holding cost as a linear proxy; evaluation re-computes pooled safety stock and EOQ cycle stock
-"LP-B: all 6 DCs, HUB + co-packer contracted",0.0,0.0,0.0,0.0,27501024.255060777,27499101.12551158,1923.1295491978526,Solver uses M2 per-DC holding cost as a linear proxy; evaluation re-computes pooled safety stock and EOQ cycle stock
-MILP: optimised DCs and co-packer decision,0.0008999999990919605,0.0005000000001018634,0.0009999999892897904,0.0,25270609.310764812,25305783.127482563,-35173.816717751324,Solver uses M2 per-DC holding cost as a linear proxy; evaluation re-computes pooled safety stock and EOQ cycle stock
