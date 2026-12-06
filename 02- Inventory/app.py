@@ -55,17 +55,21 @@ h2, h3 {
 ROOT=Path(__file__).resolve().parent
 @st.cache_data
 def load(name):
-    return pd.read_csv(ROOT/f'{name}.csv')
+    # CSVs live in the sub-folders (01-Inventory, 03_Policy, 05_Documentation)
+    for folder in ['01-Inventory','03_Policy','05_Documentation','02_Analytics','.']:
+        path=ROOT/folder/f'{name}.csv'
+        if path.exists(): return pd.read_csv(path)
+    raise FileNotFoundError(f'{name}.csv not found in {ROOT}')
 def ratio(a,b): return a/b if b else float('nan')
 def pct(x): return f'{x:.2%}' if pd.notna(x) else 'N/A'
 def num(x): return f'{x:,.2f}' if pd.notna(x) else 'N/A'
 def money(x): return 'PKR '+num(x)
 def chart(fig):
     fig.update_layout(margin=dict(l=10,r=10,t=45,b=10),legend_title_text='')
-    st.plotly_chart(fig,use_container_width=True)
+    st.plotly_chart(fig,width='stretch')
 def metrics(items):
     for col,(label,value) in zip(st.columns(len(items)),items): col.metric(label,value)
-def table(df): st.dataframe(df,hide_index=True,use_container_width=True)
+def table(df): st.dataframe(df,hide_index=True,width='stretch')
 
 f=load('dashboard_fact'); f['date']=pd.to_datetime(f.date)
 a=load('abc_xyz'); p=load('production_daily'); p['date']=pd.to_datetime(p.date)
