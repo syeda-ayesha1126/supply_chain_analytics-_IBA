@@ -1,53 +1,105 @@
-# Distribution Network Optimisation - Portfolio Milestone 3
+# 🚚 Distribution Network Optimisation — Chili Mili (Milestone 3)
 
-**MGT-353 Supply Chain Analytics | IBA Karachi | Instructor: Faisal Jalal**
-**Company:** Ismail Industries Limited (PSX: ISIL) | **Product:** CandyLand Chili Mili 18 g pouch (FG-CM-018), BOM v1.0 (same product and BOM v1.0 as Assignment 1 / Milestone 2)
-**GitHub:** https://github.com/syeda-ayesha1126/supply_chain_analytics-_IBA 
-> Illustrative model built from public information and synthetic data. Not company internal data.
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
+![PuLP](https://img.shields.io/badge/Solver-PuLP%202.9%20%2B%20CBC-2E7D32)
+![Excel](https://img.shields.io/badge/Excel-Solver%20%2B%20Power%20Query-217346?logo=microsoftexcel&logoColor=white)
+![Validation](https://img.shields.io/badge/validation-28%2F28%20passed-brightgreen)
+![Data](https://img.shields.io/badge/data-synthetic-lightgrey)
 
-## Question
-Is the as-is network (HUB plant -> six regional DCs -> distributors, each zone served by its regional DC) the lowest-cost way to serve
-Chili Mili demand, and when would the answer change?
+**MGT-353 Supply Chain Analytics · IBA Karachi · Instructor: Faisal Jalal**
+Company: Ismail Industries Limited (PSX: ISIL) · Product: CandyLand Chili Mili 18 g pouch (FG-CM-018), BOM v1.0
 
-## Headline (modelled, conditional on stated assumptions)
-| Plan | Annual cost incl. lost-sales penalty (PKR) | Fill (capacity) | Cost-to-serve PKR/pouch | DCs |
+> ⚠️ Illustrative model built from public information and synthetic data. Not company internal data.
+
+---
+
+##  The question
+Is the current network (HUB plant → six regional DCs → distributors) the **lowest-cost** way to serve Chili Mili demand, and **when would the answer change?**
+
+##  The answer in 30 seconds
+
+| | Baseline | Recommended |
+|---|---:|---:|
+| Distribution centres | 6 | **3** (KHI + FSD + MUX) |
+| Annual cost (PKR) | 13,216,738 | **12,652,892** |
+| Cost-to-serve (PKR/pouch) | 7.91 | **7.56** |
+| Fixed DC cost (PKR/yr) | 1,428,000 | **732,000** |
+| Avg lead time (days) | 1.09 | 1.18 (within service window) |
+
+**Saving: about PKR 564k per year (4.3%).** Most of it comes from closing DCs, not from rerouting. The saving holds in every one of the top-five sensitivity tests (PKR 216k–912k).
+
+**Recommendation:** run a 6-month pilot that consolidates PEW, ISB and LHR flows, keep a KHI back-up site, and don't sign the co-packer retainer unless demand grows about 30%.
+
+![CEO dashboard](dashboards/dashboard_ceo.png)
+
+<details>
+<summary><b>📊 More dashboards (COO, Distribution Manager, Excel views)</b></summary>
+
+### COO
+![COO dashboard](dashboards/dashboard_coo.png)
+
+### Distribution Manager
+![Distribution manager dashboard](dashboards/dashboard_distribution_manager.png)
+
+### Excel distribution dashboard (slicers)
+![Excel dashboard](dashboards/excel_distribution_dashboard.png)
+
+### Excel Solver hand check
+![Solver hand check](dashboards/excel_solver_hand_check.png)
+
+</details>
+
+ **[Open the interactive dashboard](dashboards/Distribution_Dashboards_interactive.html)** (download and open in a browser)
+
+---
+
+##  Models compared
+
+| Plan | Annual cost incl. lost-sales penalty (PKR) | Fill | PKR/pouch | DCs |
 |---|---:|---:|---:|---|
-| Baseline (as-is rule) | 13,216,738 | 97.0% | 7.906 | KHI+LHR+ISB+FSD+MUX+PEW |
-| LP-A: all 6 DCs, HUB only | 13,216,738 | 97.0% | 7.906 | KHI+LHR+ISB+FSD+MUX+PEW |
-| LP-B: all 6 DCs, HUB + co-packer contracted | 13,749,551 | 100.0% | 8.264 | KHI+LHR+ISB+FSD+MUX+PEW + co-packer |
-| MILP: optimised DCs and co-packer decision | 12,652,892 | 97.0% | 7.557 | KHI+FSD+MUX |
+| Baseline (as-is rule) | 13,216,738 | 97.0% | 7.906 | all 6 |
+| LP-A: all 6 DCs, HUB only | 13,216,738 | 97.0% | 7.906 | all 6 |
+| LP-B: all 6 DCs + co-packer | 13,749,551 | 100.0% | 8.264 | all 6 + co-packer |
+| **MILP: optimised footprint** | **12,652,892** | 97.0% | **7.557** | **KHI+FSD+MUX** |
 
-* The MILP keeps **KHI+FSD+MUX** and saves about **PKR 563,847/yr (4.3%)**, mainly from avoidable DC fixed cost (PKR 1,428,000 -> 732,000/yr) partly offset by longer secondary hauls (avg lead 1.09 -> 1.18 days, all inside the service window).
-* With all six DCs open, the as-is zone assignment is already the LP optimum (LP-A = baseline): savings come from the footprint, not re-routing.
-* Contracting the speculative co-packer removes capacity lost sales (fill 100%) but costs about PKR 532,812/yr more at the assumed retainer.
-* Across the top-five sensitivity tests the saving stays positive (PKR 215,847-911,847/yr), but the exact Punjab DC choice changes. Runner-up design KHI+ISB+MUX costs only PKR 20,349/yr more.
+- With all six DCs open, the current zone assignment is already optimal (LP-A = baseline).
+- The co-packer gets fill to 100% but adds about PKR 533k/yr.
+- The runner-up design (KHI+ISB+MUX) costs only PKR 20k/yr more, so the exact Punjab DC choice is sensitive.
 
-## Folder structure
+##  Methods & tools
+`Python` · `pandas` · `PuLP / CBC` (LP + MILP) · `Excel Solver` · `Power Query` · `matplotlib`
+Full enumeration of DC configurations · scenario & sensitivity analysis · reversal scan · hand-checked solver instance · 28 automated data validations
+
+##  What's in this folder
+
 | Folder | Contents |
 |---|---|
-| `inputs_from_M2/` | Unchanged copies of the Milestone 2 files used as upstream inputs (demand, replenishment orders, inventory metrics, BOM) |
-| `src/` | `config.py` (all assumptions), `generate_data.py`, `validate_data.py`, `network_model.py`, `run_analysis.py`, `build_workbook.py`, `export_dashboards_png.py`, `build_docs.py`, `make_zip.py` |
-| `data/` | 10 normalised synthetic CSVs (nodes, demand_monthly, supply, lanes_and_distances, freight_rates, dc_costs, shipments, inventory_params, constraints, scenarios) |
-| `outputs/` | Validation report, model comparison, flows fact table, lane allocation, utilisation, enumeration, scenarios, sensitivity, reversal scan, hand check, reconciliations |
-| `excel/` | `Distribution_Network_Analytics.xlsx` (data, auditable baseline formulas, Solver model, 3 dashboards) and Power Query M scripts |
-| `dashboards/` | PNG exports of the three dashboards (Python-rendered) |
-| `docs/` | Evidence pack, assumptions register, data dictionary, ERD, KPI catalogue, model formulation, limitations, independent checks, AI-use log, management recommendation |
+| [`src/`](src) | Pipeline scripts; every assumption lives in [`config.py`](src/config.py) |
+| [`data/`](data) | 10 normalised synthetic CSVs (nodes, lanes, freight rates, demand, shipments…) |
+| [`inputs_from_M2/`](inputs_from_M2) | Unchanged upstream files from Milestone 2 (Inventory) |
+| [`outputs/`](outputs) | Model results, validation report, sensitivity, hand checks |
+| [`excel/`](excel) | Workbook with auditable formulas, Solver model and 3 dashboards |
+| [`dashboards/`](dashboards) | PNG exports + interactive HTML |
+| [`docs/`](docs) | [Model formulation](docs/Model_formulation.md) · [KPI catalogue](docs/KPI_catalogue.md) · [ERD](docs/ERD_and_grain.md) · [Limitations](docs/Limitations.md) · [Evidence pack](docs/Evidence_pack.md) · [AI-use log](docs/AI_use_and_correction_log.md) |
 
-## Reproduce
-```
+##  Reproduce
+```bash
 pip install -r requirements.txt
-python src/generate_data.py      # seed 42 -> data/
-python src/validate_data.py      # -> outputs/validation_report.*
-python src/run_analysis.py       # baseline, LP, MILP, enumeration, scenarios, sensitivity, hand check
-python src/build_workbook.py     # -> excel/ (open in desktop Excel; formulas recalculate)
+python src/generate_data.py         # seed 42 -> data/
+python src/validate_data.py         # -> outputs/validation_report.*
+python src/run_analysis.py          # baseline, LP, MILP, enumeration, scenarios, sensitivity
+python src/build_workbook.py        # -> excel/
 python src/export_dashboards_png.py
 python src/build_docs.py
-python src/make_zip.py
 ```
-All scripts were executed for this submission; validation: 28/28 checks passed. Solver: PuLP 2.9 + CBC.
 
-## Grain and units
-* `shipments.csv`: one row = one order line on one delivery (secondary: DC -> distributor, multiples of a 24-pouch display box; primary: HUB -> DC, M2 replenishment orders). 18,708 rows.
-* `demand_monthly.csv`: month x zone, pouches. Network model: month x lane flows, pouches; 288 pouches = 1 carton = 6.0 kg gross (assumed).
-* Distribution concerns **finished goods only**; raw materials and machine spares belong to the upstream procurement model (M2 BOM/inventory).
+<details>
+<summary><b>Grain & units</b></summary>
 
+- `shipments.csv`: one row = one order line on one delivery (18,708 rows). Secondary = DC → distributor in 24-pouch boxes; primary = HUB → DC.
+- `demand_monthly.csv`: month × zone, in pouches. 288 pouches = 1 carton = 6.0 kg gross (assumed).
+- Finished goods only; raw materials sit in the Milestone 2 BOM/inventory model.
+</details>
+
+---
+⬅️ [Milestone 2: Inventory](../02-inventory) · [Back to portfolio](../README.md)
