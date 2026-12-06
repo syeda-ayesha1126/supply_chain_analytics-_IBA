@@ -90,9 +90,7 @@ pip install -r requirements.txt
 python src/generate_data.py         # seed 42 -> data/
 python src/validate_data.py         # -> outputs/validation_report.*
 python src/run_analysis.py          # baseline, LP, MILP, enumeration, scenarios, sensitivity
-python src/build_workbook.py        # -> excel/
 python src/export_dashboards_png.py
-python src/build_docs.py
 ```
 
 <details>
