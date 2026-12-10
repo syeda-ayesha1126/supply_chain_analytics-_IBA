@@ -1,0 +1,2 @@
+days,period,total_demand,total_production,fill_rate,PRs,RFQ_lines,POs,GRs,maintenance_events,stockout_events,total_PO_value_PKR,total_PPV_PKR,checks_passed
+1092,2023-07-03 to 2026-06-28,4723882.0,4715424,1.0,356,936,356,385,80,215,40002985.735113,3827735.735113,14/14

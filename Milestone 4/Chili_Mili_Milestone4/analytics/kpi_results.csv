@@ -1,0 +1,58 @@
+step,kpi,value,unit,grain,formula
+3,PR lines,10000.0,count,PR line,COUNT(pr_lines)
+3,Median PR line to approval,1.0,days,PO line,MEDIAN(pr_line_approval_date - pr_line_date)
+3,Required-by date met,89.035,% lines received,PO line,lines with last GRN <= required_by / lines received
+3,Median RFQ cycle (issue to award),14.0,days,RFQ event,MEDIAN(award_date - rfq issue_date)
+3,Average bids per RFQ,2.8478,bids,RFQ event,AVG(bids_received)
+3,RFQs with >= 3 bids,85.8696,%,RFQ event,share of RFQs with 3+ bids
+3,Average technical score of awarded bids,89.9424,0-100,bid evaluation,AVG(technical_score | rank=1)
+3,Awards not at lowest price,25.0,% RFQs,bid evaluation,rank-1 bid with commercial score < 100
+3,Contract compliance (spend),95.1667,% of non-MRO spend,PO line,on-contract spend / non-MRO committed spend
+3,Off-contract (maverick) spend,7.3834,PKR m,PO line,SUM(committed | contract_compliance = N)
+3,Off-contract price premium paid,0.4504,PKR m,PO line,SUM((price - contract price) x qty | off-contract)
+4,PO lines,10000.0,count,PO line,COUNT(po_lines)
+4,Median PO approval to issue,0.0,days,PO line,MEDIAN(issue - approved)
+4,Median PR to PO issue,3.0,days,PO line,MEDIAN(issue_date - pr_line_date)
+4,Lines with partial receipts,7.11,% lines,PO line,lines with grn_count > 1
+4,Open PO lines,296.0,count,PO line,line_status <> closed
+4,Open order value (pending qty),6.5224,PKR m,PO line,SUM(pending_qty x unit_price_PKR)
+4,Accepted qty rate (value),99.28,% received value,PO line,accepted value / received value
+5,NCRs per 100 GRN lines,2.3367,per 100,NCR / GRN line,COUNT(ncr) / COUNT(grn_lines) x 100
+5,Median NCR notify to acknowledgement,2.0,days,NCR,MEDIAN(ack - notified)
+5,Median NCR notify to response,7.0,days,NCR,MEDIAN(response - notified)
+5,Median NCR notify to resolution (CAPA closed),29.0,days,CAPA,MEDIAN(capa closed - notified)
+5,NCRs unresolved at cut-off,52.0,count,NCR,status <> closed
+5,NCRs with no supplier response,29.0,count,NCR,response date blank
+6,Agreed volume discount value (PO),1.4237,PKR m,PO line,SUM((list - net price) x qty x fx)
+6,Volume discount not applied on invoice,0.1066,PKR m,3-way exception,SUM(price variance | VOLUME_DISCOUNT_NOT_APPLIED)
+6,  of which still unrecovered (open),0.0112,PKR m,3-way exception,"same, status open"
+6,Billed qty > accepted qty lines,243.0,count,invoice line,billed_qty > accepted (agreed) qty
+6,3-way match exception rate,7.52,% invoice lines,invoice line,EXCEPTION lines / invoice lines
+6,  exceptions: PRICE_MISMATCH,1.8656,% invoice lines,3-way exception,count by code / invoice lines
+6,  exceptions: QTY_BILLED_GT_ACCEPTED,2.3368,% invoice lines,3-way exception,count by code / invoice lines
+6,  exceptions: TAX_ERROR,1.0386,% invoice lines,3-way exception,count by code / invoice lines
+6,  exceptions: VOLUME_DISCOUNT_NOT_APPLIED,2.2791,% invoice lines,3-way exception,count by code / invoice lines
+6,Credit notes,1.644,PKR m,note,SUM(credit notes)
+6,Debit notes,0.0246,PKR m,note,SUM(debit notes)
+6,Partial-payment allocations,12.7441,% allocations,allocation,partial_flag = Y
+6,Payments after due date,13.1251,% allocations,allocation,days_after_due > 0
+6,Avg days late (late payments),20.5827,days,allocation,AVG(days_after_due | > 0)
+6,Open payables at cut-off,13.1244,PKR m,invoice line,SUM(payable - allocations)
+6,Overdue balance at cut-off,0.4022,PKR m,invoice line,SUM(open | due_date < cut-off)
+6,Early-payment discount leakage,0.0726,PKR m,invoice line,available - taken (2/10 terms)
+7,OTIF,84.7703,% lines received,PO line,on time AND accepted >= ordered / lines received
+7,On-time delivery,87.1545,% lines received,PO line,last GRN <= promised
+7,Lead-time variance mean (actual - promised),-0.6963,days,PO line,AVG(po_to_grn - promised_lead)
+7,Lead-time variance std dev,1.4599,days,PO line,STDEV
+7,Quality acceptance (qty lines without rejection),97.5028,% lines received,PO line,lines with rejected_qty = 0
+7,Top-5 supplier spend share,58.9159,%,supplier,top-5 committed / total
+7,Supplier HHI,1068.1231,"0-10,000",supplier,SUM(share%^2)
+7,Committed spend,185.1481,PKR m (ex-tax),PO line,SUM(line_value_PKR)
+7,Invoiced spend (net),177.9903,PKR m (ex-tax),PO line,SUM(invoice net PKR)
+7,Invoiced spend (gross incl. 18% tax),210.0038,PKR m (incl. tax),PO line,SUM(invoice gross PKR)
+7,Paid,195.2613,"PKR m (incl. tax, net of notes/discount)",PO line,SUM(allocations)
+7,PPV vs BOM v1.0 standard,6.5831,PKR m,PO line,SUM((price - std) x qty)
+7,PPV % of standard,3.6867,%,PO line,PPV / standard value
+7,Negotiated savings,10.396,PKR m,PO line,SUM((baseline - negotiated net price) x ordered)
+7,Realised savings (as invoiced),9.5042,PKR m,PO line,SUM((baseline - invoiced price) x invoiced qty)
+7,Savings leakage,0.5814,PKR m,PO line,SUM((invoiced - negotiated price) x invoiced qty)

@@ -1,0 +1,15 @@
+check,status,detail
+Parent IDs,PASS,All parents in product master
+Component IDs,PASS,Product or material master
+Header references,PASS,Composite header match
+Nonnegative quantities,PASS,All line quantities and costs
+Yield arithmetic,PASS,Gross × yield = net
+Equipment links,PASS,Both foreign keys
+Routing equipment,PASS,Blank equipment allowed
+Unique BOM lines,PASS,No duplicate line keys
+Pack conversions,PASS,12 boxes × 24 pouches
+Version date,PASS,Academic v1.0
+No cycles,PASS,Recursive path check
+Units,PASS,Master UOM match
+Wet mass balance,PASS,19.9 kg theoretical inputs less assumed 1.9 kg evaporation
+1000-pack cost,PASS,PKR 7060.697176

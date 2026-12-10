@@ -1,0 +1,48 @@
+// Power Query (M) - Chili Mili S2P. Excel: Data > Get Data > Launch Power Query Editor > Home > Advanced Editor.
+// 1) Parameter: create a query named DataFolder (Home > Manage Parameters) = full path to the data\ folder, e.g. C:\IIL\data\
+
+// Query: p2p_po_line_fact
+let
+    Source = Csv.Document(File.Contents(DataFolder & "p2p_po_line_fact.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    Typed = Table.TransformColumnTypes(Promoted, {
+        {"po_line_id", type text}, {"po_id", type text}, {"supplier_id", type text}, {"material_id", type text}, {"demand_source", type text},
+        {"bom_component_id", type text}, {"bom_version", type text}, {"origin", type text}, {"material_type", type text}, {"contract_compliance", type text},
+        {"issue_date", type date}, {"promised_date", type date}, {"required_by_date", type date}, {"first_grn_date", type date}, {"last_grn_date", type date},
+        {"last_payment_date", type date}, {"pr_line_date", type date},
+        {"ordered_qty", type number}, {"accepted_qty", type number}, {"rejected_qty", type number}, {"pending_qty", type number},
+        {"unit_price_PKR", Currency.Type}, {"committed_spend_PKR", Currency.Type}, {"invoiced_net_PKR", Currency.Type}, {"invoiced_gross_PKR", Currency.Type},
+        {"paid_PKR", Currency.Type}, {"ppv_PKR", Currency.Type}, {"negotiated_savings_PKR", Currency.Type}, {"realised_savings_PKR", Currency.Type},
+        {"savings_leakage_PKR", Currency.Type}, {"grn_count", Int64.Type}, {"pr_to_po_days", Int64.Type}, {"po_to_grn_days", Int64.Type},
+        {"lead_time_variance_days", Int64.Type}, {"on_time_flag", type text}, {"otif_flag", type text}, {"line_status", type text}}, "en-US"),
+    // justified cleaning only: blank flags = not yet received (keep row, mark explicitly)
+    Flags = Table.ReplaceValue(Typed, null, "NOT_RECEIVED", Replacer.ReplaceValue, {"on_time_flag", "otif_flag"})
+in
+    Flags
+
+// Query: supplier_master  (same pattern; all columns text except probabilities -> number)
+let
+    Source = Csv.Document(File.Contents(DataFolder & "supplier_master.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    Typed = Table.TransformColumnTypes(Promoted, {{"on_time_prob", type number}, {"partial_prob", type number}, {"defect_prob", type number}, {"invoice_error_prob", type number}, {"start_date", type date}}, "en-US")
+in
+    Typed
+
+// Query: materials (from materials_machines, materials only)
+let
+    Source = Csv.Document(File.Contents(DataFolder & "materials_machines.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    Materials = Table.SelectRows(Promoted, each [record_type] = "material"),
+    Typed = Table.TransformColumnTypes(Materials, {{"unit_cost_PKR", Currency.Type}, {"MOQ", type number}, {"lead_low_days", Int64.Type}, {"lead_high_days", Int64.Type}}, "en-US")
+in
+    Typed
+
+// Query: fact_with_supplier (example merge on stable key; many-to-one, does not duplicate rows)
+let
+    Merged = Table.NestedJoin(p2p_po_line_fact, {"supplier_id"}, supplier_master, {"supplier_id"}, "sup", JoinKind.LeftOuter),
+    Expanded = Table.ExpandTableColumn(Merged, "sup", {"supplier_name", "category", "country"})
+in
+    Expanded
+
+// Repeat the Csv.Document pattern for invoice_lines, three_way_match_exceptions, payment_allocations, grn_lines, ncr_cases, product_bom.
+// Load: Close & Load To... > Only Create Connection + Add to Data Model. Build relationships as in docs/dashboards_excel_powerquery_streamlit.md.

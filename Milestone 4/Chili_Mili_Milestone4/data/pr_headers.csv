@@ -1,0 +1,218 @@
+pr_id,plant_id,requesting_department,created_date,priority,status
+PR-0000001,PLT-HUB,Production Planning,2024-06-24,Normal,approved
+PR-0000002,PLT-HUB,Production Planning,2024-05-02,Normal,approved
+PR-0000003,PLT-HUB,Production Planning,2024-06-13,Normal,approved
+PR-0000004,PLT-HUB,Production Planning,2024-06-21,Normal,approved
+PR-0000005,PLT-HUB,Production Planning,2024-05-30,Normal,approved
+PR-0000006,PLT-HUB,Production Planning,2024-05-09,Normal,approved
+PR-0000007,PLT-HUB,Production Planning,2024-05-15,Normal,approved
+PR-0000008,PLT-HUB,Production Planning,2024-06-08,Normal,approved
+PR-0000009,PLT-HUB,Production Planning,2024-07-02,Normal,approved
+PR-0000010,PLT-HUB,Production Planning,2024-05-22,Normal,approved
+PR-0000011,PLT-HUB,Production Planning,2024-07-08,Normal,approved
+PR-0000012,PLT-HUB,Production Planning,2024-07-16,Normal,approved
+PR-0000013,PLT-HUB,Production Planning,2024-07-22,Normal,approved
+PR-0000014,PLT-HUB,Production Planning,2024-07-31,Normal,approved
+PR-0000015,PLT-HUB,Production Planning,2024-08-06,Normal,approved
+PR-0000016,PLT-HUB,Production Planning,2024-08-14,Normal,approved
+PR-0000017,PLT-HUB,Production Planning,2024-08-19,Normal,approved
+PR-0000018,PLT-HUB,Production Planning,2024-08-26,Normal,approved
+PR-0000019,PLT-HUB,Production Planning,2024-09-04,Normal,approved
+PR-0000020,PLT-HUB,Production Planning,2024-09-10,Normal,approved
+PR-0000021,PLT-HUB,Production Planning,2024-09-18,Normal,approved
+PR-0000022,PLT-HUB,Production Planning,2024-09-24,Normal,approved
+PR-0000023,PLT-HUB,Production Planning,2024-10-01,Normal,approved
+PR-0000024,PLT-HUB,Production Planning,2024-10-07,Normal,approved
+PR-0000025,PLT-HUB,Production Planning,2024-10-16,Normal,approved
+PR-0000026,PLT-HUB,Production Planning,2024-10-22,Normal,approved
+PR-0000027,PLT-HUB,Production Planning,2024-10-28,Normal,approved
+PR-0000028,PLT-HUB,Production Planning,2024-11-05,Normal,approved
+PR-0000029,PLT-HUB,Production Planning,2024-11-11,Normal,approved
+PR-0000030,PLT-HUB,Production Planning,2024-11-18,Normal,approved
+PR-0000031,PLT-HUB,Production Planning,2024-11-26,Normal,approved
+PR-0000032,PLT-HUB,Production Planning,2024-12-04,Normal,approved
+PR-0000033,PLT-HUB,Production Planning,2024-12-11,Normal,approved
+PR-0000034,PLT-HUB,Production Planning,2024-12-16,Normal,approved
+PR-0000035,PLT-HUB,Production Planning,2024-12-24,Normal,approved
+PR-0000036,PLT-HUB,Production Planning,2024-12-30,Normal,approved
+PR-0000037,PLT-HUB,Production Planning,2025-01-06,Normal,approved
+PR-0000038,PLT-HUB,Production Planning,2025-01-14,Normal,approved
+PR-0000039,PLT-HUB,Production Planning,2025-01-21,Normal,approved
+PR-0000040,PLT-HUB,Production Planning,2025-01-27,Normal,approved
+PR-0000041,PLT-HUB,Production Planning,2025-02-03,Normal,approved
+PR-0000042,PLT-HUB,Production Planning,2025-02-10,Normal,approved
+PR-0000043,PLT-HUB,Production Planning,2025-02-19,Normal,approved
+PR-0000044,PLT-HUB,Production Planning,2025-02-25,Normal,approved
+PR-0000045,PLT-HUB,Production Planning,2025-03-05,Normal,approved
+PR-0000046,PLT-HUB,Production Planning,2025-03-12,Normal,approved
+PR-0000047,PLT-HUB,Production Planning,2025-03-17,Normal,approved
+PR-0000048,PLT-HUB,Production Planning,2025-03-24,Normal,approved
+PR-0000049,PLT-HUB,Production Planning,2025-03-31,Normal,approved
+PR-0000050,PLT-HUB,Production Planning,2025-04-08,Normal,approved
+PR-0000051,PLT-HUB,Production Planning,2025-04-14,Normal,approved
+PR-0000052,PLT-HUB,Production Planning,2025-04-21,Normal,approved
+PR-0000053,PLT-HUB,Production Planning,2025-04-28,Normal,approved
+PR-0000054,PLT-HUB,Production Planning,2025-05-06,Normal,approved
+PR-0000055,PLT-HUB,Production Planning,2025-05-12,Normal,approved
+PR-0000056,PLT-HUB,Production Planning,2025-05-20,Normal,approved
+PR-0000057,PLT-HUB,Production Planning,2025-05-28,Normal,approved
+PR-0000058,PLT-HUB,Production Planning,2025-06-02,Normal,approved
+PR-0000059,PLT-HUB,Production Planning,2025-06-09,Normal,approved
+PR-0000060,PLT-HUB,Production Planning,2025-06-17,Normal,approved
+PR-0000061,PLT-HUB,Production Planning,2025-06-23,Normal,approved
+PR-0000062,PLT-HUB,Production Planning,2025-06-30,Normal,approved
+PR-0000063,PLT-HUB,Production Planning,2025-07-07,Normal,approved
+PR-0000064,PLT-HUB,Production Planning,2025-07-14,Normal,approved
+PR-0000065,PLT-HUB,Production Planning,2025-07-21,Normal,approved
+PR-0000066,PLT-HUB,Production Planning,2025-07-28,Normal,approved
+PR-0000067,PLT-HUB,Production Planning,2025-08-04,Normal,approved
+PR-0000068,PLT-HUB,Production Planning,2025-08-11,Normal,approved
+PR-0000069,PLT-HUB,Production Planning,2025-08-18,Normal,approved
+PR-0000070,PLT-HUB,Production Planning,2025-08-26,Normal,approved
+PR-0000071,PLT-HUB,Production Planning,2025-09-01,Normal,approved
+PR-0000072,PLT-HUB,Production Planning,2025-09-08,Normal,approved
+PR-0000073,PLT-HUB,Production Planning,2025-09-16,Normal,approved
+PR-0000074,PLT-HUB,Production Planning,2025-09-22,Normal,approved
+PR-0000075,PLT-HUB,Production Planning,2025-09-29,Normal,approved
+PR-0000076,PLT-HUB,Production Planning,2025-10-06,Normal,approved
+PR-0000077,PLT-HUB,Production Planning,2025-10-14,Normal,approved
+PR-0000078,PLT-HUB,Production Planning,2025-10-21,Normal,approved
+PR-0000079,PLT-HUB,Production Planning,2025-10-27,Normal,approved
+PR-0000080,PLT-HUB,Production Planning,2025-11-03,Normal,approved
+PR-0000081,PLT-HUB,Production Planning,2025-11-10,Normal,approved
+PR-0000082,PLT-HUB,Production Planning,2025-11-18,Normal,approved
+PR-0000083,PLT-HUB,Production Planning,2025-11-24,Normal,approved
+PR-0000084,PLT-HUB,Production Planning,2025-12-01,Normal,approved
+PR-0000085,PLT-HUB,Production Planning,2025-12-08,Normal,approved
+PR-0000086,PLT-HUB,Production Planning,2025-12-15,Normal,approved
+PR-0000087,PLT-HUB,Production Planning,2025-12-22,Normal,approved
+PR-0000088,PLT-HUB,Production Planning,2025-12-30,Normal,approved
+PR-0000089,PLT-HUB,Production Planning,2026-01-07,Normal,approved
+PR-0000090,PLT-HUB,Production Planning,2026-01-14,Normal,approved
+PR-0000091,PLT-HUB,Production Planning,2026-01-19,Normal,approved
+PR-0000092,PLT-HUB,Production Planning,2026-01-26,Normal,approved
+PR-0000093,PLT-HUB,Production Planning,2026-02-03,Normal,approved
+PR-0000094,PLT-HUB,Production Planning,2026-02-09,Normal,approved
+PR-0000095,PLT-HUB,Production Planning,2026-02-16,Normal,approved
+PR-0000096,PLT-HUB,Production Planning,2026-02-23,Normal,approved
+PR-0000097,PLT-HUB,Production Planning,2026-03-02,Normal,approved
+PR-0000098,PLT-HUB,Production Planning,2026-03-09,Normal,approved
+PR-0000099,PLT-HUB,Production Planning,2026-03-16,Normal,approved
+PR-0000100,PLT-HUB,Production Planning,2026-03-23,Normal,approved
+PR-0000101,PLT-HUB,Production Planning,2026-03-30,Normal,approved
+PR-0000102,PLT-HUB,Production Planning,2026-04-07,Normal,approved
+PR-0000103,PLT-HUB,Production Planning,2026-04-13,Normal,approved
+PR-0000104,PLT-HUB,Production Planning,2026-04-23,Normal,approved
+PR-0000105,PLT-HUB,Production Planning,2026-04-29,Normal,approved
+PR-0000106,PLT-HUB,Production Planning,2026-05-04,Normal,approved
+PR-0000107,PLT-HUB,Production Planning,2026-05-13,Normal,approved
+PR-0000108,PLT-HUB,Production Planning,2026-05-24,Normal,approved
+PR-0000109,PLT-HUB,Production Planning,2026-05-26,Normal,approved
+PR-0000110,PLT-HUB,Production Planning,2026-06-01,Normal,approved
+PR-0000111,PLT-HUB,Production Planning,2026-06-08,Normal,approved
+PR-0000112,PLT-HUB,Production Planning,2026-06-15,Normal,approved
+PR-0000113,PLT-HUB,Production Planning,2026-06-22,Normal,approved
+PR-0000114,PLT-HUB,Maintenance,2024-08-10,High,approved
+PR-0000115,PLT-HUB,Maintenance,2024-10-16,High,approved
+PR-0000116,PLT-HUB,Maintenance,2024-10-23,High,approved
+PR-0000117,PLT-HUB,Maintenance,2024-10-28,High,approved
+PR-0000118,PLT-HUB,Maintenance,2024-11-07,High,approved
+PR-0000119,PLT-HUB,Maintenance,2024-11-18,High,approved
+PR-0000120,PLT-HUB,Maintenance,2024-12-11,High,approved
+PR-0000121,PLT-HUB,Maintenance,2024-12-16,High,approved
+PR-0000122,PLT-HUB,Maintenance,2025-01-22,High,approved
+PR-0000123,PLT-HUB,Maintenance,2025-02-04,High,approved
+PR-0000124,PLT-HUB,Maintenance,2025-03-03,High,approved
+PR-0000125,PLT-HUB,Maintenance,2025-03-18,High,approved
+PR-0000126,PLT-HUB,Maintenance,2025-03-31,High,approved
+PR-0000127,PLT-HUB,Maintenance,2025-04-09,High,approved
+PR-0000128,PLT-HUB,Maintenance,2025-04-19,High,approved
+PR-0000129,PLT-HUB,Maintenance,2025-05-15,High,approved
+PR-0000130,PLT-HUB,Maintenance,2025-05-27,High,approved
+PR-0000131,PLT-HUB,Maintenance,2025-06-12,High,approved
+PR-0000132,PLT-HUB,Maintenance,2025-08-08,High,approved
+PR-0000133,PLT-HUB,Maintenance,2025-08-23,High,approved
+PR-0000134,PLT-HUB,Maintenance,2025-09-03,High,approved
+PR-0000135,PLT-HUB,Maintenance,2025-09-29,High,approved
+PR-0000136,PLT-HUB,Maintenance,2025-10-17,High,approved
+PR-0000137,PLT-HUB,Maintenance,2025-11-03,High,approved
+PR-0000138,PLT-HUB,Maintenance,2025-11-24,High,approved
+PR-0000139,PLT-HUB,Maintenance,2025-12-18,High,approved
+PR-0000140,PLT-HUB,Maintenance,2025-12-27,High,approved
+PR-0000141,PLT-HUB,Maintenance,2025-12-30,High,approved
+PR-0000142,PLT-HUB,Maintenance,2026-01-06,High,approved
+PR-0000143,PLT-HUB,Maintenance,2026-01-12,High,approved
+PR-0000144,PLT-HUB,Maintenance,2026-01-21,High,approved
+PR-0000145,PLT-HUB,Maintenance,2026-02-14,High,approved
+PR-0000146,PLT-HUB,Maintenance,2026-02-19,High,approved
+PR-0000147,PLT-HUB,Maintenance,2026-03-02,High,approved
+PR-0000148,PLT-HUB,Maintenance,2026-03-18,High,approved
+PR-0000149,PLT-HUB,Maintenance,2026-03-23,High,approved
+PR-0000150,PLT-HUB,Maintenance,2026-04-03,High,approved
+PR-0000151,PLT-HUB,Maintenance,2026-04-18,High,approved
+PR-0000152,PLT-HUB,Maintenance,2026-04-25,High,approved
+PR-0000153,PLT-HUB,Maintenance,2026-04-30,High,approved
+PR-0000154,PLT-HUB,Maintenance,2026-05-13,High,approved
+PR-0000155,PLT-HUB,Maintenance,2026-05-22,High,approved
+PR-0000156,PLT-HUB,Maintenance,2026-06-10,High,approved
+PR-0000157,PLT-HUB,Maintenance,2026-06-16,High,approved
+PR-0000158,PLT-HUB,Maintenance,2026-06-27,High,approved
+PR-0000159,PLT-HUB,Maintenance,2024-07-03,High,approved
+PR-0000160,PLT-HUB,Maintenance,2024-07-10,High,approved
+PR-0000161,PLT-HUB,Maintenance,2024-07-19,High,approved
+PR-0000162,PLT-HUB,Maintenance,2024-07-22,High,approved
+PR-0000163,PLT-HUB,Maintenance,2024-08-02,High,approved
+PR-0000164,PLT-HUB,Maintenance,2024-08-15,High,approved
+PR-0000165,PLT-HUB,Maintenance,2024-08-24,High,approved
+PR-0000166,PLT-HUB,Maintenance,2024-08-28,High,approved
+PR-0000167,PLT-HUB,Maintenance,2024-09-06,High,approved
+PR-0000168,PLT-HUB,Maintenance,2024-09-13,High,approved
+PR-0000169,PLT-HUB,Maintenance,2024-09-16,High,approved
+PR-0000170,PLT-HUB,Maintenance,2024-09-23,High,approved
+PR-0000171,PLT-HUB,Maintenance,2024-09-30,High,approved
+PR-0000172,PLT-HUB,Maintenance,2024-10-07,High,approved
+PR-0000173,PLT-HUB,Maintenance,2024-11-16,High,approved
+PR-0000174,PLT-HUB,Maintenance,2024-11-30,High,approved
+PR-0000175,PLT-HUB,Maintenance,2024-12-06,High,approved
+PR-0000176,PLT-HUB,Maintenance,2024-12-24,High,approved
+PR-0000177,PLT-HUB,Maintenance,2024-12-31,High,approved
+PR-0000178,PLT-HUB,Maintenance,2025-01-11,High,approved
+PR-0000179,PLT-HUB,Maintenance,2025-01-15,High,approved
+PR-0000180,PLT-HUB,Maintenance,2025-01-28,High,approved
+PR-0000181,PLT-HUB,Maintenance,2025-02-15,High,approved
+PR-0000182,PLT-HUB,Maintenance,2025-02-22,High,approved
+PR-0000183,PLT-HUB,Maintenance,2025-03-01,High,approved
+PR-0000184,PLT-HUB,Maintenance,2025-03-12,High,approved
+PR-0000185,PLT-HUB,Maintenance,2025-03-26,High,approved
+PR-0000186,PLT-HUB,Maintenance,2025-04-21,High,approved
+PR-0000187,PLT-HUB,Maintenance,2025-04-29,High,approved
+PR-0000188,PLT-HUB,Maintenance,2025-05-07,High,approved
+PR-0000189,PLT-HUB,Maintenance,2025-05-19,High,approved
+PR-0000190,PLT-HUB,Maintenance,2025-06-02,High,approved
+PR-0000191,PLT-HUB,Maintenance,2025-06-17,High,approved
+PR-0000192,PLT-HUB,Maintenance,2025-06-27,High,approved
+PR-0000193,PLT-HUB,Maintenance,2025-06-30,High,approved
+PR-0000194,PLT-HUB,Maintenance,2025-07-12,High,approved
+PR-0000195,PLT-HUB,Maintenance,2025-07-18,High,approved
+PR-0000196,PLT-HUB,Maintenance,2025-07-24,High,approved
+PR-0000197,PLT-HUB,Maintenance,2025-07-31,High,approved
+PR-0000198,PLT-HUB,Maintenance,2025-08-16,High,approved
+PR-0000199,PLT-HUB,Maintenance,2025-08-27,High,approved
+PR-0000200,PLT-HUB,Maintenance,2025-09-12,High,approved
+PR-0000201,PLT-HUB,Maintenance,2025-09-16,High,approved
+PR-0000202,PLT-HUB,Maintenance,2025-09-22,High,approved
+PR-0000203,PLT-HUB,Maintenance,2025-10-09,High,approved
+PR-0000204,PLT-HUB,Maintenance,2025-10-23,High,approved
+PR-0000205,PLT-HUB,Maintenance,2025-10-27,High,approved
+PR-0000206,PLT-HUB,Maintenance,2025-11-15,High,approved
+PR-0000207,PLT-HUB,Maintenance,2025-11-20,High,approved
+PR-0000208,PLT-HUB,Maintenance,2025-12-03,High,approved
+PR-0000209,PLT-HUB,Maintenance,2025-12-11,High,approved
+PR-0000210,PLT-HUB,Maintenance,2026-01-26,High,approved
+PR-0000211,PLT-HUB,Maintenance,2026-02-04,High,approved
+PR-0000212,PLT-HUB,Maintenance,2026-02-23,High,approved
+PR-0000213,PLT-HUB,Maintenance,2026-03-11,High,approved
+PR-0000214,PLT-HUB,Maintenance,2026-04-08,High,approved
+PR-0000215,PLT-HUB,Maintenance,2026-05-05,High,approved
+PR-0000216,PLT-HUB,Maintenance,2026-05-29,High,approved
+PR-0000217,PLT-HUB,Maintenance,2026-06-05,High,approved

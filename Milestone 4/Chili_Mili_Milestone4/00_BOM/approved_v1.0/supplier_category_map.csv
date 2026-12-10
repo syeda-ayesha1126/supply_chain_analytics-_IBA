@@ -1,0 +1,36 @@
+material_id,supplier_category,origin,lead_low_days,lead_high_days,MOQ,MOQ_uom
+RM-001,Food-grade Glucose syrup supplier,Domestic/imported; assumed,3,7,250,kg
+RM-002,Food-grade Sugar supplier,Domestic/imported; assumed,3,7,500,kg
+RM-003,Food-grade Halal gelatin supplier,Domestic/imported; assumed,20,45,25,kg
+RM-004,Food-grade Corn starch supplier,Domestic/imported; assumed,3,10,25,kg
+RM-005,Internal utility - non-procured (excluded from PR/PO),none,0,0,0,kg
+RM-006,Food-grade Citric acid supplier,Domestic/imported; assumed,10,30,25,kg
+RM-007,Food-grade Lactic acid supplier,Domestic/imported; assumed,10,30,25,kg
+RM-008,Food-grade Fumaric acid supplier,Domestic/imported; assumed,10,30,25,kg
+RM-009,Food-grade Red chilli powder supplier,Domestic/imported; assumed,5,10,10,kg
+RM-010,Food-grade Tamarind flavour supplier,Domestic/imported; assumed,10,30,5,kg
+RM-011,Food-grade Food colour blend supplier,Domestic/imported; assumed,15,30,1,kg
+RM-012,Food-grade Vegetable fat supplier,Domestic/imported; assumed,3,7,20,kg
+RM-013,Food-grade Ascorbic acid supplier,Domestic/imported; assumed,15,30,1,kg
+PKG-001,Packaging converter/distributor,Domestic; assumed,7,15,100,kg
+PKG-002,Packaging converter/distributor,Domestic; assumed,5,10,500,pcs
+PKG-003,Packaging converter/distributor,Domestic; assumed,3,7,100,pcs
+PKG-004,Packaging converter/distributor,Domestic; assumed,2,5,1000,m
+PKG-005,Packaging converter/distributor,Domestic; assumed,2,5,500,pcs
+CON-001,Industrial hygiene or consumables supplier,Assumed,3,7,5,L
+CON-002,Industrial hygiene or consumables supplier,Assumed,3,7,20,L
+CON-003,Industrial hygiene or consumables supplier,Assumed,3,7,10,L
+CON-004,Industrial hygiene or consumables supplier,Assumed,3,7,0,L
+CON-005,Industrial hygiene or consumables supplier,Assumed,3,7,500,mL
+CON-006,Industrial hygiene or consumables supplier,Assumed,3,7,100,pairs
+SP-001,Industrial spare parts distributor,Domestic/imported; assumed,7,60,1,pcs
+SP-002,Industrial spare parts distributor,Domestic/imported; assumed,7,60,5,pcs
+SP-003,Industrial spare parts distributor,Domestic/imported; assumed,7,60,2,pcs
+SP-004,Industrial spare parts distributor,Domestic/imported; assumed,7,60,2,pcs
+SP-005,Industrial spare parts distributor,Domestic/imported; assumed,7,60,5,pcs
+SP-006,Industrial spare parts distributor,Domestic/imported; assumed,7,60,4,pcs
+SP-007,Industrial spare parts distributor,Domestic/imported; assumed,7,60,1,pcs
+SP-008,Industrial spare parts distributor,Domestic/imported; assumed,7,60,1,pcs
+SP-009,Industrial spare parts distributor,Domestic/imported; assumed,7,60,2,pcs
+SP-010,Industrial spare parts distributor,Domestic/imported; assumed,7,60,1,pcs
+CON-007,Food-grade Corn starch supplier,Domestic/imported; assumed,3,10,25,kg

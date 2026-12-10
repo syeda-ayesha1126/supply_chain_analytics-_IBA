@@ -1,0 +1,1127 @@
+communication_id,ncr_id,supplier_id,comm_date,direction,comm_type,channel,narrative
+COM-0000001,NCR-0000001,SUP-006,2024-07-11,IIL -> supplier,NCR notification,call + email,NCR NCR-0000001: Carton crush / ECT below spec; 208 pcs rejected; response requested within 7 days
+COM-0000002,NCR-0000001,SUP-006,2024-07-14,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000003,NCR-0000001,SUP-006,2024-07-16,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000004,NCR-0000001,SUP-006,2024-07-21,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0000005,NCR-0000001,SUP-006,2024-08-25,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000006,NCR-0000002,SUP-039,2024-07-07,IIL -> supplier,NCR notification,email,NCR NCR-0000002: Wrong artwork version; 74 pcs rejected; response requested within 7 days
+COM-0000007,NCR-0000002,SUP-039,2024-07-09,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000008,NCR-0000002,SUP-039,2024-07-11,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000009,NCR-0000002,SUP-039,2024-07-17,supplier -> IIL,corrective action plan,email,COA verification step
+COM-0000010,NCR-0000002,SUP-039,2024-08-09,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000011,NCR-0000003,SUP-021,2024-07-22,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000003: Roll core damaged; 1.019 kg rejected; response requested within 7 days
+COM-0000012,NCR-0000003,SUP-021,2024-07-22,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000013,NCR-0000003,SUP-021,2024-08-01,IIL -> supplier,reminder / escalation,email,No response received; escalated to supplier management
+COM-0000014,NCR-0000004,SUP-006,2024-07-22,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000004: Wrong artwork version; 41 pcs rejected; response requested within 7 days
+COM-0000015,NCR-0000004,SUP-006,2024-07-24,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000016,NCR-0000004,SUP-006,2024-08-05,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000017,NCR-0000004,SUP-006,2024-08-07,supplier -> IIL,corrective action plan,call + email,COA verification step
+COM-0000018,NCR-0000004,SUP-006,2024-09-10,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000019,NCR-0000005,SUP-013,2024-07-29,IIL -> supplier,NCR notification,call + email,NCR NCR-0000005: COA missing / mismatched; 1.904 kg rejected; response requested within 7 days
+COM-0000020,NCR-0000005,SUP-013,2024-08-01,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000021,NCR-0000005,SUP-013,2024-08-06,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000022,NCR-0000005,SUP-013,2024-08-13,supplier -> IIL,corrective action plan,supplier portal,COA verification step
+COM-0000023,NCR-0000005,SUP-013,2024-08-29,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000024,NCR-0000006,SUP-001,2024-08-02,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000006: Moisture above spec; 0.783 kg rejected; response requested within 7 days
+COM-0000025,NCR-0000006,SUP-001,2024-08-05,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000026,NCR-0000006,SUP-001,2024-08-15,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000027,NCR-0000006,SUP-001,2024-08-19,supplier -> IIL,corrective action plan,supplier portal,Supplier SPC on critical parameter
+COM-0000028,NCR-0000006,SUP-001,2024-08-29,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000029,NCR-0000007,SUP-018,2024-08-02,IIL -> supplier,NCR notification,call + email,NCR NCR-0000007: Moisture above spec; 0.984 kg rejected; response requested within 7 days
+COM-0000030,NCR-0000007,SUP-018,2024-08-04,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000031,NCR-0000007,SUP-018,2024-08-09,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000032,NCR-0000007,SUP-018,2024-08-12,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000033,NCR-0000007,SUP-018,2024-08-25,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000034,NCR-0000008,SUP-006,2024-08-07,IIL -> supplier,NCR notification,call + email,NCR NCR-0000008: Carton crush / ECT below spec; 189 pcs rejected; response requested within 7 days
+COM-0000035,NCR-0000008,SUP-006,2024-08-09,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000036,NCR-0000008,SUP-006,2024-08-11,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000037,NCR-0000008,SUP-006,2024-08-17,supplier -> IIL,corrective action plan,supplier portal,Operator retraining
+COM-0000038,NCR-0000008,SUP-006,2024-08-21,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000039,NCR-0000009,SUP-047,2024-08-14,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000009: Moisture above spec; 5.311 kg rejected; response requested within 7 days
+COM-0000040,NCR-0000009,SUP-047,2024-08-16,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000041,NCR-0000009,SUP-047,2024-08-20,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000042,NCR-0000009,SUP-047,2024-08-26,supplier -> IIL,corrective action plan,email,COA verification step
+COM-0000043,NCR-0000009,SUP-047,2024-09-19,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000044,NCR-0000010,SUP-010,2024-08-11,IIL -> supplier,NCR notification,email,NCR NCR-0000010: Carton crush / ECT below spec; 27 pcs rejected; response requested within 7 days
+COM-0000045,NCR-0000010,SUP-010,2024-08-13,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000046,NCR-0000010,SUP-010,2024-08-16,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000047,NCR-0000010,SUP-010,2024-08-23,supplier -> IIL,corrective action plan,supplier portal,COA verification step
+COM-0000048,NCR-0000010,SUP-010,2024-09-11,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000049,NCR-0000011,SUP-006,2024-08-13,IIL -> supplier,NCR notification,email,NCR NCR-0000011: Roll core damaged; 468 pcs rejected; response requested within 7 days
+COM-0000050,NCR-0000011,SUP-006,2024-08-15,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000051,NCR-0000011,SUP-006,2024-08-20,supplier -> IIL,response,supplier portal,"Supplier disputed, joint retest agreed"
+COM-0000052,NCR-0000011,SUP-006,2024-08-24,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000053,NCR-0000011,SUP-006,2024-09-29,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000054,NCR-0000012,SUP-039,2024-08-06,IIL -> supplier,NCR notification,email,NCR NCR-0000012: Roll core damaged; 60 pcs rejected; response requested within 7 days
+COM-0000055,NCR-0000012,SUP-039,2024-08-07,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000056,NCR-0000012,SUP-039,2024-08-10,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000057,NCR-0000012,SUP-039,2024-08-15,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0000058,NCR-0000012,SUP-039,2024-08-25,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000059,NCR-0000013,SUP-047,2024-08-10,IIL -> supplier,NCR notification,email,NCR NCR-0000013: Moisture above spec; 25.004 kg rejected; response requested within 7 days
+COM-0000060,NCR-0000013,SUP-047,2024-08-11,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000061,NCR-0000013,SUP-047,2024-08-16,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000062,NCR-0000013,SUP-047,2024-08-22,supplier -> IIL,corrective action plan,supplier portal,Supplier SPC on critical parameter
+COM-0000063,NCR-0000013,SUP-047,2024-08-29,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000064,NCR-0000014,SUP-010,2024-08-18,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000014: Roll core damaged; 10 pcs rejected; response requested within 7 days
+COM-0000065,NCR-0000014,SUP-010,2024-08-18,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000066,NCR-0000014,SUP-010,2024-08-20,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000067,NCR-0000014,SUP-010,2024-08-26,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0000068,NCR-0000014,SUP-010,2024-09-18,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000069,NCR-0000015,SUP-018,2024-08-22,IIL -> supplier,NCR notification,email,NCR NCR-0000015: Bloom strength below spec; 0.662 kg rejected; response requested within 7 days
+COM-0000070,NCR-0000015,SUP-018,2024-08-22,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000071,NCR-0000015,SUP-018,2024-09-01,IIL -> supplier,reminder / escalation,call + email,No response received; escalated to supplier management
+COM-0000072,NCR-0000016,SUP-003,2024-08-29,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000016: Colour off-shade; 0.948 kg rejected; response requested within 7 days
+COM-0000073,NCR-0000016,SUP-003,2024-09-08,IIL -> supplier,reminder / escalation,email,No response received; escalated to supplier management
+COM-0000074,NCR-0000017,SUP-037,2024-08-24,IIL -> supplier,NCR notification,email,NCR NCR-0000017: Roll core damaged; 23 pcs rejected; response requested within 7 days
+COM-0000075,NCR-0000017,SUP-037,2024-08-27,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000076,NCR-0000017,SUP-037,2024-08-31,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000077,NCR-0000017,SUP-037,2024-09-04,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0000078,NCR-0000018,SUP-038,2024-08-19,IIL -> supplier,NCR notification,email,NCR NCR-0000018: Wrong artwork version; 53.48 m rejected; response requested within 7 days
+COM-0000079,NCR-0000018,SUP-038,2024-08-21,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000080,NCR-0000018,SUP-038,2024-08-29,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000081,NCR-0000018,SUP-038,2024-09-01,supplier -> IIL,corrective action plan,supplier portal,Operator retraining
+COM-0000082,NCR-0000018,SUP-038,2024-09-09,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000083,NCR-0000019,SUP-021,2024-08-24,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000019: Print registration off; 1.598 kg rejected; response requested within 7 days
+COM-0000084,NCR-0000019,SUP-021,2024-08-26,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000085,NCR-0000019,SUP-021,2024-08-31,supplier -> IIL,response,email,"Supplier disputed, joint retest agreed"
+COM-0000086,NCR-0000019,SUP-021,2024-09-04,supplier -> IIL,corrective action plan,supplier portal,COA verification step
+COM-0000087,NCR-0000019,SUP-021,2024-09-19,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000088,NCR-0000020,SUP-013,2024-08-24,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000020: Bloom strength below spec; 0.116 kg rejected; response requested within 7 days
+COM-0000089,NCR-0000020,SUP-013,2024-08-25,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000090,NCR-0000020,SUP-013,2024-08-26,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000091,NCR-0000020,SUP-013,2024-08-30,supplier -> IIL,corrective action plan,supplier portal,COA verification step
+COM-0000092,NCR-0000020,SUP-013,2024-09-08,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000093,NCR-0000021,SUP-006,2024-09-02,IIL -> supplier,NCR notification,call + email,NCR NCR-0000021: Seal strength low; 612 pcs rejected; response requested within 7 days
+COM-0000094,NCR-0000021,SUP-006,2024-09-03,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000095,NCR-0000021,SUP-006,2024-09-07,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000096,NCR-0000021,SUP-006,2024-09-09,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0000097,NCR-0000021,SUP-006,2024-10-15,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000098,NCR-0000022,SUP-010,2024-08-26,IIL -> supplier,NCR notification,email,NCR NCR-0000022: Print registration off; 13 pcs rejected; response requested within 7 days
+COM-0000099,NCR-0000022,SUP-010,2024-08-29,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000100,NCR-0000022,SUP-010,2024-09-05,supplier -> IIL,response,supplier portal,"Supplier disputed, joint retest agreed"
+COM-0000101,NCR-0000022,SUP-010,2024-09-08,supplier -> IIL,corrective action plan,supplier portal,COA verification step
+COM-0000102,NCR-0000022,SUP-010,2024-09-19,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000103,NCR-0000023,SUP-021,2024-08-31,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000023: Seal strength low; 1.854 kg rejected; response requested within 7 days
+COM-0000104,NCR-0000023,SUP-021,2024-09-02,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000105,NCR-0000023,SUP-021,2024-09-03,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000106,NCR-0000023,SUP-021,2024-09-08,supplier -> IIL,corrective action plan,supplier portal,Additional pre-dispatch inspection
+COM-0000107,NCR-0000023,SUP-021,2024-09-27,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000108,NCR-0000024,SUP-039,2024-08-29,IIL -> supplier,NCR notification,call + email,NCR NCR-0000024: Carton crush / ECT below spec; 20 pcs rejected; response requested within 7 days
+COM-0000109,NCR-0000024,SUP-039,2024-08-29,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000110,NCR-0000024,SUP-039,2024-09-12,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000111,NCR-0000024,SUP-039,2024-09-17,supplier -> IIL,corrective action plan,call + email,Supplier SPC on critical parameter
+COM-0000112,NCR-0000024,SUP-039,2024-10-07,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000113,NCR-0000025,SUP-022,2024-09-09,IIL -> supplier,NCR notification,call + email,NCR NCR-0000025: COA missing / mismatched; 64.687 kg rejected; response requested within 7 days
+COM-0000114,NCR-0000025,SUP-022,2024-09-12,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000115,NCR-0000025,SUP-022,2024-09-22,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000116,NCR-0000025,SUP-022,2024-09-24,supplier -> IIL,corrective action plan,call + email,COA verification step
+COM-0000117,NCR-0000026,SUP-043,2024-09-13,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000026: Moisture above spec; 3.225 kg rejected; response requested within 7 days
+COM-0000118,NCR-0000026,SUP-043,2024-09-15,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000119,NCR-0000026,SUP-043,2024-09-16,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000120,NCR-0000026,SUP-043,2024-09-20,supplier -> IIL,corrective action plan,email,COA verification step
+COM-0000121,NCR-0000026,SUP-043,2024-09-27,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000122,NCR-0000027,SUP-013,2024-09-01,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000027: Bloom strength below spec; 1.268 kg rejected; response requested within 7 days
+COM-0000123,NCR-0000027,SUP-013,2024-09-01,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000124,NCR-0000027,SUP-013,2024-09-09,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000125,NCR-0000027,SUP-013,2024-09-15,supplier -> IIL,corrective action plan,supplier portal,Additional pre-dispatch inspection
+COM-0000126,NCR-0000027,SUP-013,2024-10-14,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000127,NCR-0000028,SUP-026,2024-09-10,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000028: Foreign matter detected; 50.092 kg rejected; response requested within 7 days
+COM-0000128,NCR-0000028,SUP-026,2024-09-13,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000129,NCR-0000028,SUP-026,2024-09-16,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000130,NCR-0000028,SUP-026,2024-09-20,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0000131,NCR-0000028,SUP-026,2024-09-23,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000132,NCR-0000029,SUP-006,2024-09-21,IIL -> supplier,NCR notification,email,NCR NCR-0000029: Seal strength low; 174 pcs rejected; response requested within 7 days
+COM-0000133,NCR-0000029,SUP-006,2024-09-22,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000134,NCR-0000029,SUP-006,2024-09-28,supplier -> IIL,response,email,"Supplier disputed, joint retest agreed"
+COM-0000135,NCR-0000029,SUP-006,2024-10-01,supplier -> IIL,corrective action plan,call + email,Supplier SPC on critical parameter
+COM-0000136,NCR-0000029,SUP-006,2024-10-25,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000137,NCR-0000030,SUP-047,2024-10-06,IIL -> supplier,NCR notification,call + email,NCR NCR-0000030: Moisture above spec; 31.611 kg rejected; response requested within 7 days
+COM-0000138,NCR-0000030,SUP-047,2024-10-08,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000139,NCR-0000030,SUP-047,2024-10-20,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000140,NCR-0000030,SUP-047,2024-10-23,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0000141,NCR-0000030,SUP-047,2024-11-15,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000142,NCR-0000031,SUP-001,2024-10-02,IIL -> supplier,NCR notification,call + email,NCR NCR-0000031: Foreign matter detected; 1.513 kg rejected; response requested within 7 days
+COM-0000143,NCR-0000031,SUP-001,2024-10-05,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000144,NCR-0000031,SUP-001,2024-10-12,IIL -> supplier,reminder / escalation,email,No response received; escalated to supplier management
+COM-0000145,NCR-0000032,SUP-022,2024-10-06,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000032: Colour off-shade; 30.459 kg rejected; response requested within 7 days
+COM-0000146,NCR-0000032,SUP-022,2024-10-07,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000147,NCR-0000032,SUP-022,2024-10-12,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000148,NCR-0000032,SUP-022,2024-10-16,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0000149,NCR-0000032,SUP-022,2024-10-26,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000150,NCR-0000033,SUP-047,2024-10-01,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000033: COA missing / mismatched; 19.079 kg rejected; response requested within 7 days
+COM-0000151,NCR-0000033,SUP-047,2024-10-03,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000152,NCR-0000033,SUP-047,2024-10-04,supplier -> IIL,response,email,"Supplier disputed, joint retest agreed"
+COM-0000153,NCR-0000033,SUP-047,2024-10-07,supplier -> IIL,corrective action plan,call + email,Additional pre-dispatch inspection
+COM-0000154,NCR-0000033,SUP-047,2024-11-12,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000155,NCR-0000034,SUP-013,2024-10-12,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000034: Colour off-shade; 1.574 kg rejected; response requested within 7 days
+COM-0000156,NCR-0000034,SUP-013,2024-10-12,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000157,NCR-0000034,SUP-013,2024-10-25,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000158,NCR-0000034,SUP-013,2024-10-28,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000159,NCR-0000035,SUP-039,2024-10-06,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000035: Seal strength low; 31 pcs rejected; response requested within 7 days
+COM-0000160,NCR-0000035,SUP-039,2024-10-09,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000161,NCR-0000035,SUP-039,2024-10-13,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000162,NCR-0000035,SUP-039,2024-10-17,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000163,NCR-0000035,SUP-039,2024-11-20,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000164,NCR-0000036,SUP-027,2024-10-18,IIL -> supplier,NCR notification,call + email,NCR NCR-0000036: COA missing / mismatched; 153.911 kg rejected; response requested within 7 days
+COM-0000165,NCR-0000036,SUP-027,2024-10-19,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000166,NCR-0000036,SUP-027,2024-10-26,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000167,NCR-0000036,SUP-027,2024-11-01,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000168,NCR-0000036,SUP-027,2024-11-21,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000169,NCR-0000037,SUP-013,2024-10-22,IIL -> supplier,NCR notification,email,NCR NCR-0000037: Foreign matter detected; 0.323 kg rejected; response requested within 7 days
+COM-0000170,NCR-0000037,SUP-013,2024-10-23,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000171,NCR-0000037,SUP-013,2024-10-24,supplier -> IIL,response,supplier portal,"Supplier disputed, joint retest agreed"
+COM-0000172,NCR-0000037,SUP-013,2024-10-26,supplier -> IIL,corrective action plan,supplier portal,Supplier SPC on critical parameter
+COM-0000173,NCR-0000037,SUP-013,2024-10-31,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000174,NCR-0000038,SUP-039,2024-10-29,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000038: Wrong artwork version; 3 pcs rejected; response requested within 7 days
+COM-0000175,NCR-0000038,SUP-039,2024-10-31,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000176,NCR-0000038,SUP-039,2024-11-02,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000177,NCR-0000038,SUP-039,2024-11-04,supplier -> IIL,corrective action plan,supplier portal,COA verification step
+COM-0000178,NCR-0000038,SUP-039,2024-11-25,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000179,NCR-0000039,SUP-005,2024-11-05,IIL -> supplier,NCR notification,call + email,NCR NCR-0000039: Print registration off; 662 pcs rejected; response requested within 7 days
+COM-0000180,NCR-0000039,SUP-005,2024-11-15,IIL -> supplier,reminder / escalation,supplier portal,No response received; escalated to supplier management
+COM-0000181,NCR-0000040,SUP-021,2024-11-20,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000040: Print registration off; 7.701 kg rejected; response requested within 7 days
+COM-0000182,NCR-0000040,SUP-021,2024-11-20,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000183,NCR-0000040,SUP-021,2024-11-30,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000184,NCR-0000040,SUP-021,2024-12-03,supplier -> IIL,corrective action plan,supplier portal,Supplier SPC on critical parameter
+COM-0000185,NCR-0000040,SUP-021,2025-01-06,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000186,NCR-0000041,SUP-008,2024-11-15,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000041: Moisture above spec; 0.54 kg rejected; response requested within 7 days
+COM-0000187,NCR-0000041,SUP-008,2024-11-15,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000188,NCR-0000041,SUP-008,2024-11-25,IIL -> supplier,reminder / escalation,call + email,No response received; escalated to supplier management
+COM-0000189,NCR-0000042,SUP-021,2024-11-13,IIL -> supplier,NCR notification,call + email,NCR NCR-0000042: Wrong artwork version; 3.72 kg rejected; response requested within 7 days
+COM-0000190,NCR-0000042,SUP-021,2024-11-16,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000191,NCR-0000042,SUP-021,2024-11-25,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000192,NCR-0000042,SUP-021,2024-12-02,supplier -> IIL,corrective action plan,supplier portal,Operator retraining
+COM-0000193,NCR-0000042,SUP-021,2024-12-27,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000194,NCR-0000043,SUP-047,2024-11-18,IIL -> supplier,NCR notification,call + email,NCR NCR-0000043: Moisture above spec; 37.208 kg rejected; response requested within 7 days
+COM-0000195,NCR-0000043,SUP-047,2024-11-21,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000196,NCR-0000043,SUP-047,2024-11-22,supplier -> IIL,response,call + email,"Supplier disputed, joint retest agreed"
+COM-0000197,NCR-0000043,SUP-047,2024-11-29,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000198,NCR-0000043,SUP-047,2024-12-22,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000199,NCR-0000044,SUP-041,2024-11-28,IIL -> supplier,NCR notification,email,NCR NCR-0000044: Bloom strength below spec; 2.911 kg rejected; response requested within 7 days
+COM-0000200,NCR-0000044,SUP-041,2024-11-28,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000201,NCR-0000044,SUP-041,2024-12-11,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000202,NCR-0000044,SUP-041,2024-12-14,supplier -> IIL,corrective action plan,email,Additional pre-dispatch inspection
+COM-0000203,NCR-0000044,SUP-041,2025-01-07,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000204,NCR-0000045,SUP-038,2024-11-24,IIL -> supplier,NCR notification,email,NCR NCR-0000045: Wrong artwork version; 11.177 m rejected; response requested within 7 days
+COM-0000205,NCR-0000045,SUP-038,2024-11-25,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000206,NCR-0000045,SUP-038,2024-11-29,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000207,NCR-0000045,SUP-038,2024-12-06,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000208,NCR-0000045,SUP-038,2024-12-29,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000209,NCR-0000046,SUP-013,2024-12-01,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000046: Bloom strength below spec; 2.067 kg rejected; response requested within 7 days
+COM-0000210,NCR-0000046,SUP-013,2024-12-03,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000211,NCR-0000046,SUP-013,2024-12-11,IIL -> supplier,reminder / escalation,email,No response received; escalated to supplier management
+COM-0000212,NCR-0000047,SUP-039,2024-12-06,IIL -> supplier,NCR notification,email,NCR NCR-0000047: Wrong artwork version; 18 pcs rejected; response requested within 7 days
+COM-0000213,NCR-0000047,SUP-039,2024-12-07,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000214,NCR-0000047,SUP-039,2024-12-12,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000215,NCR-0000047,SUP-039,2024-12-18,supplier -> IIL,corrective action plan,email,Additional pre-dispatch inspection
+COM-0000216,NCR-0000047,SUP-039,2025-01-04,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000217,NCR-0000048,SUP-021,2024-12-08,IIL -> supplier,NCR notification,call + email,NCR NCR-0000048: Wrong artwork version; 1.633 kg rejected; response requested within 7 days
+COM-0000218,NCR-0000048,SUP-021,2024-12-08,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000219,NCR-0000048,SUP-021,2024-12-20,supplier -> IIL,response,email,"Supplier disputed, joint retest agreed"
+COM-0000220,NCR-0000048,SUP-021,2024-12-22,supplier -> IIL,corrective action plan,email,COA verification step
+COM-0000221,NCR-0000048,SUP-021,2025-01-08,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000222,NCR-0000049,SUP-006,2024-12-10,IIL -> supplier,NCR notification,call + email,NCR NCR-0000049: Print registration off; 60 pcs rejected; response requested within 7 days
+COM-0000223,NCR-0000049,SUP-006,2024-12-13,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000224,NCR-0000049,SUP-006,2024-12-15,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000225,NCR-0000049,SUP-006,2024-12-22,supplier -> IIL,corrective action plan,supplier portal,Additional pre-dispatch inspection
+COM-0000226,NCR-0000049,SUP-006,2025-01-18,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000227,NCR-0000050,SUP-006,2024-12-15,IIL -> supplier,NCR notification,email,NCR NCR-0000050: Seal strength low; 224 pcs rejected; response requested within 7 days
+COM-0000228,NCR-0000050,SUP-006,2024-12-16,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000229,NCR-0000050,SUP-006,2024-12-17,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000230,NCR-0000050,SUP-006,2024-12-21,supplier -> IIL,corrective action plan,call + email,Supplier SPC on critical parameter
+COM-0000231,NCR-0000051,SUP-006,2024-12-17,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000051: Wrong artwork version; 167 pcs rejected; response requested within 7 days
+COM-0000232,NCR-0000051,SUP-006,2024-12-20,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000233,NCR-0000051,SUP-006,2024-12-23,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000234,NCR-0000051,SUP-006,2024-12-27,supplier -> IIL,corrective action plan,email,Additional pre-dispatch inspection
+COM-0000235,NCR-0000051,SUP-006,2025-01-06,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000236,NCR-0000052,SUP-006,2025-01-01,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000052: Roll core damaged; 208 pcs rejected; response requested within 7 days
+COM-0000237,NCR-0000052,SUP-006,2025-01-01,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000238,NCR-0000052,SUP-006,2025-01-11,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000239,NCR-0000052,SUP-006,2025-01-17,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0000240,NCR-0000052,SUP-006,2025-01-30,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000241,NCR-0000053,SUP-015,2025-01-05,IIL -> supplier,NCR notification,email,NCR NCR-0000053: Colour off-shade; 0.364 kg rejected; response requested within 7 days
+COM-0000242,NCR-0000053,SUP-015,2025-01-06,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000243,NCR-0000053,SUP-015,2025-01-14,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000244,NCR-0000053,SUP-015,2025-01-16,supplier -> IIL,corrective action plan,email,COA verification step
+COM-0000245,NCR-0000053,SUP-015,2025-02-11,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000246,NCR-0000054,SUP-002,2025-01-06,IIL -> supplier,NCR notification,email,NCR NCR-0000054: COA missing / mismatched; 3.811 kg rejected; response requested within 7 days
+COM-0000247,NCR-0000054,SUP-002,2025-01-08,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000248,NCR-0000054,SUP-002,2025-01-18,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000249,NCR-0000054,SUP-002,2025-01-21,supplier -> IIL,corrective action plan,email,Additional pre-dispatch inspection
+COM-0000250,NCR-0000054,SUP-002,2025-02-03,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000251,NCR-0000055,SUP-015,2024-12-30,IIL -> supplier,NCR notification,call + email,NCR NCR-0000055: COA missing / mismatched; 0.993 kg rejected; response requested within 7 days
+COM-0000252,NCR-0000055,SUP-015,2025-01-01,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000253,NCR-0000055,SUP-015,2025-01-09,IIL -> supplier,reminder / escalation,email,No response received; escalated to supplier management
+COM-0000254,NCR-0000056,SUP-010,2025-01-09,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000056: Carton crush / ECT below spec; 20 pcs rejected; response requested within 7 days
+COM-0000255,NCR-0000056,SUP-010,2025-01-12,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000256,NCR-0000056,SUP-010,2025-01-14,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000257,NCR-0000056,SUP-010,2025-01-19,supplier -> IIL,corrective action plan,call + email,COA verification step
+COM-0000258,NCR-0000057,SUP-039,2025-01-12,IIL -> supplier,NCR notification,call + email,NCR NCR-0000057: Carton crush / ECT below spec; 21 pcs rejected; response requested within 7 days
+COM-0000259,NCR-0000057,SUP-039,2025-01-15,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000260,NCR-0000057,SUP-039,2025-01-26,supplier -> IIL,response,supplier portal,"Supplier disputed, joint retest agreed"
+COM-0000261,NCR-0000057,SUP-039,2025-01-30,supplier -> IIL,corrective action plan,supplier portal,Additional pre-dispatch inspection
+COM-0000262,NCR-0000057,SUP-039,2025-03-07,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000263,NCR-0000058,SUP-019,2025-01-04,IIL -> supplier,NCR notification,call + email,NCR NCR-0000058: Carton crush / ECT below spec; 6.005 kg rejected; response requested within 7 days
+COM-0000264,NCR-0000058,SUP-019,2025-01-05,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000265,NCR-0000058,SUP-019,2025-01-11,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000266,NCR-0000058,SUP-019,2025-01-13,supplier -> IIL,corrective action plan,supplier portal,Additional pre-dispatch inspection
+COM-0000267,NCR-0000058,SUP-019,2025-02-16,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000268,NCR-0000059,SUP-041,2025-01-23,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000059: Foreign matter detected; 0.095 kg rejected; response requested within 7 days
+COM-0000269,NCR-0000059,SUP-041,2025-01-23,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000270,NCR-0000059,SUP-041,2025-02-03,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000271,NCR-0000059,SUP-041,2025-02-05,supplier -> IIL,corrective action plan,email,Additional pre-dispatch inspection
+COM-0000272,NCR-0000059,SUP-041,2025-02-21,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000273,NCR-0000060,SUP-002,2025-01-23,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000060: Moisture above spec; 0.607 kg rejected; response requested within 7 days
+COM-0000274,NCR-0000060,SUP-002,2025-01-23,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000275,NCR-0000060,SUP-002,2025-01-31,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000276,NCR-0000060,SUP-002,2025-02-07,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000277,NCR-0000060,SUP-002,2025-02-25,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000278,NCR-0000061,SUP-004,2025-01-25,IIL -> supplier,NCR notification,email,NCR NCR-0000061: Print registration off; 66 pcs rejected; response requested within 7 days
+COM-0000279,NCR-0000061,SUP-004,2025-01-28,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000280,NCR-0000061,SUP-004,2025-01-31,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000281,NCR-0000061,SUP-004,2025-02-02,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0000282,NCR-0000061,SUP-004,2025-02-08,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000283,NCR-0000062,SUP-008,2025-01-29,IIL -> supplier,NCR notification,call + email,NCR NCR-0000062: Colour off-shade; 0.482 kg rejected; response requested within 7 days
+COM-0000284,NCR-0000062,SUP-008,2025-01-30,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000285,NCR-0000062,SUP-008,2025-02-04,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000286,NCR-0000062,SUP-008,2025-02-10,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0000287,NCR-0000062,SUP-008,2025-03-11,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000288,NCR-0000063,SUP-019,2025-02-04,IIL -> supplier,NCR notification,call + email,NCR NCR-0000063: Roll core damaged; 0.694 kg rejected; response requested within 7 days
+COM-0000289,NCR-0000063,SUP-019,2025-02-07,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000290,NCR-0000063,SUP-019,2025-02-14,supplier -> IIL,response,supplier portal,"Supplier disputed, joint retest agreed"
+COM-0000291,NCR-0000063,SUP-019,2025-02-18,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0000292,NCR-0000063,SUP-019,2025-03-21,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000293,NCR-0000064,SUP-039,2025-02-02,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000064: Seal strength low; 28 pcs rejected; response requested within 7 days
+COM-0000294,NCR-0000064,SUP-039,2025-02-04,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000295,NCR-0000064,SUP-039,2025-02-15,supplier -> IIL,response,email,"Supplier disputed, joint retest agreed"
+COM-0000296,NCR-0000064,SUP-039,2025-02-18,supplier -> IIL,corrective action plan,email,COA verification step
+COM-0000297,NCR-0000064,SUP-039,2025-02-22,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000298,NCR-0000065,SUP-039,2025-02-10,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000065: Carton crush / ECT below spec; 58 pcs rejected; response requested within 7 days
+COM-0000299,NCR-0000065,SUP-039,2025-02-11,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000300,NCR-0000065,SUP-039,2025-02-17,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000301,NCR-0000065,SUP-039,2025-02-21,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0000302,NCR-0000065,SUP-039,2025-03-06,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000303,NCR-0000066,SUP-024,2025-02-19,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000066: Moisture above spec; 10.839 kg rejected; response requested within 7 days
+COM-0000304,NCR-0000066,SUP-024,2025-02-21,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000305,NCR-0000066,SUP-024,2025-02-22,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000306,NCR-0000066,SUP-024,2025-03-01,supplier -> IIL,corrective action plan,supplier portal,Additional pre-dispatch inspection
+COM-0000307,NCR-0000066,SUP-024,2025-04-01,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000308,NCR-0000067,SUP-006,2025-02-22,IIL -> supplier,NCR notification,email,NCR NCR-0000067: Wrong artwork version; 225 pcs rejected; response requested within 7 days
+COM-0000309,NCR-0000067,SUP-006,2025-02-23,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000310,NCR-0000067,SUP-006,2025-03-05,supplier -> IIL,response,call + email,"Supplier disputed, joint retest agreed"
+COM-0000311,NCR-0000067,SUP-006,2025-03-12,supplier -> IIL,corrective action plan,call + email,Additional pre-dispatch inspection
+COM-0000312,NCR-0000067,SUP-006,2025-03-18,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000313,NCR-0000068,SUP-004,2025-02-20,IIL -> supplier,NCR notification,email,NCR NCR-0000068: Wrong artwork version; 72 pcs rejected; response requested within 7 days
+COM-0000314,NCR-0000068,SUP-004,2025-02-23,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000315,NCR-0000068,SUP-004,2025-02-24,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000316,NCR-0000068,SUP-004,2025-02-28,supplier -> IIL,corrective action plan,call + email,Operator retraining
+COM-0000317,NCR-0000068,SUP-004,2025-03-19,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000318,NCR-0000069,SUP-051,2025-02-27,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000069: Moisture above spec; 0.223 kg rejected; response requested within 7 days
+COM-0000319,NCR-0000069,SUP-051,2025-03-01,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000320,NCR-0000069,SUP-051,2025-03-10,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000321,NCR-0000069,SUP-051,2025-03-13,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000322,NCR-0000069,SUP-051,2025-04-16,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000323,NCR-0000070,SUP-004,2025-03-09,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000070: Print registration off; 355 pcs rejected; response requested within 7 days
+COM-0000324,NCR-0000070,SUP-004,2025-03-09,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000325,NCR-0000070,SUP-004,2025-03-17,supplier -> IIL,response,supplier portal,"Supplier disputed, joint retest agreed"
+COM-0000326,NCR-0000070,SUP-004,2025-03-23,supplier -> IIL,corrective action plan,supplier portal,Operator retraining
+COM-0000327,NCR-0000070,SUP-004,2025-03-28,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000328,NCR-0000071,SUP-004,2025-03-01,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000071: Seal strength low; 114 pcs rejected; response requested within 7 days
+COM-0000329,NCR-0000071,SUP-004,2025-03-04,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000330,NCR-0000071,SUP-004,2025-03-12,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000331,NCR-0000071,SUP-004,2025-03-14,supplier -> IIL,corrective action plan,supplier portal,Operator retraining
+COM-0000332,NCR-0000071,SUP-004,2025-04-12,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000333,NCR-0000072,SUP-019,2025-03-01,IIL -> supplier,NCR notification,email,NCR NCR-0000072: Print registration off; 2.111 kg rejected; response requested within 7 days
+COM-0000334,NCR-0000072,SUP-019,2025-03-11,IIL -> supplier,reminder / escalation,supplier portal,No response received; escalated to supplier management
+COM-0000335,NCR-0000073,SUP-019,2025-03-08,IIL -> supplier,NCR notification,email,NCR NCR-0000073: Wrong artwork version; 5.584 kg rejected; response requested within 7 days
+COM-0000336,NCR-0000073,SUP-019,2025-03-09,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000337,NCR-0000073,SUP-019,2025-03-15,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000338,NCR-0000073,SUP-019,2025-03-20,supplier -> IIL,corrective action plan,email,Additional pre-dispatch inspection
+COM-0000339,NCR-0000073,SUP-019,2025-03-22,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000340,NCR-0000074,SUP-041,2025-03-05,IIL -> supplier,NCR notification,call + email,NCR NCR-0000074: Bloom strength below spec; 5.333 kg rejected; response requested within 7 days
+COM-0000341,NCR-0000074,SUP-041,2025-03-07,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000342,NCR-0000074,SUP-041,2025-03-13,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000343,NCR-0000074,SUP-041,2025-03-18,supplier -> IIL,corrective action plan,call + email,Additional pre-dispatch inspection
+COM-0000344,NCR-0000074,SUP-041,2025-04-02,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000345,NCR-0000075,SUP-039,2025-03-08,IIL -> supplier,NCR notification,email,NCR NCR-0000075: Wrong artwork version; 109 pcs rejected; response requested within 7 days
+COM-0000346,NCR-0000075,SUP-039,2025-03-10,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000347,NCR-0000075,SUP-039,2025-03-22,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000348,NCR-0000075,SUP-039,2025-03-24,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0000349,NCR-0000075,SUP-039,2025-04-22,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000350,NCR-0000076,SUP-039,2025-03-13,IIL -> supplier,NCR notification,call + email,NCR NCR-0000076: Seal strength low; 8 pcs rejected; response requested within 7 days
+COM-0000351,NCR-0000076,SUP-039,2025-03-14,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000352,NCR-0000076,SUP-039,2025-03-26,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000353,NCR-0000076,SUP-039,2025-03-29,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0000354,NCR-0000076,SUP-039,2025-04-12,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000355,NCR-0000077,SUP-026,2025-03-13,IIL -> supplier,NCR notification,call + email,NCR NCR-0000077: Bloom strength below spec; 70.425 kg rejected; response requested within 7 days
+COM-0000356,NCR-0000077,SUP-026,2025-03-23,IIL -> supplier,reminder / escalation,supplier portal,No response received; escalated to supplier management
+COM-0000357,NCR-0000078,SUP-038,2025-03-16,IIL -> supplier,NCR notification,call + email,NCR NCR-0000078: Wrong artwork version; 27.843 m rejected; response requested within 7 days
+COM-0000358,NCR-0000078,SUP-038,2025-03-18,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000359,NCR-0000078,SUP-038,2025-03-29,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000360,NCR-0000078,SUP-038,2025-04-02,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000361,NCR-0000078,SUP-038,2025-04-20,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000362,NCR-0000079,SUP-038,2025-03-14,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000079: Carton crush / ECT below spec; 10.28 m rejected; response requested within 7 days
+COM-0000363,NCR-0000079,SUP-038,2025-03-14,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000364,NCR-0000079,SUP-038,2025-03-26,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000365,NCR-0000079,SUP-038,2025-03-28,supplier -> IIL,corrective action plan,email,Additional pre-dispatch inspection
+COM-0000366,NCR-0000079,SUP-038,2025-04-28,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000367,NCR-0000080,SUP-039,2025-03-08,IIL -> supplier,NCR notification,email,NCR NCR-0000080: Roll core damaged; 12 pcs rejected; response requested within 7 days
+COM-0000368,NCR-0000080,SUP-039,2025-03-10,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000369,NCR-0000080,SUP-039,2025-03-19,supplier -> IIL,response,call + email,"Supplier disputed, joint retest agreed"
+COM-0000370,NCR-0000080,SUP-039,2025-03-26,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000371,NCR-0000080,SUP-039,2025-04-14,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000372,NCR-0000081,SUP-039,2025-03-28,IIL -> supplier,NCR notification,email,NCR NCR-0000081: Roll core damaged; 129 pcs rejected; response requested within 7 days
+COM-0000373,NCR-0000081,SUP-039,2025-03-28,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000374,NCR-0000081,SUP-039,2025-04-04,supplier -> IIL,response,supplier portal,"Supplier disputed, joint retest agreed"
+COM-0000375,NCR-0000081,SUP-039,2025-04-06,supplier -> IIL,corrective action plan,email,COA verification step
+COM-0000376,NCR-0000081,SUP-039,2025-04-22,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000377,NCR-0000082,SUP-006,2025-03-24,IIL -> supplier,NCR notification,email,NCR NCR-0000082: Seal strength low; 180 pcs rejected; response requested within 7 days
+COM-0000378,NCR-0000082,SUP-006,2025-03-26,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000379,NCR-0000082,SUP-006,2025-03-30,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000380,NCR-0000082,SUP-006,2025-04-02,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0000381,NCR-0000082,SUP-006,2025-04-24,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000382,NCR-0000083,SUP-004,2025-03-20,IIL -> supplier,NCR notification,email,NCR NCR-0000083: Carton crush / ECT below spec; 222 pcs rejected; response requested within 7 days
+COM-0000383,NCR-0000083,SUP-004,2025-03-21,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000384,NCR-0000083,SUP-004,2025-03-27,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000385,NCR-0000083,SUP-004,2025-03-30,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0000386,NCR-0000083,SUP-004,2025-04-18,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000387,NCR-0000084,SUP-051,2025-03-24,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000084: COA missing / mismatched; 0.211 kg rejected; response requested within 7 days
+COM-0000388,NCR-0000084,SUP-051,2025-03-24,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000389,NCR-0000084,SUP-051,2025-03-29,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000390,NCR-0000084,SUP-051,2025-04-01,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0000391,NCR-0000084,SUP-051,2025-04-27,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000392,NCR-0000085,SUP-004,2025-04-06,IIL -> supplier,NCR notification,email,NCR NCR-0000085: Roll core damaged; 497 pcs rejected; response requested within 7 days
+COM-0000393,NCR-0000085,SUP-004,2025-04-09,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000394,NCR-0000085,SUP-004,2025-04-10,supplier -> IIL,response,email,"Supplier disputed, joint retest agreed"
+COM-0000395,NCR-0000085,SUP-004,2025-04-15,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0000396,NCR-0000085,SUP-004,2025-05-13,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000397,NCR-0000086,SUP-019,2025-04-09,IIL -> supplier,NCR notification,call + email,NCR NCR-0000086: Wrong artwork version; 2.653 kg rejected; response requested within 7 days
+COM-0000398,NCR-0000086,SUP-019,2025-04-09,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000399,NCR-0000086,SUP-019,2025-04-16,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000400,NCR-0000086,SUP-019,2025-04-23,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0000401,NCR-0000086,SUP-019,2025-05-11,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000402,NCR-0000087,SUP-004,2025-04-08,IIL -> supplier,NCR notification,call + email,NCR NCR-0000087: Carton crush / ECT below spec; 272 pcs rejected; response requested within 7 days
+COM-0000403,NCR-0000087,SUP-004,2025-04-11,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000404,NCR-0000087,SUP-004,2025-04-18,supplier -> IIL,response,call + email,"Supplier disputed, joint retest agreed"
+COM-0000405,NCR-0000087,SUP-004,2025-04-24,supplier -> IIL,corrective action plan,call + email,Supplier SPC on critical parameter
+COM-0000406,NCR-0000088,SUP-039,2025-04-11,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000088: Print registration off; 12 pcs rejected; response requested within 7 days
+COM-0000407,NCR-0000088,SUP-039,2025-04-13,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000408,NCR-0000088,SUP-039,2025-04-24,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000409,NCR-0000088,SUP-039,2025-05-01,supplier -> IIL,corrective action plan,call + email,Operator retraining
+COM-0000410,NCR-0000088,SUP-039,2025-05-17,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000411,NCR-0000089,SUP-004,2025-04-22,IIL -> supplier,NCR notification,call + email,NCR NCR-0000089: Wrong artwork version; 71 pcs rejected; response requested within 7 days
+COM-0000412,NCR-0000089,SUP-004,2025-04-22,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000413,NCR-0000089,SUP-004,2025-04-24,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000414,NCR-0000089,SUP-004,2025-04-30,supplier -> IIL,corrective action plan,supplier portal,Additional pre-dispatch inspection
+COM-0000415,NCR-0000089,SUP-004,2025-05-26,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000416,NCR-0000090,SUP-039,2025-04-20,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000090: Carton crush / ECT below spec; 22 pcs rejected; response requested within 7 days
+COM-0000417,NCR-0000090,SUP-039,2025-04-23,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000418,NCR-0000090,SUP-039,2025-04-28,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000419,NCR-0000090,SUP-039,2025-05-05,supplier -> IIL,corrective action plan,supplier portal,Supplier SPC on critical parameter
+COM-0000420,NCR-0000090,SUP-039,2025-05-10,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000421,NCR-0000091,SUP-004,2025-04-29,IIL -> supplier,NCR notification,call + email,NCR NCR-0000091: Roll core damaged; 293 pcs rejected; response requested within 7 days
+COM-0000422,NCR-0000091,SUP-004,2025-05-01,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000423,NCR-0000091,SUP-004,2025-05-04,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000424,NCR-0000091,SUP-004,2025-05-09,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0000425,NCR-0000091,SUP-004,2025-05-13,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000426,NCR-0000092,SUP-003,2025-05-02,IIL -> supplier,NCR notification,email,NCR NCR-0000092: Colour off-shade; 0.595 kg rejected; response requested within 7 days
+COM-0000427,NCR-0000092,SUP-003,2025-05-02,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000428,NCR-0000092,SUP-003,2025-05-09,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000429,NCR-0000092,SUP-003,2025-05-13,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000430,NCR-0000092,SUP-003,2025-05-29,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000431,NCR-0000093,SUP-018,2025-05-01,IIL -> supplier,NCR notification,email,NCR NCR-0000093: Bloom strength below spec; 0.19 kg rejected; response requested within 7 days
+COM-0000432,NCR-0000093,SUP-018,2025-05-02,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000433,NCR-0000093,SUP-018,2025-05-06,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000434,NCR-0000093,SUP-018,2025-05-09,supplier -> IIL,corrective action plan,call + email,Supplier SPC on critical parameter
+COM-0000435,NCR-0000093,SUP-018,2025-05-27,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000436,NCR-0000094,SUP-003,2025-05-01,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000094: COA missing / mismatched; 1.346 kg rejected; response requested within 7 days
+COM-0000437,NCR-0000094,SUP-003,2025-05-03,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000438,NCR-0000094,SUP-003,2025-05-15,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000439,NCR-0000094,SUP-003,2025-05-21,supplier -> IIL,corrective action plan,supplier portal,COA verification step
+COM-0000440,NCR-0000094,SUP-003,2025-05-25,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000441,NCR-0000095,SUP-039,2025-05-14,IIL -> supplier,NCR notification,call + email,NCR NCR-0000095: Roll core damaged; 78 pcs rejected; response requested within 7 days
+COM-0000442,NCR-0000095,SUP-039,2025-05-14,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000443,NCR-0000095,SUP-039,2025-05-19,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000444,NCR-0000095,SUP-039,2025-05-25,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0000445,NCR-0000095,SUP-039,2025-06-14,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000446,NCR-0000096,SUP-004,2025-05-15,IIL -> supplier,NCR notification,call + email,NCR NCR-0000096: Print registration off; 93 pcs rejected; response requested within 7 days
+COM-0000447,NCR-0000096,SUP-004,2025-05-17,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000448,NCR-0000096,SUP-004,2025-05-27,supplier -> IIL,response,supplier portal,"Supplier disputed, joint retest agreed"
+COM-0000449,NCR-0000096,SUP-004,2025-06-01,supplier -> IIL,corrective action plan,supplier portal,COA verification step
+COM-0000450,NCR-0000096,SUP-004,2025-06-23,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000451,NCR-0000097,SUP-008,2025-05-16,IIL -> supplier,NCR notification,email,NCR NCR-0000097: Colour off-shade; 0.167 kg rejected; response requested within 7 days
+COM-0000452,NCR-0000097,SUP-008,2025-05-19,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000453,NCR-0000097,SUP-008,2025-05-28,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000454,NCR-0000097,SUP-008,2025-06-03,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0000455,NCR-0000097,SUP-008,2025-06-07,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000456,NCR-0000098,SUP-018,2025-05-15,IIL -> supplier,NCR notification,email,NCR NCR-0000098: Colour off-shade; 1.372 kg rejected; response requested within 7 days
+COM-0000457,NCR-0000098,SUP-018,2025-05-18,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000458,NCR-0000098,SUP-018,2025-05-19,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000459,NCR-0000098,SUP-018,2025-05-26,supplier -> IIL,corrective action plan,call + email,Operator retraining
+COM-0000460,NCR-0000098,SUP-018,2025-06-12,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000461,NCR-0000099,SUP-038,2025-05-20,IIL -> supplier,NCR notification,email,NCR NCR-0000099: Wrong artwork version; 142.53 m rejected; response requested within 7 days
+COM-0000462,NCR-0000099,SUP-038,2025-05-20,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000463,NCR-0000099,SUP-038,2025-05-26,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000464,NCR-0000099,SUP-038,2025-05-30,supplier -> IIL,corrective action plan,call + email,Additional pre-dispatch inspection
+COM-0000465,NCR-0000099,SUP-038,2025-06-02,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000466,NCR-0000100,SUP-018,2025-05-24,IIL -> supplier,NCR notification,call + email,NCR NCR-0000100: Colour off-shade; 0.868 kg rejected; response requested within 7 days
+COM-0000467,NCR-0000100,SUP-018,2025-05-27,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000468,NCR-0000100,SUP-018,2025-05-28,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000469,NCR-0000100,SUP-018,2025-05-31,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000470,NCR-0000100,SUP-018,2025-06-26,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000471,NCR-0000101,SUP-010,2025-05-30,IIL -> supplier,NCR notification,call + email,NCR NCR-0000101: Wrong artwork version; 31 pcs rejected; response requested within 7 days
+COM-0000472,NCR-0000101,SUP-010,2025-05-31,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000473,NCR-0000101,SUP-010,2025-06-04,supplier -> IIL,response,email,"Supplier disputed, joint retest agreed"
+COM-0000474,NCR-0000101,SUP-010,2025-06-06,supplier -> IIL,corrective action plan,supplier portal,Supplier SPC on critical parameter
+COM-0000475,NCR-0000101,SUP-010,2025-06-10,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000476,NCR-0000102,SUP-038,2025-05-25,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000102: Carton crush / ECT below spec; 41.661 m rejected; response requested within 7 days
+COM-0000477,NCR-0000102,SUP-038,2025-05-27,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000478,NCR-0000102,SUP-038,2025-05-28,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000479,NCR-0000102,SUP-038,2025-05-31,supplier -> IIL,corrective action plan,supplier portal,COA verification step
+COM-0000480,NCR-0000102,SUP-038,2025-06-18,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000481,NCR-0000103,SUP-039,2025-05-31,IIL -> supplier,NCR notification,call + email,NCR NCR-0000103: Wrong artwork version; 40 pcs rejected; response requested within 7 days
+COM-0000482,NCR-0000103,SUP-039,2025-06-01,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000483,NCR-0000103,SUP-039,2025-06-10,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000484,NCR-0000103,SUP-039,2025-06-13,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0000485,NCR-0000103,SUP-039,2025-07-11,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000486,NCR-0000104,SUP-026,2025-05-30,IIL -> supplier,NCR notification,email,NCR NCR-0000104: Moisture above spec; 10.93 kg rejected; response requested within 7 days
+COM-0000487,NCR-0000104,SUP-026,2025-05-30,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000488,NCR-0000104,SUP-026,2025-06-05,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000489,NCR-0000104,SUP-026,2025-06-07,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000490,NCR-0000104,SUP-026,2025-07-04,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000491,NCR-0000105,SUP-004,2025-05-29,IIL -> supplier,NCR notification,email,NCR NCR-0000105: Seal strength low; 88 pcs rejected; response requested within 7 days
+COM-0000492,NCR-0000105,SUP-004,2025-05-30,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000493,NCR-0000105,SUP-004,2025-06-01,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000494,NCR-0000105,SUP-004,2025-06-05,supplier -> IIL,corrective action plan,email,Additional pre-dispatch inspection
+COM-0000495,NCR-0000105,SUP-004,2025-06-11,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000496,NCR-0000106,SUP-019,2025-06-09,IIL -> supplier,NCR notification,call + email,NCR NCR-0000106: Carton crush / ECT below spec; 2.765 kg rejected; response requested within 7 days
+COM-0000497,NCR-0000106,SUP-019,2025-06-11,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000498,NCR-0000106,SUP-019,2025-06-22,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000499,NCR-0000106,SUP-019,2025-06-26,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0000500,NCR-0000106,SUP-019,2025-06-30,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000501,NCR-0000107,SUP-018,2025-06-11,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000107: Bloom strength below spec; 0.539 kg rejected; response requested within 7 days
+COM-0000502,NCR-0000107,SUP-018,2025-06-13,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000503,NCR-0000107,SUP-018,2025-06-21,IIL -> supplier,reminder / escalation,call + email,No response received; escalated to supplier management
+COM-0000504,NCR-0000108,SUP-004,2025-06-10,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000108: Wrong artwork version; 154 pcs rejected; response requested within 7 days
+COM-0000505,NCR-0000108,SUP-004,2025-06-12,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000506,NCR-0000108,SUP-004,2025-06-20,IIL -> supplier,reminder / escalation,supplier portal,No response received; escalated to supplier management
+COM-0000507,NCR-0000109,SUP-019,2025-06-11,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000109: Seal strength low; 3.822 kg rejected; response requested within 7 days
+COM-0000508,NCR-0000109,SUP-019,2025-06-13,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000509,NCR-0000109,SUP-019,2025-06-13,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000510,NCR-0000109,SUP-019,2025-06-18,supplier -> IIL,corrective action plan,call + email,Additional pre-dispatch inspection
+COM-0000511,NCR-0000109,SUP-019,2025-07-02,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000512,NCR-0000110,SUP-026,2025-06-11,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000110: COA missing / mismatched; 106.424 kg rejected; response requested within 7 days
+COM-0000513,NCR-0000110,SUP-026,2025-06-13,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000514,NCR-0000110,SUP-026,2025-06-20,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000515,NCR-0000110,SUP-026,2025-06-22,supplier -> IIL,corrective action plan,supplier portal,Operator retraining
+COM-0000516,NCR-0000110,SUP-026,2025-07-06,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000517,NCR-0000111,SUP-004,2025-06-19,IIL -> supplier,NCR notification,call + email,NCR NCR-0000111: Seal strength low; 563 pcs rejected; response requested within 7 days
+COM-0000518,NCR-0000111,SUP-004,2025-06-21,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000519,NCR-0000111,SUP-004,2025-06-29,IIL -> supplier,reminder / escalation,supplier portal,No response received; escalated to supplier management
+COM-0000520,NCR-0000112,SUP-004,2025-06-27,IIL -> supplier,NCR notification,email,NCR NCR-0000112: Carton crush / ECT below spec; 716 pcs rejected; response requested within 7 days
+COM-0000521,NCR-0000112,SUP-004,2025-06-30,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000522,NCR-0000112,SUP-004,2025-07-06,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000523,NCR-0000112,SUP-004,2025-07-11,supplier -> IIL,corrective action plan,call + email,Additional pre-dispatch inspection
+COM-0000524,NCR-0000112,SUP-004,2025-08-03,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000525,NCR-0000113,SUP-001,2025-07-10,IIL -> supplier,NCR notification,call + email,NCR NCR-0000113: Foreign matter detected; 3.515 kg rejected; response requested within 7 days
+COM-0000526,NCR-0000113,SUP-001,2025-07-13,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000527,NCR-0000113,SUP-001,2025-07-22,supplier -> IIL,response,call + email,"Supplier disputed, joint retest agreed"
+COM-0000528,NCR-0000113,SUP-001,2025-07-25,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000529,NCR-0000113,SUP-001,2025-08-07,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000530,NCR-0000114,SUP-005,2025-07-05,IIL -> supplier,NCR notification,email,NCR NCR-0000114: Carton crush / ECT below spec; 185 pcs rejected; response requested within 7 days
+COM-0000531,NCR-0000114,SUP-005,2025-07-07,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000532,NCR-0000114,SUP-005,2025-07-11,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000533,NCR-0000114,SUP-005,2025-07-14,supplier -> IIL,corrective action plan,email,COA verification step
+COM-0000534,NCR-0000114,SUP-005,2025-08-07,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000535,NCR-0000115,SUP-005,2025-07-04,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000115: Carton crush / ECT below spec; 394 pcs rejected; response requested within 7 days
+COM-0000536,NCR-0000115,SUP-005,2025-07-06,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000537,NCR-0000115,SUP-005,2025-07-06,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000538,NCR-0000115,SUP-005,2025-07-11,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000539,NCR-0000115,SUP-005,2025-08-10,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000540,NCR-0000116,SUP-045,2025-07-10,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000116: Bloom strength below spec; 7.368 kg rejected; response requested within 7 days
+COM-0000541,NCR-0000116,SUP-045,2025-07-10,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000542,NCR-0000116,SUP-045,2025-07-15,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000543,NCR-0000116,SUP-045,2025-07-19,supplier -> IIL,corrective action plan,supplier portal,Supplier SPC on critical parameter
+COM-0000544,NCR-0000116,SUP-045,2025-07-28,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000545,NCR-0000117,SUP-038,2025-07-11,IIL -> supplier,NCR notification,email,NCR NCR-0000117: Print registration off; 58 pcs rejected; response requested within 7 days
+COM-0000546,NCR-0000117,SUP-038,2025-07-13,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000547,NCR-0000117,SUP-038,2025-07-13,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000548,NCR-0000117,SUP-038,2025-07-18,supplier -> IIL,corrective action plan,call + email,COA verification step
+COM-0000549,NCR-0000117,SUP-038,2025-07-24,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000550,NCR-0000118,SUP-002,2025-07-17,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000118: COA missing / mismatched; 4.85 kg rejected; response requested within 7 days
+COM-0000551,NCR-0000118,SUP-002,2025-07-19,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000552,NCR-0000118,SUP-002,2025-07-27,IIL -> supplier,reminder / escalation,call + email,No response received; escalated to supplier management
+COM-0000553,NCR-0000119,SUP-024,2025-08-03,IIL -> supplier,NCR notification,call + email,NCR NCR-0000119: Moisture above spec; 11.003 kg rejected; response requested within 7 days
+COM-0000554,NCR-0000119,SUP-024,2025-08-03,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000555,NCR-0000119,SUP-024,2025-08-17,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000556,NCR-0000119,SUP-024,2025-08-20,supplier -> IIL,corrective action plan,supplier portal,Additional pre-dispatch inspection
+COM-0000557,NCR-0000119,SUP-024,2025-09-06,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000558,NCR-0000120,SUP-010,2025-07-25,IIL -> supplier,NCR notification,call + email,NCR NCR-0000120: Print registration off; 48 pcs rejected; response requested within 7 days
+COM-0000559,NCR-0000120,SUP-010,2025-07-27,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000560,NCR-0000120,SUP-010,2025-08-06,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000561,NCR-0000120,SUP-010,2025-08-09,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0000562,NCR-0000120,SUP-010,2025-09-04,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000563,NCR-0000121,SUP-016,2025-07-27,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000121: Moisture above spec; 0.149 kg rejected; response requested within 7 days
+COM-0000564,NCR-0000121,SUP-016,2025-07-29,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000565,NCR-0000121,SUP-016,2025-08-10,supplier -> IIL,response,call + email,"Supplier disputed, joint retest agreed"
+COM-0000566,NCR-0000121,SUP-016,2025-08-13,supplier -> IIL,corrective action plan,call + email,Operator retraining
+COM-0000567,NCR-0000121,SUP-016,2025-09-19,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000568,NCR-0000122,SUP-038,2025-08-02,IIL -> supplier,NCR notification,call + email,NCR NCR-0000122: Carton crush / ECT below spec; 58.726 m rejected; response requested within 7 days
+COM-0000569,NCR-0000122,SUP-038,2025-08-02,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000570,NCR-0000122,SUP-038,2025-08-07,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000571,NCR-0000122,SUP-038,2025-08-14,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0000572,NCR-0000122,SUP-038,2025-08-20,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000573,NCR-0000123,SUP-043,2025-08-01,IIL -> supplier,NCR notification,email,NCR NCR-0000123: Foreign matter detected; 28.852 kg rejected; response requested within 7 days
+COM-0000574,NCR-0000123,SUP-043,2025-08-03,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000575,NCR-0000123,SUP-043,2025-08-09,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000576,NCR-0000123,SUP-043,2025-08-16,supplier -> IIL,corrective action plan,call + email,COA verification step
+COM-0000577,NCR-0000124,SUP-005,2025-08-04,IIL -> supplier,NCR notification,email,NCR NCR-0000124: Seal strength low; 182 pcs rejected; response requested within 7 days
+COM-0000578,NCR-0000124,SUP-005,2025-08-05,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000579,NCR-0000124,SUP-005,2025-08-17,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000580,NCR-0000124,SUP-005,2025-08-23,supplier -> IIL,corrective action plan,email,COA verification step
+COM-0000581,NCR-0000125,SUP-037,2025-08-10,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000125: Wrong artwork version; 31.252 m rejected; response requested within 7 days
+COM-0000582,NCR-0000125,SUP-037,2025-08-10,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000583,NCR-0000125,SUP-037,2025-08-19,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000584,NCR-0000125,SUP-037,2025-08-23,supplier -> IIL,corrective action plan,supplier portal,Additional pre-dispatch inspection
+COM-0000585,NCR-0000125,SUP-037,2025-09-18,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000586,NCR-0000126,SUP-024,2025-08-19,IIL -> supplier,NCR notification,call + email,NCR NCR-0000126: Bloom strength below spec; 33.993 kg rejected; response requested within 7 days
+COM-0000587,NCR-0000126,SUP-024,2025-08-20,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000588,NCR-0000126,SUP-024,2025-08-23,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000589,NCR-0000126,SUP-024,2025-08-28,supplier -> IIL,corrective action plan,supplier portal,Operator retraining
+COM-0000590,NCR-0000126,SUP-024,2025-08-31,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000591,NCR-0000127,SUP-041,2025-08-20,IIL -> supplier,NCR notification,call + email,NCR NCR-0000127: Colour off-shade; 2.293 kg rejected; response requested within 7 days
+COM-0000592,NCR-0000127,SUP-041,2025-08-30,IIL -> supplier,reminder / escalation,call + email,No response received; escalated to supplier management
+COM-0000593,NCR-0000128,SUP-005,2025-08-18,IIL -> supplier,NCR notification,call + email,NCR NCR-0000128: Print registration off; 416 pcs rejected; response requested within 7 days
+COM-0000594,NCR-0000128,SUP-005,2025-08-18,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000595,NCR-0000128,SUP-005,2025-08-31,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000596,NCR-0000128,SUP-005,2025-09-02,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000597,NCR-0000128,SUP-005,2025-10-02,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000598,NCR-0000129,SUP-019,2025-09-05,IIL -> supplier,NCR notification,call + email,NCR NCR-0000129: Seal strength low; 2.632 kg rejected; response requested within 7 days
+COM-0000599,NCR-0000129,SUP-019,2025-09-06,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000600,NCR-0000129,SUP-019,2025-09-14,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000601,NCR-0000129,SUP-019,2025-09-20,supplier -> IIL,corrective action plan,supplier portal,Additional pre-dispatch inspection
+COM-0000602,NCR-0000129,SUP-019,2025-09-22,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000603,NCR-0000130,SUP-038,2025-08-27,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000130: Carton crush / ECT below spec; 52.683 m rejected; response requested within 7 days
+COM-0000604,NCR-0000130,SUP-038,2025-08-30,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000605,NCR-0000130,SUP-038,2025-09-02,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000606,NCR-0000130,SUP-038,2025-09-08,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000607,NCR-0000130,SUP-038,2025-09-15,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000608,NCR-0000131,SUP-019,2025-08-28,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000131: Roll core damaged; 2.138 kg rejected; response requested within 7 days
+COM-0000609,NCR-0000131,SUP-019,2025-08-29,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000610,NCR-0000131,SUP-019,2025-09-11,supplier -> IIL,response,email,"Supplier disputed, joint retest agreed"
+COM-0000611,NCR-0000131,SUP-019,2025-09-14,supplier -> IIL,corrective action plan,email,COA verification step
+COM-0000612,NCR-0000131,SUP-019,2025-09-18,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000613,NCR-0000132,SUP-038,2025-08-27,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000132: Roll core damaged; 52.317 m rejected; response requested within 7 days
+COM-0000614,NCR-0000132,SUP-038,2025-08-28,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000615,NCR-0000132,SUP-038,2025-09-09,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000616,NCR-0000132,SUP-038,2025-09-11,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0000617,NCR-0000132,SUP-038,2025-09-17,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000618,NCR-0000133,SUP-016,2025-09-09,IIL -> supplier,NCR notification,email,NCR NCR-0000133: COA missing / mismatched; 0.205 kg rejected; response requested within 7 days
+COM-0000619,NCR-0000133,SUP-016,2025-09-10,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000620,NCR-0000133,SUP-016,2025-09-16,supplier -> IIL,response,email,"Supplier disputed, joint retest agreed"
+COM-0000621,NCR-0000133,SUP-016,2025-09-23,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000622,NCR-0000133,SUP-016,2025-09-23,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000623,NCR-0000134,SUP-016,2025-09-04,IIL -> supplier,NCR notification,call + email,NCR NCR-0000134: Colour off-shade; 0.697 kg rejected; response requested within 7 days
+COM-0000624,NCR-0000134,SUP-016,2025-09-06,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000625,NCR-0000134,SUP-016,2025-09-06,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000626,NCR-0000134,SUP-016,2025-09-13,supplier -> IIL,corrective action plan,call + email,Operator retraining
+COM-0000627,NCR-0000134,SUP-016,2025-10-01,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000628,NCR-0000135,SUP-019,2025-09-05,IIL -> supplier,NCR notification,call + email,NCR NCR-0000135: Wrong artwork version; 1.757 kg rejected; response requested within 7 days
+COM-0000629,NCR-0000135,SUP-019,2025-09-06,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000630,NCR-0000135,SUP-019,2025-09-19,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000631,NCR-0000135,SUP-019,2025-09-26,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0000632,NCR-0000135,SUP-019,2025-10-11,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000633,NCR-0000136,SUP-010,2025-09-08,IIL -> supplier,NCR notification,email,NCR NCR-0000136: Seal strength low; 18 pcs rejected; response requested within 7 days
+COM-0000634,NCR-0000136,SUP-010,2025-09-08,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000635,NCR-0000136,SUP-010,2025-09-13,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000636,NCR-0000136,SUP-010,2025-09-20,supplier -> IIL,corrective action plan,call + email,Supplier SPC on critical parameter
+COM-0000637,NCR-0000136,SUP-010,2025-10-18,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000638,NCR-0000137,SUP-005,2025-09-13,IIL -> supplier,NCR notification,call + email,NCR NCR-0000137: Carton crush / ECT below spec; 186 pcs rejected; response requested within 7 days
+COM-0000639,NCR-0000137,SUP-005,2025-09-13,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000640,NCR-0000137,SUP-005,2025-09-23,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000641,NCR-0000137,SUP-005,2025-09-26,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0000642,NCR-0000137,SUP-005,2025-10-06,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000643,NCR-0000138,SUP-009,2025-09-15,IIL -> supplier,NCR notification,email,NCR NCR-0000138: COA missing / mismatched; 0.195 kg rejected; response requested within 7 days
+COM-0000644,NCR-0000138,SUP-009,2025-09-17,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000645,NCR-0000138,SUP-009,2025-09-20,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000646,NCR-0000138,SUP-009,2025-09-26,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0000647,NCR-0000138,SUP-009,2025-10-27,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000648,NCR-0000139,SUP-019,2025-09-18,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000139: Carton crush / ECT below spec; 2.162 kg rejected; response requested within 7 days
+COM-0000649,NCR-0000139,SUP-019,2025-09-20,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000650,NCR-0000139,SUP-019,2025-09-29,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000651,NCR-0000139,SUP-019,2025-10-02,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0000652,NCR-0000140,SUP-045,2025-09-22,IIL -> supplier,NCR notification,call + email,NCR NCR-0000140: Bloom strength below spec; 25.932 kg rejected; response requested within 7 days
+COM-0000653,NCR-0000140,SUP-045,2025-09-23,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000654,NCR-0000140,SUP-045,2025-10-04,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000655,NCR-0000140,SUP-045,2025-10-09,supplier -> IIL,corrective action plan,call + email,Supplier SPC on critical parameter
+COM-0000656,NCR-0000140,SUP-045,2025-11-08,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000657,NCR-0000141,SUP-038,2025-09-28,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000141: Roll core damaged; 78.773 m rejected; response requested within 7 days
+COM-0000658,NCR-0000141,SUP-038,2025-09-30,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000659,NCR-0000141,SUP-038,2025-10-05,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000660,NCR-0000141,SUP-038,2025-10-12,supplier -> IIL,corrective action plan,supplier portal,Operator retraining
+COM-0000661,NCR-0000141,SUP-038,2025-11-11,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000662,NCR-0000142,SUP-038,2025-09-25,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000142: Roll core damaged; 5.163 m rejected; response requested within 7 days
+COM-0000663,NCR-0000142,SUP-038,2025-09-25,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000664,NCR-0000142,SUP-038,2025-10-09,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000665,NCR-0000142,SUP-038,2025-10-14,supplier -> IIL,corrective action plan,call + email,COA verification step
+COM-0000666,NCR-0000142,SUP-038,2025-11-05,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000667,NCR-0000143,SUP-038,2025-10-02,IIL -> supplier,NCR notification,email,NCR NCR-0000143: Seal strength low; 43 pcs rejected; response requested within 7 days
+COM-0000668,NCR-0000143,SUP-038,2025-10-04,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000669,NCR-0000143,SUP-038,2025-10-05,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000670,NCR-0000143,SUP-038,2025-10-11,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0000671,NCR-0000143,SUP-038,2025-10-12,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000672,NCR-0000144,SUP-005,2025-10-03,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000144: Carton crush / ECT below spec; 454 pcs rejected; response requested within 7 days
+COM-0000673,NCR-0000144,SUP-005,2025-10-06,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000674,NCR-0000144,SUP-005,2025-10-06,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000675,NCR-0000144,SUP-005,2025-10-08,supplier -> IIL,corrective action plan,supplier portal,Additional pre-dispatch inspection
+COM-0000676,NCR-0000144,SUP-005,2025-10-19,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000677,NCR-0000145,SUP-038,2025-10-10,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000145: Roll core damaged; 24 pcs rejected; response requested within 7 days
+COM-0000678,NCR-0000145,SUP-038,2025-10-10,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000679,NCR-0000145,SUP-038,2025-10-17,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000680,NCR-0000145,SUP-038,2025-10-20,supplier -> IIL,corrective action plan,email,COA verification step
+COM-0000681,NCR-0000145,SUP-038,2025-11-05,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000682,NCR-0000146,SUP-038,2025-10-07,IIL -> supplier,NCR notification,call + email,NCR NCR-0000146: Carton crush / ECT below spec; 18 pcs rejected; response requested within 7 days
+COM-0000683,NCR-0000146,SUP-038,2025-10-10,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000684,NCR-0000146,SUP-038,2025-10-17,IIL -> supplier,reminder / escalation,call + email,No response received; escalated to supplier management
+COM-0000685,NCR-0000147,SUP-005,2025-10-13,IIL -> supplier,NCR notification,email,NCR NCR-0000147: Seal strength low; 149 pcs rejected; response requested within 7 days
+COM-0000686,NCR-0000147,SUP-005,2025-10-15,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000687,NCR-0000147,SUP-005,2025-10-15,supplier -> IIL,response,call + email,"Supplier disputed, joint retest agreed"
+COM-0000688,NCR-0000147,SUP-005,2025-10-17,supplier -> IIL,corrective action plan,email,COA verification step
+COM-0000689,NCR-0000147,SUP-005,2025-10-28,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000690,NCR-0000148,SUP-026,2025-10-19,IIL -> supplier,NCR notification,email,NCR NCR-0000148: Foreign matter detected; 87.609 kg rejected; response requested within 7 days
+COM-0000691,NCR-0000148,SUP-026,2025-10-22,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000692,NCR-0000148,SUP-026,2025-10-25,supplier -> IIL,response,email,"Supplier disputed, joint retest agreed"
+COM-0000693,NCR-0000148,SUP-026,2025-10-28,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000694,NCR-0000148,SUP-026,2025-12-03,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000695,NCR-0000149,SUP-003,2025-10-16,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000149: Foreign matter detected; 4.628 kg rejected; response requested within 7 days
+COM-0000696,NCR-0000149,SUP-003,2025-10-17,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000697,NCR-0000149,SUP-003,2025-10-25,supplier -> IIL,response,supplier portal,"Supplier disputed, joint retest agreed"
+COM-0000698,NCR-0000149,SUP-003,2025-11-01,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000699,NCR-0000149,SUP-003,2025-11-15,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000700,NCR-0000150,SUP-047,2025-10-14,IIL -> supplier,NCR notification,email,NCR NCR-0000150: Foreign matter detected; 27.807 kg rejected; response requested within 7 days
+COM-0000701,NCR-0000150,SUP-047,2025-10-14,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000702,NCR-0000150,SUP-047,2025-10-26,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000703,NCR-0000150,SUP-047,2025-11-02,supplier -> IIL,corrective action plan,email,Additional pre-dispatch inspection
+COM-0000704,NCR-0000150,SUP-047,2025-12-05,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000705,NCR-0000151,SUP-010,2025-10-16,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000151: Roll core damaged; 7 pcs rejected; response requested within 7 days
+COM-0000706,NCR-0000151,SUP-010,2025-10-26,IIL -> supplier,reminder / escalation,email,No response received; escalated to supplier management
+COM-0000707,NCR-0000152,SUP-028,2025-10-26,IIL -> supplier,NCR notification,email,NCR NCR-0000152: Wrong concentration; 150.103 pairs rejected; response requested within 7 days
+COM-0000708,NCR-0000152,SUP-028,2025-10-29,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000709,NCR-0000152,SUP-028,2025-11-05,IIL -> supplier,reminder / escalation,supplier portal,No response received; escalated to supplier management
+COM-0000710,NCR-0000153,SUP-043,2025-10-28,IIL -> supplier,NCR notification,email,NCR NCR-0000153: Leaking containers; 4.507 kg rejected; response requested within 7 days
+COM-0000711,NCR-0000153,SUP-043,2025-10-28,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000712,NCR-0000153,SUP-043,2025-11-07,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000713,NCR-0000153,SUP-043,2025-11-14,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0000714,NCR-0000153,SUP-043,2025-12-12,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000715,NCR-0000154,SUP-005,2025-10-30,IIL -> supplier,NCR notification,email,NCR NCR-0000154: Carton crush / ECT below spec; 142 pcs rejected; response requested within 7 days
+COM-0000716,NCR-0000154,SUP-005,2025-11-01,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000717,NCR-0000154,SUP-005,2025-11-03,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000718,NCR-0000154,SUP-005,2025-11-08,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0000719,NCR-0000154,SUP-005,2025-12-01,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000720,NCR-0000155,SUP-009,2025-10-28,IIL -> supplier,NCR notification,call + email,NCR NCR-0000155: Foreign matter detected; 0.285 kg rejected; response requested within 7 days
+COM-0000721,NCR-0000155,SUP-009,2025-10-29,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000722,NCR-0000155,SUP-009,2025-10-30,supplier -> IIL,response,email,"Supplier disputed, joint retest agreed"
+COM-0000723,NCR-0000155,SUP-009,2025-11-06,supplier -> IIL,corrective action plan,call + email,Supplier SPC on critical parameter
+COM-0000724,NCR-0000156,SUP-009,2025-11-08,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000156: Foreign matter detected; 0.049 kg rejected; response requested within 7 days
+COM-0000725,NCR-0000156,SUP-009,2025-11-10,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000726,NCR-0000156,SUP-009,2025-11-12,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000727,NCR-0000156,SUP-009,2025-11-18,supplier -> IIL,corrective action plan,call + email,COA verification step
+COM-0000728,NCR-0000157,SUP-013,2025-11-04,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000157: Bloom strength below spec; 0.448 kg rejected; response requested within 7 days
+COM-0000729,NCR-0000157,SUP-013,2025-11-06,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000730,NCR-0000157,SUP-013,2025-11-06,supplier -> IIL,response,supplier portal,"Supplier disputed, joint retest agreed"
+COM-0000731,NCR-0000157,SUP-013,2025-11-12,supplier -> IIL,corrective action plan,supplier portal,Supplier SPC on critical parameter
+COM-0000732,NCR-0000157,SUP-013,2025-12-14,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000733,NCR-0000158,SUP-038,2025-11-09,IIL -> supplier,NCR notification,email,NCR NCR-0000158: Roll core damaged; 56.34 m rejected; response requested within 7 days
+COM-0000734,NCR-0000158,SUP-038,2025-11-10,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000735,NCR-0000158,SUP-038,2025-11-12,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000736,NCR-0000158,SUP-038,2025-11-16,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0000737,NCR-0000158,SUP-038,2025-11-22,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000738,NCR-0000159,SUP-019,2025-11-05,IIL -> supplier,NCR notification,call + email,NCR NCR-0000159: Seal strength low; 7.275 kg rejected; response requested within 7 days
+COM-0000739,NCR-0000159,SUP-019,2025-11-06,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000740,NCR-0000159,SUP-019,2025-11-07,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000741,NCR-0000159,SUP-019,2025-11-09,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000742,NCR-0000159,SUP-019,2025-12-15,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000743,NCR-0000160,SUP-047,2025-11-13,IIL -> supplier,NCR notification,call + email,NCR NCR-0000160: Colour off-shade; 32.395 kg rejected; response requested within 7 days
+COM-0000744,NCR-0000160,SUP-047,2025-11-14,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000745,NCR-0000160,SUP-047,2025-11-23,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000746,NCR-0000160,SUP-047,2025-11-25,supplier -> IIL,corrective action plan,email,Additional pre-dispatch inspection
+COM-0000747,NCR-0000160,SUP-047,2025-12-02,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000748,NCR-0000161,SUP-010,2025-11-04,IIL -> supplier,NCR notification,email,NCR NCR-0000161: Roll core damaged; 15 pcs rejected; response requested within 7 days
+COM-0000749,NCR-0000161,SUP-010,2025-11-06,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000750,NCR-0000161,SUP-010,2025-11-09,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000751,NCR-0000161,SUP-010,2025-11-11,supplier -> IIL,corrective action plan,call + email,Additional pre-dispatch inspection
+COM-0000752,NCR-0000161,SUP-010,2025-12-19,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000753,NCR-0000162,SUP-019,2025-11-06,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000162: Carton crush / ECT below spec; 4.716 kg rejected; response requested within 7 days
+COM-0000754,NCR-0000162,SUP-019,2025-11-08,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000755,NCR-0000162,SUP-019,2025-11-08,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000756,NCR-0000162,SUP-019,2025-11-10,supplier -> IIL,corrective action plan,supplier portal,Operator retraining
+COM-0000757,NCR-0000162,SUP-019,2025-11-29,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000758,NCR-0000163,SUP-013,2025-11-13,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000163: Moisture above spec; 1.273 kg rejected; response requested within 7 days
+COM-0000759,NCR-0000163,SUP-013,2025-11-15,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000760,NCR-0000163,SUP-013,2025-11-16,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000761,NCR-0000163,SUP-013,2025-11-20,supplier -> IIL,corrective action plan,call + email,Operator retraining
+COM-0000762,NCR-0000164,SUP-038,2025-11-21,IIL -> supplier,NCR notification,call + email,NCR NCR-0000164: Carton crush / ECT below spec; 25 pcs rejected; response requested within 7 days
+COM-0000763,NCR-0000164,SUP-038,2025-11-23,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000764,NCR-0000164,SUP-038,2025-11-28,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000765,NCR-0000164,SUP-038,2025-12-02,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0000766,NCR-0000164,SUP-038,2025-12-23,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000767,NCR-0000165,SUP-038,2025-11-16,IIL -> supplier,NCR notification,email,NCR NCR-0000165: Carton crush / ECT below spec; 62 pcs rejected; response requested within 7 days
+COM-0000768,NCR-0000165,SUP-038,2025-11-16,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000769,NCR-0000165,SUP-038,2025-11-22,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000770,NCR-0000165,SUP-038,2025-11-28,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000771,NCR-0000165,SUP-038,2025-11-30,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000772,NCR-0000166,SUP-003,2025-11-23,IIL -> supplier,NCR notification,email,NCR NCR-0000166: COA missing / mismatched; 4.736 kg rejected; response requested within 7 days
+COM-0000773,NCR-0000166,SUP-003,2025-11-26,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000774,NCR-0000166,SUP-003,2025-11-30,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000775,NCR-0000166,SUP-003,2025-12-06,supplier -> IIL,corrective action plan,email,Additional pre-dispatch inspection
+COM-0000776,NCR-0000166,SUP-003,2025-12-22,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000777,NCR-0000167,SUP-005,2025-11-23,IIL -> supplier,NCR notification,email,NCR NCR-0000167: Wrong artwork version; 147 pcs rejected; response requested within 7 days
+COM-0000778,NCR-0000167,SUP-005,2025-11-26,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000779,NCR-0000167,SUP-005,2025-12-03,IIL -> supplier,reminder / escalation,email,No response received; escalated to supplier management
+COM-0000780,NCR-0000168,SUP-038,2025-11-29,IIL -> supplier,NCR notification,email,NCR NCR-0000168: Roll core damaged; 23 pcs rejected; response requested within 7 days
+COM-0000781,NCR-0000168,SUP-038,2025-12-02,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000782,NCR-0000168,SUP-038,2025-12-06,supplier -> IIL,response,email,"Supplier disputed, joint retest agreed"
+COM-0000783,NCR-0000168,SUP-038,2025-12-10,supplier -> IIL,corrective action plan,supplier portal,Operator retraining
+COM-0000784,NCR-0000168,SUP-038,2025-12-24,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000785,NCR-0000169,SUP-024,2025-11-29,IIL -> supplier,NCR notification,email,NCR NCR-0000169: Bloom strength below spec; 3.383 kg rejected; response requested within 7 days
+COM-0000786,NCR-0000169,SUP-024,2025-12-02,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000787,NCR-0000169,SUP-024,2025-12-04,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000788,NCR-0000169,SUP-024,2025-12-11,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000789,NCR-0000169,SUP-024,2026-01-10,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000790,NCR-0000170,SUP-013,2025-12-14,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000170: COA missing / mismatched; 0.996 kg rejected; response requested within 7 days
+COM-0000791,NCR-0000170,SUP-013,2025-12-15,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000792,NCR-0000170,SUP-013,2025-12-22,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000793,NCR-0000170,SUP-013,2025-12-25,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0000794,NCR-0000170,SUP-013,2026-01-02,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000795,NCR-0000171,SUP-001,2025-12-07,IIL -> supplier,NCR notification,email,NCR NCR-0000171: Bloom strength below spec; 1.425 kg rejected; response requested within 7 days
+COM-0000796,NCR-0000171,SUP-001,2025-12-07,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000797,NCR-0000171,SUP-001,2025-12-19,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000798,NCR-0000171,SUP-001,2025-12-24,supplier -> IIL,corrective action plan,call + email,Supplier SPC on critical parameter
+COM-0000799,NCR-0000171,SUP-001,2026-01-01,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000800,NCR-0000172,SUP-005,2025-12-14,IIL -> supplier,NCR notification,email,NCR NCR-0000172: Print registration off; 247 pcs rejected; response requested within 7 days
+COM-0000801,NCR-0000172,SUP-005,2025-12-24,IIL -> supplier,reminder / escalation,email,No response received; escalated to supplier management
+COM-0000802,NCR-0000173,SUP-005,2025-12-21,IIL -> supplier,NCR notification,email,NCR NCR-0000173: Wrong artwork version; 233 pcs rejected; response requested within 7 days
+COM-0000803,NCR-0000173,SUP-005,2025-12-22,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000804,NCR-0000173,SUP-005,2025-12-23,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000805,NCR-0000173,SUP-005,2025-12-26,supplier -> IIL,corrective action plan,email,COA verification step
+COM-0000806,NCR-0000173,SUP-005,2025-12-31,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000807,NCR-0000174,SUP-004,2026-01-08,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000174: Print registration off; 97 pcs rejected; response requested within 7 days
+COM-0000808,NCR-0000174,SUP-004,2026-01-10,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000809,NCR-0000174,SUP-004,2026-01-21,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000810,NCR-0000174,SUP-004,2026-01-27,supplier -> IIL,corrective action plan,supplier portal,Operator retraining
+COM-0000811,NCR-0000174,SUP-004,2026-03-02,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000812,NCR-0000175,SUP-010,2026-01-01,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000175: Print registration off; 81 pcs rejected; response requested within 7 days
+COM-0000813,NCR-0000175,SUP-010,2026-01-02,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000814,NCR-0000175,SUP-010,2026-01-11,supplier -> IIL,response,call + email,"Supplier disputed, joint retest agreed"
+COM-0000815,NCR-0000175,SUP-010,2026-01-18,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000816,NCR-0000175,SUP-010,2026-01-26,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000817,NCR-0000176,SUP-048,2025-12-31,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000176: Colour off-shade; 13.162 kg rejected; response requested within 7 days
+COM-0000818,NCR-0000176,SUP-048,2026-01-02,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000819,NCR-0000176,SUP-048,2026-01-10,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000820,NCR-0000176,SUP-048,2026-01-16,supplier -> IIL,corrective action plan,supplier portal,Additional pre-dispatch inspection
+COM-0000821,NCR-0000176,SUP-048,2026-01-18,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000822,NCR-0000177,SUP-018,2026-01-06,IIL -> supplier,NCR notification,email,NCR NCR-0000177: Foreign matter detected; 0.09 kg rejected; response requested within 7 days
+COM-0000823,NCR-0000177,SUP-018,2026-01-16,IIL -> supplier,reminder / escalation,email,No response received; escalated to supplier management
+COM-0000824,NCR-0000178,SUP-037,2026-01-08,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000178: Carton crush / ECT below spec; 67 pcs rejected; response requested within 7 days
+COM-0000825,NCR-0000178,SUP-037,2026-01-08,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000826,NCR-0000178,SUP-037,2026-01-10,supplier -> IIL,response,supplier portal,"Supplier disputed, joint retest agreed"
+COM-0000827,NCR-0000178,SUP-037,2026-01-15,supplier -> IIL,corrective action plan,email,Additional pre-dispatch inspection
+COM-0000828,NCR-0000179,SUP-019,2026-01-12,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000179: Roll core damaged; 25.209 kg rejected; response requested within 7 days
+COM-0000829,NCR-0000179,SUP-019,2026-01-14,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000830,NCR-0000179,SUP-019,2026-01-21,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000831,NCR-0000179,SUP-019,2026-01-24,supplier -> IIL,corrective action plan,call + email,Supplier SPC on critical parameter
+COM-0000832,NCR-0000179,SUP-019,2026-02-12,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000833,NCR-0000180,SUP-004,2026-01-23,IIL -> supplier,NCR notification,email,NCR NCR-0000180: Carton crush / ECT below spec; 143 pcs rejected; response requested within 7 days
+COM-0000834,NCR-0000180,SUP-004,2026-01-26,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000835,NCR-0000180,SUP-004,2026-01-26,supplier -> IIL,response,email,"Supplier disputed, joint retest agreed"
+COM-0000836,NCR-0000180,SUP-004,2026-01-29,supplier -> IIL,corrective action plan,supplier portal,COA verification step
+COM-0000837,NCR-0000180,SUP-004,2026-03-02,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000838,NCR-0000181,SUP-037,2026-01-20,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000181: Print registration off; 19 pcs rejected; response requested within 7 days
+COM-0000839,NCR-0000181,SUP-037,2026-01-23,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000840,NCR-0000181,SUP-037,2026-01-30,IIL -> supplier,reminder / escalation,supplier portal,No response received; escalated to supplier management
+COM-0000841,NCR-0000182,SUP-004,2026-01-26,IIL -> supplier,NCR notification,email,NCR NCR-0000182: Carton crush / ECT below spec; 289 pcs rejected; response requested within 7 days
+COM-0000842,NCR-0000182,SUP-004,2026-01-27,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000843,NCR-0000182,SUP-004,2026-02-05,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000844,NCR-0000182,SUP-004,2026-02-08,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000845,NCR-0000182,SUP-004,2026-03-10,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000846,NCR-0000183,SUP-010,2026-01-29,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000183: Wrong artwork version; 20 pcs rejected; response requested within 7 days
+COM-0000847,NCR-0000183,SUP-010,2026-01-31,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000848,NCR-0000183,SUP-010,2026-01-31,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000849,NCR-0000183,SUP-010,2026-02-06,supplier -> IIL,corrective action plan,supplier portal,Operator retraining
+COM-0000850,NCR-0000183,SUP-010,2026-02-19,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000851,NCR-0000184,SUP-037,2026-01-28,IIL -> supplier,NCR notification,email,NCR NCR-0000184: Roll core damaged; 32.632 m rejected; response requested within 7 days
+COM-0000852,NCR-0000184,SUP-037,2026-01-28,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000853,NCR-0000184,SUP-037,2026-02-04,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000854,NCR-0000184,SUP-037,2026-02-11,supplier -> IIL,corrective action plan,supplier portal,Operator retraining
+COM-0000855,NCR-0000184,SUP-037,2026-02-11,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000856,NCR-0000185,SUP-037,2026-02-21,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000185: Carton crush / ECT below spec; 54 pcs rejected; response requested within 7 days
+COM-0000857,NCR-0000185,SUP-037,2026-02-21,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000858,NCR-0000185,SUP-037,2026-03-06,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000859,NCR-0000185,SUP-037,2026-03-13,supplier -> IIL,corrective action plan,supplier portal,Operator retraining
+COM-0000860,NCR-0000186,SUP-042,2026-02-09,IIL -> supplier,NCR notification,email,NCR NCR-0000186: Colour off-shade; 1.353 kg rejected; response requested within 7 days
+COM-0000861,NCR-0000186,SUP-042,2026-02-09,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000862,NCR-0000186,SUP-042,2026-02-11,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000863,NCR-0000186,SUP-042,2026-02-18,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000864,NCR-0000186,SUP-042,2026-03-13,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000865,NCR-0000187,SUP-026,2026-02-11,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000187: COA missing / mismatched; 86.875 kg rejected; response requested within 7 days
+COM-0000866,NCR-0000187,SUP-026,2026-02-12,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000867,NCR-0000187,SUP-026,2026-02-19,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000868,NCR-0000187,SUP-026,2026-02-25,supplier -> IIL,corrective action plan,call + email,Additional pre-dispatch inspection
+COM-0000869,NCR-0000187,SUP-026,2026-02-28,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000870,NCR-0000188,SUP-010,2026-02-13,IIL -> supplier,NCR notification,email,NCR NCR-0000188: Roll core damaged; 9 pcs rejected; response requested within 7 days
+COM-0000871,NCR-0000188,SUP-010,2026-02-15,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000872,NCR-0000188,SUP-010,2026-02-22,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000873,NCR-0000188,SUP-010,2026-02-26,supplier -> IIL,corrective action plan,call + email,Supplier SPC on critical parameter
+COM-0000874,NCR-0000188,SUP-010,2026-03-22,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000875,NCR-0000189,SUP-037,2026-02-10,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000189: Wrong artwork version; 27 pcs rejected; response requested within 7 days
+COM-0000876,NCR-0000189,SUP-037,2026-02-11,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000877,NCR-0000189,SUP-037,2026-02-20,IIL -> supplier,reminder / escalation,call + email,No response received; escalated to supplier management
+COM-0000878,NCR-0000190,SUP-004,2026-02-09,IIL -> supplier,NCR notification,call + email,NCR NCR-0000190: Print registration off; 200 pcs rejected; response requested within 7 days
+COM-0000879,NCR-0000190,SUP-004,2026-02-11,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000880,NCR-0000190,SUP-004,2026-02-23,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000881,NCR-0000190,SUP-004,2026-02-28,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000882,NCR-0000190,SUP-004,2026-04-02,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000883,NCR-0000191,SUP-018,2026-02-21,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000191: Bloom strength below spec; 0.682 kg rejected; response requested within 7 days
+COM-0000884,NCR-0000191,SUP-018,2026-02-23,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000885,NCR-0000191,SUP-018,2026-03-04,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000886,NCR-0000191,SUP-018,2026-03-11,supplier -> IIL,corrective action plan,supplier portal,Operator retraining
+COM-0000887,NCR-0000191,SUP-018,2026-03-13,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000888,NCR-0000192,SUP-024,2026-02-26,IIL -> supplier,NCR notification,email,NCR NCR-0000192: COA missing / mismatched; 77.963 kg rejected; response requested within 7 days
+COM-0000889,NCR-0000192,SUP-024,2026-02-28,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000890,NCR-0000192,SUP-024,2026-03-07,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000891,NCR-0000192,SUP-024,2026-03-11,supplier -> IIL,corrective action plan,call + email,Supplier SPC on critical parameter
+COM-0000892,NCR-0000192,SUP-024,2026-04-11,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000893,NCR-0000193,SUP-009,2026-02-28,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000193: COA missing / mismatched; 0.26 kg rejected; response requested within 7 days
+COM-0000894,NCR-0000193,SUP-009,2026-03-01,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000895,NCR-0000193,SUP-009,2026-03-06,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000896,NCR-0000193,SUP-009,2026-03-09,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000897,NCR-0000193,SUP-009,2026-04-14,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000898,NCR-0000194,SUP-037,2026-02-22,IIL -> supplier,NCR notification,call + email,NCR NCR-0000194: Seal strength low; 3 pcs rejected; response requested within 7 days
+COM-0000899,NCR-0000194,SUP-037,2026-02-23,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000900,NCR-0000194,SUP-037,2026-03-01,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000901,NCR-0000194,SUP-037,2026-03-06,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0000902,NCR-0000194,SUP-037,2026-03-22,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000903,NCR-0000195,SUP-004,2026-03-10,IIL -> supplier,NCR notification,email,NCR NCR-0000195: Carton crush / ECT below spec; 258 pcs rejected; response requested within 7 days
+COM-0000904,NCR-0000195,SUP-004,2026-03-11,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000905,NCR-0000195,SUP-004,2026-03-20,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000906,NCR-0000195,SUP-004,2026-03-27,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0000907,NCR-0000195,SUP-004,2026-04-15,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000908,NCR-0000196,SUP-004,2026-03-13,IIL -> supplier,NCR notification,call + email,NCR NCR-0000196: Roll core damaged; 53 pcs rejected; response requested within 7 days
+COM-0000909,NCR-0000196,SUP-004,2026-03-14,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000910,NCR-0000196,SUP-004,2026-03-20,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000911,NCR-0000196,SUP-004,2026-03-22,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0000912,NCR-0000196,SUP-004,2026-04-06,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000913,NCR-0000197,SUP-037,2026-03-30,IIL -> supplier,NCR notification,email,NCR NCR-0000197: Seal strength low; 4.702 m rejected; response requested within 7 days
+COM-0000914,NCR-0000197,SUP-037,2026-03-31,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000915,NCR-0000197,SUP-037,2026-04-04,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000916,NCR-0000197,SUP-037,2026-04-11,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000917,NCR-0000197,SUP-037,2026-04-22,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000918,NCR-0000198,SUP-004,2026-03-31,IIL -> supplier,NCR notification,email,NCR NCR-0000198: Carton crush / ECT below spec; 8 pcs rejected; response requested within 7 days
+COM-0000919,NCR-0000198,SUP-004,2026-04-02,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000920,NCR-0000198,SUP-004,2026-04-02,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000921,NCR-0000198,SUP-004,2026-04-06,supplier -> IIL,corrective action plan,call + email,Supplier SPC on critical parameter
+COM-0000922,NCR-0000198,SUP-004,2026-04-19,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000923,NCR-0000199,SUP-037,2026-03-26,IIL -> supplier,NCR notification,email,NCR NCR-0000199: Seal strength low; 14 pcs rejected; response requested within 7 days
+COM-0000924,NCR-0000199,SUP-037,2026-03-28,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000925,NCR-0000199,SUP-037,2026-04-02,supplier -> IIL,response,supplier portal,"Supplier disputed, joint retest agreed"
+COM-0000926,NCR-0000199,SUP-037,2026-04-04,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000927,NCR-0000199,SUP-037,2026-04-22,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000928,NCR-0000200,SUP-019,2026-03-28,IIL -> supplier,NCR notification,call + email,NCR NCR-0000200: Carton crush / ECT below spec; 7.806 kg rejected; response requested within 7 days
+COM-0000929,NCR-0000200,SUP-019,2026-03-30,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000930,NCR-0000200,SUP-019,2026-04-06,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000931,NCR-0000200,SUP-019,2026-04-11,supplier -> IIL,corrective action plan,call + email,Additional pre-dispatch inspection
+COM-0000932,NCR-0000200,SUP-019,2026-04-14,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000933,NCR-0000201,SUP-037,2026-03-27,IIL -> supplier,NCR notification,email,NCR NCR-0000201: Print registration off; 34.036 m rejected; response requested within 7 days
+COM-0000934,NCR-0000201,SUP-037,2026-03-27,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000935,NCR-0000201,SUP-037,2026-04-05,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000936,NCR-0000201,SUP-037,2026-04-07,supplier -> IIL,corrective action plan,supplier portal,Supplier SPC on critical parameter
+COM-0000937,NCR-0000201,SUP-037,2026-05-12,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000938,NCR-0000202,SUP-037,2026-04-01,IIL -> supplier,NCR notification,call + email,NCR NCR-0000202: Wrong artwork version; 72.096 m rejected; response requested within 7 days
+COM-0000939,NCR-0000202,SUP-037,2026-04-01,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000940,NCR-0000202,SUP-037,2026-04-11,IIL -> supplier,reminder / escalation,call + email,No response received; escalated to supplier management
+COM-0000941,NCR-0000203,SUP-004,2026-04-04,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000203: Roll core damaged; 126 pcs rejected; response requested within 7 days
+COM-0000942,NCR-0000203,SUP-004,2026-04-06,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000943,NCR-0000203,SUP-004,2026-04-15,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000944,NCR-0000203,SUP-004,2026-04-20,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0000945,NCR-0000203,SUP-004,2026-05-20,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000946,NCR-0000204,SUP-004,2026-04-08,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000204: Carton crush / ECT below spec; 857 pcs rejected; response requested within 7 days
+COM-0000947,NCR-0000204,SUP-004,2026-04-08,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000948,NCR-0000204,SUP-004,2026-04-15,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0000949,NCR-0000204,SUP-004,2026-04-17,supplier -> IIL,corrective action plan,email,COA verification step
+COM-0000950,NCR-0000204,SUP-004,2026-04-22,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000951,NCR-0000205,SUP-004,2026-04-06,IIL -> supplier,NCR notification,email,NCR NCR-0000205: Roll core damaged; 329 pcs rejected; response requested within 7 days
+COM-0000952,NCR-0000205,SUP-004,2026-04-08,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000953,NCR-0000205,SUP-004,2026-04-13,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000954,NCR-0000205,SUP-004,2026-04-18,supplier -> IIL,corrective action plan,supplier portal,Supplier SPC on critical parameter
+COM-0000955,NCR-0000205,SUP-004,2026-05-20,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000956,NCR-0000206,SUP-037,2026-04-10,IIL -> supplier,NCR notification,call + email,NCR NCR-0000206: Carton crush / ECT below spec; 96.932 m rejected; response requested within 7 days
+COM-0000957,NCR-0000206,SUP-037,2026-04-11,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000958,NCR-0000206,SUP-037,2026-04-17,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0000959,NCR-0000206,SUP-037,2026-04-24,supplier -> IIL,corrective action plan,call + email,Supplier SPC on critical parameter
+COM-0000960,NCR-0000207,SUP-048,2026-04-17,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000207: Foreign matter detected; 3.998 kg rejected; response requested within 7 days
+COM-0000961,NCR-0000207,SUP-048,2026-04-17,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000962,NCR-0000207,SUP-048,2026-04-27,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000963,NCR-0000207,SUP-048,2026-04-30,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000964,NCR-0000207,SUP-048,2026-05-09,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000965,NCR-0000208,SUP-004,2026-05-12,IIL -> supplier,NCR notification,email,NCR NCR-0000208: Print registration off; 123 pcs rejected; response requested within 7 days
+COM-0000966,NCR-0000208,SUP-004,2026-05-15,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000967,NCR-0000208,SUP-004,2026-05-24,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0000968,NCR-0000208,SUP-004,2026-05-29,supplier -> IIL,corrective action plan,email,COA verification step
+COM-0000969,NCR-0000208,SUP-004,2026-06-01,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000970,NCR-0000209,SUP-038,2026-04-29,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000209: Wrong artwork version; 35 pcs rejected; response requested within 7 days
+COM-0000971,NCR-0000209,SUP-038,2026-05-02,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000972,NCR-0000209,SUP-038,2026-05-02,supplier -> IIL,response,email,"Supplier disputed, joint retest agreed"
+COM-0000973,NCR-0000209,SUP-038,2026-05-06,supplier -> IIL,corrective action plan,call + email,Supplier SPC on critical parameter
+COM-0000974,NCR-0000209,SUP-038,2026-05-16,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000975,NCR-0000210,SUP-004,2026-04-30,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000210: Roll core damaged; 154 pcs rejected; response requested within 7 days
+COM-0000976,NCR-0000210,SUP-004,2026-04-30,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000977,NCR-0000210,SUP-004,2026-05-11,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000978,NCR-0000210,SUP-004,2026-05-14,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0000979,NCR-0000210,SUP-004,2026-05-20,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0000980,NCR-0000211,SUP-004,2026-04-29,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000211: Print registration off; 191 pcs rejected; response requested within 7 days
+COM-0000981,NCR-0000211,SUP-004,2026-04-29,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0000982,NCR-0000211,SUP-004,2026-05-11,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000983,NCR-0000211,SUP-004,2026-05-17,supplier -> IIL,corrective action plan,email,Supplier SPC on critical parameter
+COM-0000984,NCR-0000211,SUP-004,2026-06-05,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000985,NCR-0000212,SUP-010,2026-05-04,IIL -> supplier,NCR notification,call + email,NCR NCR-0000212: Seal strength low; 8 pcs rejected; response requested within 7 days
+COM-0000986,NCR-0000212,SUP-010,2026-05-05,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000987,NCR-0000212,SUP-010,2026-05-06,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0000988,NCR-0000212,SUP-010,2026-05-13,supplier -> IIL,corrective action plan,email,Additional pre-dispatch inspection
+COM-0000989,NCR-0000212,SUP-010,2026-05-15,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0000990,NCR-0000213,SUP-015,2026-05-06,IIL -> supplier,NCR notification,call + email,NCR NCR-0000213: Colour off-shade; 6.474 kg rejected; response requested within 7 days
+COM-0000991,NCR-0000213,SUP-015,2026-05-06,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0000992,NCR-0000213,SUP-015,2026-05-15,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0000993,NCR-0000213,SUP-015,2026-05-22,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0000994,NCR-0000213,SUP-015,2026-06-22,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0000995,NCR-0000214,SUP-037,2026-05-08,IIL -> supplier,NCR notification,call + email,NCR NCR-0000214: Seal strength low; 99.778 m rejected; response requested within 7 days
+COM-0000996,NCR-0000214,SUP-037,2026-05-10,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0000997,NCR-0000214,SUP-037,2026-05-20,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0000998,NCR-0000214,SUP-037,2026-05-22,supplier -> IIL,corrective action plan,call + email,COA verification step
+COM-0000999,NCR-0000214,SUP-037,2026-06-15,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0001000,NCR-0000215,SUP-019,2026-05-20,IIL -> supplier,NCR notification,email,NCR NCR-0000215: Print registration off; 8.238 kg rejected; response requested within 7 days
+COM-0001001,NCR-0000215,SUP-019,2026-05-20,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0001002,NCR-0000215,SUP-019,2026-05-27,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0001003,NCR-0000215,SUP-019,2026-06-02,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0001004,NCR-0000216,SUP-004,2026-05-18,IIL -> supplier,NCR notification,call + email,NCR NCR-0000216: Seal strength low; 669 pcs rejected; response requested within 7 days
+COM-0001005,NCR-0000216,SUP-004,2026-05-20,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0001006,NCR-0000216,SUP-004,2026-05-28,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0001007,NCR-0000216,SUP-004,2026-06-03,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0001008,NCR-0000217,SUP-018,2026-05-16,IIL -> supplier,NCR notification,call + email,NCR NCR-0000217: Bloom strength below spec; 1.402 kg rejected; response requested within 7 days
+COM-0001009,NCR-0000217,SUP-018,2026-05-16,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0001010,NCR-0000217,SUP-018,2026-05-30,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0001011,NCR-0000217,SUP-018,2026-06-02,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0001012,NCR-0000218,SUP-037,2026-05-16,IIL -> supplier,NCR notification,email,NCR NCR-0000218: Print registration off; 70.057 m rejected; response requested within 7 days
+COM-0001013,NCR-0000218,SUP-037,2026-05-19,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0001014,NCR-0000218,SUP-037,2026-05-27,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0001015,NCR-0000218,SUP-037,2026-05-29,supplier -> IIL,corrective action plan,email,Additional pre-dispatch inspection
+COM-0001016,NCR-0000218,SUP-037,2026-06-11,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0001017,NCR-0000219,SUP-004,2026-05-16,IIL -> supplier,NCR notification,email,NCR NCR-0000219: Carton crush / ECT below spec; 137 pcs rejected; response requested within 7 days
+COM-0001018,NCR-0000219,SUP-004,2026-05-17,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0001019,NCR-0000219,SUP-004,2026-05-26,IIL -> supplier,reminder / escalation,email,No response received; escalated to supplier management
+COM-0001020,NCR-0000220,SUP-004,2026-06-01,IIL -> supplier,NCR notification,email,NCR NCR-0000220: Seal strength low; 183 pcs rejected; response requested within 7 days
+COM-0001021,NCR-0000220,SUP-004,2026-06-04,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0001022,NCR-0000220,SUP-004,2026-06-13,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0001023,NCR-0000220,SUP-004,2026-06-18,supplier -> IIL,corrective action plan,call + email,COA verification step
+COM-0001024,NCR-0000220,SUP-004,2026-06-27,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0001025,NCR-0000221,SUP-048,2026-05-28,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000221: Colour off-shade; 59.932 kg rejected; response requested within 7 days
+COM-0001026,NCR-0000221,SUP-048,2026-06-07,IIL -> supplier,reminder / escalation,call + email,No response received; escalated to supplier management
+COM-0001027,NCR-0000222,SUP-004,2026-05-26,IIL -> supplier,NCR notification,email,NCR NCR-0000222: Roll core damaged; 132 pcs rejected; response requested within 7 days
+COM-0001028,NCR-0000222,SUP-004,2026-05-28,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0001029,NCR-0000222,SUP-004,2026-06-01,supplier -> IIL,response,call + email,"Supplier accepted, credit note issued"
+COM-0001030,NCR-0000222,SUP-004,2026-06-04,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0001031,NCR-0000223,SUP-048,2026-05-25,IIL -> supplier,NCR notification,email,NCR NCR-0000223: Bloom strength below spec; 37.859 kg rejected; response requested within 7 days
+COM-0001032,NCR-0000223,SUP-048,2026-05-28,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0001033,NCR-0000223,SUP-048,2026-05-28,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0001034,NCR-0000223,SUP-048,2026-06-03,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0001035,NCR-0000223,SUP-048,2026-06-12,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0001036,NCR-0000224,SUP-010,2026-06-02,IIL -> supplier,NCR notification,email,NCR NCR-0000224: Print registration off; 9 pcs rejected; response requested within 7 days
+COM-0001037,NCR-0000224,SUP-010,2026-06-03,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0001038,NCR-0000224,SUP-010,2026-06-15,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0001039,NCR-0000224,SUP-010,2026-06-19,supplier -> IIL,corrective action plan,call + email,COA verification step
+COM-0001040,NCR-0000224,SUP-010,2026-06-22,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0001041,NCR-0000225,SUP-004,2026-06-06,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000225: Seal strength low; 325 pcs rejected; response requested within 7 days
+COM-0001042,NCR-0000225,SUP-004,2026-06-07,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0001043,NCR-0000225,SUP-004,2026-06-20,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0001044,NCR-0000225,SUP-004,2026-06-23,supplier -> IIL,corrective action plan,supplier portal,Operator retraining
+COM-0001045,NCR-0000226,SUP-009,2026-06-06,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000226: Moisture above spec; 0.155 kg rejected; response requested within 7 days
+COM-0001046,NCR-0000226,SUP-009,2026-06-08,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0001047,NCR-0000226,SUP-009,2026-06-10,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0001048,NCR-0000226,SUP-009,2026-06-16,supplier -> IIL,corrective action plan,supplier portal,Additional pre-dispatch inspection
+COM-0001049,NCR-0000226,SUP-009,2026-06-22,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0001050,NCR-0000227,SUP-037,2026-06-08,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000227: Print registration off; 79.323 m rejected; response requested within 7 days
+COM-0001051,NCR-0000227,SUP-037,2026-06-11,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0001052,NCR-0000227,SUP-037,2026-06-19,supplier -> IIL,response,call + email,"Supplier disputed, joint retest agreed"
+COM-0001053,NCR-0000227,SUP-037,2026-06-26,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0001054,NCR-0000228,SUP-004,2026-06-15,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000228: Wrong artwork version; 31 pcs rejected; response requested within 7 days
+COM-0001055,NCR-0000228,SUP-004,2026-06-17,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0001056,NCR-0000228,SUP-004,2026-06-25,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0001057,NCR-0000228,SUP-004,2026-06-28,supplier -> IIL,corrective action plan,call + email,Additional pre-dispatch inspection
+COM-0001058,NCR-0000229,SUP-004,2026-06-20,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000229: Print registration off; 38 pcs rejected; response requested within 7 days
+COM-0001059,NCR-0000229,SUP-004,2026-06-21,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0001060,NCR-0000229,SUP-004,2026-06-28,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0001061,NCR-0000229,SUP-004,2026-06-28,supplier -> IIL,corrective action plan,call + email,Operator retraining
+COM-0001062,NCR-0000230,SUP-019,2026-06-19,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000230: Wrong artwork version; 11.497 kg rejected; response requested within 7 days
+COM-0001063,NCR-0000230,SUP-019,2026-06-22,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0001064,NCR-0000231,SUP-024,2026-06-28,IIL -> supplier,NCR notification,email,NCR NCR-0000231: Bloom strength below spec; 45.654 kg rejected; response requested within 7 days
+COM-0001065,NCR-0000232,SUP-032,2024-09-06,IIL -> supplier,NCR notification,email,NCR NCR-0000232: Damaged in transit; 1 pcs rejected; response requested within 7 days
+COM-0001066,NCR-0000232,SUP-032,2024-09-09,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0001067,NCR-0000232,SUP-032,2024-09-12,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0001068,NCR-0000232,SUP-032,2024-09-17,supplier -> IIL,corrective action plan,call + email,Packaging redesign
+COM-0001069,NCR-0000232,SUP-032,2024-09-23,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0001070,NCR-0000233,SUP-036,2024-10-29,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000233: Wrong part number; 1 pcs rejected; response requested within 7 days
+COM-0001071,NCR-0000233,SUP-036,2024-11-08,IIL -> supplier,reminder / escalation,supplier portal,No response received; escalated to supplier management
+COM-0001072,NCR-0000234,SUP-032,2025-01-02,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000234: Dimension out of tolerance; 1 pcs rejected; response requested within 7 days
+COM-0001073,NCR-0000234,SUP-032,2025-01-04,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0001074,NCR-0000234,SUP-032,2025-01-12,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0001075,NCR-0000234,SUP-032,2025-01-15,supplier -> IIL,corrective action plan,supplier portal,Packaging redesign
+COM-0001076,NCR-0000234,SUP-032,2025-01-30,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0001077,NCR-0000235,SUP-036,2024-11-29,IIL -> supplier,NCR notification,email,NCR NCR-0000235: Damaged in transit; 1 pcs rejected; response requested within 7 days
+COM-0001078,NCR-0000235,SUP-036,2024-12-02,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0001079,NCR-0000235,SUP-036,2024-12-13,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0001080,NCR-0000235,SUP-036,2024-12-19,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0001081,NCR-0000235,SUP-036,2024-12-20,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0001082,NCR-0000236,SUP-034,2024-12-30,IIL -> supplier,NCR notification,call + email,NCR NCR-0000236: Damaged in transit; 1 pcs rejected; response requested within 7 days
+COM-0001083,NCR-0000236,SUP-034,2024-12-30,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0001084,NCR-0000236,SUP-034,2025-01-06,supplier -> IIL,response,supplier portal,"Supplier accepted, replacement shipped"
+COM-0001085,NCR-0000236,SUP-034,2025-01-13,supplier -> IIL,corrective action plan,call + email,Additional pre-dispatch inspection
+COM-0001086,NCR-0000236,SUP-034,2025-02-12,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0001087,NCR-0000237,SUP-035,2024-12-25,IIL -> supplier,NCR notification,call + email,NCR NCR-0000237: Wrong part number; 1 pcs rejected; response requested within 7 days
+COM-0001088,NCR-0000237,SUP-035,2024-12-27,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0001089,NCR-0000237,SUP-035,2025-01-03,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0001090,NCR-0000237,SUP-035,2025-01-07,supplier -> IIL,corrective action plan,email,Packaging redesign
+COM-0001091,NCR-0000237,SUP-035,2025-01-30,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0001092,NCR-0000238,SUP-031,2025-06-01,IIL -> supplier,NCR notification,call + email,NCR NCR-0000238: Wrong part number; 1 pcs rejected; response requested within 7 days
+COM-0001093,NCR-0000238,SUP-031,2025-06-01,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0001094,NCR-0000238,SUP-031,2025-06-03,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0001095,NCR-0000238,SUP-031,2025-06-07,supplier -> IIL,corrective action plan,call + email,COA verification step
+COM-0001096,NCR-0000238,SUP-031,2025-07-08,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0001097,NCR-0000239,SUP-035,2025-06-12,IIL -> supplier,NCR notification,call + email,NCR NCR-0000239: Damaged in transit; 1 pcs rejected; response requested within 7 days
+COM-0001098,NCR-0000239,SUP-035,2025-06-14,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0001099,NCR-0000239,SUP-035,2025-06-19,supplier -> IIL,response,supplier portal,"Supplier accepted, credit note issued"
+COM-0001100,NCR-0000239,SUP-035,2025-06-23,supplier -> IIL,corrective action plan,call + email,Additional pre-dispatch inspection
+COM-0001101,NCR-0000239,SUP-035,2025-07-01,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0001102,NCR-0000240,SUP-034,2025-09-23,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000240: Damaged in transit; 1 pcs rejected; response requested within 7 days
+COM-0001103,NCR-0000240,SUP-034,2025-09-26,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0001104,NCR-0000240,SUP-034,2025-10-07,supplier -> IIL,response,email,"Supplier accepted, credit note issued"
+COM-0001105,NCR-0000240,SUP-034,2025-10-09,supplier -> IIL,corrective action plan,email,Additional pre-dispatch inspection
+COM-0001106,NCR-0000240,SUP-034,2025-11-06,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed
+COM-0001107,NCR-0000241,SUP-035,2026-01-28,IIL -> supplier,NCR notification,call + email,NCR NCR-0000241: Damaged in transit; 2 pcs rejected; response requested within 7 days
+COM-0001108,NCR-0000241,SUP-035,2026-01-29,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0001109,NCR-0000241,SUP-035,2026-02-05,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0001110,NCR-0000241,SUP-035,2026-02-11,supplier -> IIL,corrective action plan,call + email,Additional pre-dispatch inspection
+COM-0001111,NCR-0000241,SUP-035,2026-02-13,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0001112,NCR-0000242,SUP-036,2026-04-08,IIL -> supplier,NCR notification,supplier portal,NCR NCR-0000242: Damaged in transit; 1 pcs rejected; response requested within 7 days
+COM-0001113,NCR-0000242,SUP-036,2026-04-09,supplier -> IIL,acknowledgement,supplier portal,Receipt of NCR acknowledged; investigation started
+COM-0001114,NCR-0000242,SUP-036,2026-04-15,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0001115,NCR-0000242,SUP-036,2026-04-22,supplier -> IIL,corrective action plan,call + email,COA verification step
+COM-0001116,NCR-0000242,SUP-036,2026-05-18,IIL -> supplier,closure,email,Effectiveness verified; NCR closed
+COM-0001117,NCR-0000243,SUP-035,2026-04-20,IIL -> supplier,NCR notification,call + email,NCR NCR-0000243: Dimension out of tolerance; 2 pcs rejected; response requested within 7 days
+COM-0001118,NCR-0000243,SUP-035,2026-04-21,supplier -> IIL,acknowledgement,email,Receipt of NCR acknowledged; investigation started
+COM-0001119,NCR-0000243,SUP-035,2026-05-02,supplier -> IIL,response,email,"Supplier accepted, replacement shipped"
+COM-0001120,NCR-0000243,SUP-035,2026-05-09,supplier -> IIL,corrective action plan,email,Operator retraining
+COM-0001121,NCR-0000243,SUP-035,2026-05-09,IIL -> supplier,closure,call + email,Effectiveness verified; NCR closed
+COM-0001122,NCR-0000244,SUP-032,2026-05-24,IIL -> supplier,NCR notification,call + email,NCR NCR-0000244: Damaged in transit; 1 pcs rejected; response requested within 7 days
+COM-0001123,NCR-0000244,SUP-032,2026-05-24,supplier -> IIL,acknowledgement,call + email,Receipt of NCR acknowledged; investigation started
+COM-0001124,NCR-0000244,SUP-032,2026-05-28,supplier -> IIL,response,call + email,"Supplier accepted, replacement shipped"
+COM-0001125,NCR-0000244,SUP-032,2026-06-04,supplier -> IIL,corrective action plan,email,COA verification step
+COM-0001126,NCR-0000244,SUP-032,2026-06-23,IIL -> supplier,closure,supplier portal,Effectiveness verified; NCR closed

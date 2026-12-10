@@ -1,0 +1,245 @@
+ncr_id,inspection_id,grn_line_id,supplier_id,material_id,severity,rejected_qty,defect_narrative,supplier_notified_date,supplier_acknowledged_date,supplier_response_date,response_narrative,status
+NCR-0000001,QI-0000042,GRN-0000042,SUP-006,PKG-002,Critical,208.0,Carton crush / ECT below spec,2024-07-11,2024-07-14,2024-07-16,"Supplier accepted, replacement shipped",closed
+NCR-0000002,QI-0000144,GRN-0000144,SUP-039,PKG-005,Minor,74.0,Wrong artwork version,2024-07-07,2024-07-09,2024-07-11,"Supplier accepted, replacement shipped",closed
+NCR-0000003,QI-0000279,GRN-0000279,SUP-021,PKG-001,Minor,1.019,Roll core damaged,2024-07-22,2024-07-22,,Awaiting supplier response,open
+NCR-0000004,QI-0000354,GRN-0000354,SUP-006,PKG-002,Critical,41.0,Wrong artwork version,2024-07-22,2024-07-24,2024-08-05,"Supplier accepted, credit note issued",closed
+NCR-0000005,QI-0000413,GRN-0000413,SUP-013,RM-012,Critical,1.904,COA missing / mismatched,2024-07-29,2024-08-01,2024-08-06,"Supplier accepted, replacement shipped",closed
+NCR-0000006,QI-0000421,GRN-0000421,SUP-001,RM-006,Minor,0.783,Moisture above spec,2024-08-02,2024-08-05,2024-08-15,"Supplier accepted, replacement shipped",closed
+NCR-0000007,QI-0000422,GRN-0000422,SUP-018,RM-010,Major,0.984,Moisture above spec,2024-08-02,2024-08-04,2024-08-09,"Supplier accepted, replacement shipped",closed
+NCR-0000008,QI-0000445,GRN-0000445,SUP-006,PKG-002,Critical,189.0,Carton crush / ECT below spec,2024-08-07,2024-08-09,2024-08-11,"Supplier accepted, credit note issued",closed
+NCR-0000009,QI-0000470,GRN-0000470,SUP-047,RM-002,Critical,5.311,Moisture above spec,2024-08-14,2024-08-16,2024-08-20,"Supplier accepted, replacement shipped",closed
+NCR-0000010,QI-0000486,GRN-0000486,SUP-010,PKG-003,Critical,27.0,Carton crush / ECT below spec,2024-08-11,2024-08-13,2024-08-16,"Supplier accepted, credit note issued",closed
+NCR-0000011,QI-0000504,GRN-0000504,SUP-006,PKG-002,Major,468.0,Roll core damaged,2024-08-13,2024-08-15,2024-08-20,"Supplier disputed, joint retest agreed",closed
+NCR-0000012,QI-0000507,GRN-0000507,SUP-039,PKG-005,Major,60.0,Roll core damaged,2024-08-06,2024-08-07,2024-08-10,"Supplier accepted, replacement shipped",closed
+NCR-0000013,QI-0000522,GRN-0000522,SUP-047,RM-002,Minor,25.004,Moisture above spec,2024-08-10,2024-08-11,2024-08-16,"Supplier accepted, credit note issued",closed
+NCR-0000014,QI-0000616,GRN-0000616,SUP-010,PKG-003,Major,10.0,Roll core damaged,2024-08-18,2024-08-18,2024-08-20,"Supplier accepted, replacement shipped",closed
+NCR-0000015,QI-0000658,GRN-0000658,SUP-018,RM-010,Critical,0.662,Bloom strength below spec,2024-08-22,2024-08-22,,Awaiting supplier response,open
+NCR-0000016,QI-0000675,GRN-0000675,SUP-003,RM-008,Major,0.948,Colour off-shade,2024-08-29,,,Awaiting supplier response,open
+NCR-0000017,QI-0000686,GRN-0000686,SUP-037,PKG-005,Major,23.0,Roll core damaged,2024-08-24,2024-08-27,2024-08-31,"Supplier accepted, credit note issued",CAPA open
+NCR-0000018,QI-0000700,GRN-0000700,SUP-038,PKG-004,Major,53.48,Wrong artwork version,2024-08-19,2024-08-21,2024-08-29,"Supplier accepted, replacement shipped",closed
+NCR-0000019,QI-0000708,GRN-0000708,SUP-021,PKG-001,Major,1.598,Print registration off,2024-08-24,2024-08-26,2024-08-31,"Supplier disputed, joint retest agreed",closed
+NCR-0000020,QI-0000741,GRN-0000741,SUP-013,RM-012,Critical,0.116,Bloom strength below spec,2024-08-24,2024-08-25,2024-08-26,"Supplier accepted, credit note issued",closed
+NCR-0000021,QI-0000798,GRN-0000798,SUP-006,PKG-002,Critical,612.0,Seal strength low,2024-09-02,2024-09-03,2024-09-07,"Supplier accepted, replacement shipped",closed
+NCR-0000022,QI-0000813,GRN-0000813,SUP-010,PKG-003,Critical,13.0,Print registration off,2024-08-26,2024-08-29,2024-09-05,"Supplier disputed, joint retest agreed",closed
+NCR-0000023,QI-0000831,GRN-0000831,SUP-021,PKG-001,Critical,1.854,Seal strength low,2024-08-31,2024-09-02,2024-09-03,"Supplier accepted, replacement shipped",closed
+NCR-0000024,QI-0000845,GRN-0000845,SUP-039,PKG-005,Major,20.0,Carton crush / ECT below spec,2024-08-29,2024-08-29,2024-09-12,"Supplier accepted, replacement shipped",closed
+NCR-0000025,QI-0000873,GRN-0000873,SUP-022,RM-003,Critical,64.687,COA missing / mismatched,2024-09-09,2024-09-12,2024-09-22,"Supplier accepted, credit note issued",CAPA open
+NCR-0000026,QI-0000875,GRN-0000875,SUP-043,RM-004,Critical,3.225,Moisture above spec,2024-09-13,2024-09-15,2024-09-16,"Supplier accepted, credit note issued",closed
+NCR-0000027,QI-0000921,GRN-0000921,SUP-013,RM-012,Critical,1.268,Bloom strength below spec,2024-09-01,2024-09-01,2024-09-09,"Supplier accepted, credit note issued",closed
+NCR-0000028,QI-0000952,GRN-0000952,SUP-026,RM-001,Minor,50.092,Foreign matter detected,2024-09-10,2024-09-13,2024-09-16,"Supplier accepted, replacement shipped",closed
+NCR-0000029,QI-0001029,GRN-0001029,SUP-006,PKG-002,Critical,174.0,Seal strength low,2024-09-21,2024-09-22,2024-09-28,"Supplier disputed, joint retest agreed",closed
+NCR-0000030,QI-0001229,GRN-0001229,SUP-047,RM-002,Critical,31.611,Moisture above spec,2024-10-06,2024-10-08,2024-10-20,"Supplier accepted, credit note issued",closed
+NCR-0000031,QI-0001232,GRN-0001232,SUP-001,RM-006,Major,1.513,Foreign matter detected,2024-10-02,2024-10-05,,Awaiting supplier response,open
+NCR-0000032,QI-0001250,GRN-0001250,SUP-022,RM-003,Major,30.459,Colour off-shade,2024-10-06,2024-10-07,2024-10-12,"Supplier accepted, replacement shipped",closed
+NCR-0000033,QI-0001308,GRN-0001308,SUP-047,RM-002,Minor,19.079,COA missing / mismatched,2024-10-01,2024-10-03,2024-10-04,"Supplier disputed, joint retest agreed",closed
+NCR-0000034,QI-0001385,GRN-0001385,SUP-013,RM-012,Major,1.574,Colour off-shade,2024-10-12,2024-10-12,2024-10-25,"Supplier accepted, replacement shipped",CAPA open
+NCR-0000035,QI-0001393,GRN-0001393,SUP-039,PKG-005,Major,31.0,Seal strength low,2024-10-06,2024-10-09,2024-10-13,"Supplier accepted, replacement shipped",closed
+NCR-0000036,QI-0001459,GRN-0001459,SUP-027,RM-001,Major,153.911,COA missing / mismatched,2024-10-18,2024-10-19,2024-10-26,"Supplier accepted, replacement shipped",closed
+NCR-0000037,QI-0001490,GRN-0001490,SUP-013,RM-012,Critical,0.323,Foreign matter detected,2024-10-22,2024-10-23,2024-10-24,"Supplier disputed, joint retest agreed",closed
+NCR-0000038,QI-0001717,GRN-0001717,SUP-039,PKG-005,Major,3.0,Wrong artwork version,2024-10-29,2024-10-31,2024-11-02,"Supplier accepted, replacement shipped",closed
+NCR-0000039,QI-0001732,GRN-0001732,SUP-005,PKG-002,Critical,662.0,Print registration off,2024-11-05,,,Awaiting supplier response,open
+NCR-0000040,QI-0001822,GRN-0001822,SUP-021,PKG-001,Major,7.701,Print registration off,2024-11-20,2024-11-20,2024-11-30,"Supplier accepted, replacement shipped",closed
+NCR-0000041,QI-0001838,GRN-0001838,SUP-008,RM-011,Critical,0.54,Moisture above spec,2024-11-15,2024-11-15,,Awaiting supplier response,open
+NCR-0000042,QI-0001887,GRN-0001887,SUP-021,PKG-001,Minor,3.72,Wrong artwork version,2024-11-13,2024-11-16,2024-11-25,"Supplier accepted, credit note issued",closed
+NCR-0000043,QI-0001984,GRN-0001984,SUP-047,RM-002,Major,37.208,Moisture above spec,2024-11-18,2024-11-21,2024-11-22,"Supplier disputed, joint retest agreed",closed
+NCR-0000044,QI-0002033,GRN-0002033,SUP-041,RM-009,Minor,2.911,Bloom strength below spec,2024-11-28,2024-11-28,2024-12-11,"Supplier accepted, replacement shipped",closed
+NCR-0000045,QI-0002056,GRN-0002056,SUP-038,PKG-004,Critical,11.177,Wrong artwork version,2024-11-24,2024-11-25,2024-11-29,"Supplier accepted, replacement shipped",closed
+NCR-0000046,QI-0002126,GRN-0002126,SUP-013,RM-012,Critical,2.067,Bloom strength below spec,2024-12-01,2024-12-03,,Awaiting supplier response,open
+NCR-0000047,QI-0002134,GRN-0002134,SUP-039,PKG-005,Critical,18.0,Wrong artwork version,2024-12-06,2024-12-07,2024-12-12,"Supplier accepted, replacement shipped",closed
+NCR-0000048,QI-0002156,GRN-0002156,SUP-021,PKG-001,Critical,1.633,Wrong artwork version,2024-12-08,2024-12-08,2024-12-20,"Supplier disputed, joint retest agreed",closed
+NCR-0000049,QI-0002207,GRN-0002207,SUP-006,PKG-002,Minor,60.0,Print registration off,2024-12-10,2024-12-13,2024-12-15,"Supplier accepted, credit note issued",closed
+NCR-0000050,QI-0002263,GRN-0002263,SUP-006,PKG-002,Major,224.0,Seal strength low,2024-12-15,2024-12-16,2024-12-17,"Supplier accepted, replacement shipped",CAPA open
+NCR-0000051,QI-0002358,GRN-0002358,SUP-006,PKG-002,Minor,167.0,Wrong artwork version,2024-12-17,2024-12-20,2024-12-23,"Supplier accepted, replacement shipped",closed
+NCR-0000052,QI-0002486,GRN-0002486,SUP-006,PKG-002,Major,208.0,Roll core damaged,2025-01-01,2025-01-01,2025-01-11,"Supplier accepted, credit note issued",closed
+NCR-0000053,QI-0002501,GRN-0002501,SUP-015,RM-012,Critical,0.364,Colour off-shade,2025-01-05,2025-01-06,2025-01-14,"Supplier accepted, credit note issued",closed
+NCR-0000054,QI-0002528,GRN-0002528,SUP-002,RM-006,Critical,3.811,COA missing / mismatched,2025-01-06,2025-01-08,2025-01-18,"Supplier accepted, credit note issued",closed
+NCR-0000055,QI-0002580,GRN-0002580,SUP-015,RM-012,Critical,0.993,COA missing / mismatched,2024-12-30,2025-01-01,,Awaiting supplier response,open
+NCR-0000056,QI-0002651,GRN-0002651,SUP-010,PKG-003,Critical,20.0,Carton crush / ECT below spec,2025-01-09,2025-01-12,2025-01-14,"Supplier accepted, replacement shipped",CAPA open
+NCR-0000057,QI-0002653,GRN-0002653,SUP-039,PKG-005,Major,21.0,Carton crush / ECT below spec,2025-01-12,2025-01-15,2025-01-26,"Supplier disputed, joint retest agreed",closed
+NCR-0000058,QI-0002658,GRN-0002658,SUP-019,PKG-001,Critical,6.005,Carton crush / ECT below spec,2025-01-04,2025-01-05,2025-01-11,"Supplier accepted, replacement shipped",closed
+NCR-0000059,QI-0002785,GRN-0002785,SUP-041,RM-009,Major,0.095,Foreign matter detected,2025-01-23,2025-01-23,2025-02-03,"Supplier accepted, credit note issued",closed
+NCR-0000060,QI-0002806,GRN-0002806,SUP-002,RM-008,Critical,0.607,Moisture above spec,2025-01-23,2025-01-23,2025-01-31,"Supplier accepted, credit note issued",closed
+NCR-0000061,QI-0002856,GRN-0002856,SUP-004,PKG-002,Minor,66.0,Print registration off,2025-01-25,2025-01-28,2025-01-31,"Supplier accepted, credit note issued",closed
+NCR-0000062,QI-0002898,GRN-0002898,SUP-008,RM-011,Critical,0.482,Colour off-shade,2025-01-29,2025-01-30,2025-02-04,"Supplier accepted, replacement shipped",closed
+NCR-0000063,QI-0003043,GRN-0003043,SUP-019,PKG-001,Major,0.694,Roll core damaged,2025-02-04,2025-02-07,2025-02-14,"Supplier disputed, joint retest agreed",closed
+NCR-0000064,QI-0003049,GRN-0003049,SUP-039,PKG-005,Major,28.0,Seal strength low,2025-02-02,2025-02-04,2025-02-15,"Supplier disputed, joint retest agreed",closed
+NCR-0000065,QI-0003091,GRN-0003091,SUP-039,PKG-005,Major,58.0,Carton crush / ECT below spec,2025-02-10,2025-02-11,2025-02-17,"Supplier accepted, credit note issued",closed
+NCR-0000066,QI-0003150,GRN-0003150,SUP-024,RM-003,Major,10.839,Moisture above spec,2025-02-19,2025-02-21,2025-02-22,"Supplier accepted, credit note issued",closed
+NCR-0000067,QI-0003181,GRN-0003181,SUP-006,PKG-002,Major,225.0,Wrong artwork version,2025-02-22,2025-02-23,2025-03-05,"Supplier disputed, joint retest agreed",closed
+NCR-0000068,QI-0003226,GRN-0003226,SUP-004,PKG-002,Critical,72.0,Wrong artwork version,2025-02-20,2025-02-23,2025-02-24,"Supplier accepted, credit note issued",closed
+NCR-0000069,QI-0003253,GRN-0003253,SUP-051,RM-013,Major,0.223,Moisture above spec,2025-02-27,2025-03-01,2025-03-10,"Supplier accepted, replacement shipped",closed
+NCR-0000070,QI-0003276,GRN-0003276,SUP-004,PKG-002,Minor,355.0,Print registration off,2025-03-09,2025-03-09,2025-03-17,"Supplier disputed, joint retest agreed",closed
+NCR-0000071,QI-0003320,GRN-0003320,SUP-004,PKG-002,Minor,114.0,Seal strength low,2025-03-01,2025-03-04,2025-03-12,"Supplier accepted, credit note issued",closed
+NCR-0000072,QI-0003331,GRN-0003331,SUP-019,PKG-001,Minor,2.111,Print registration off,2025-03-01,,,Awaiting supplier response,open
+NCR-0000073,QI-0003351,GRN-0003351,SUP-019,PKG-001,Major,5.584,Wrong artwork version,2025-03-08,2025-03-09,2025-03-15,"Supplier accepted, credit note issued",closed
+NCR-0000074,QI-0003365,GRN-0003365,SUP-041,RM-009,Major,5.333,Bloom strength below spec,2025-03-05,2025-03-07,2025-03-13,"Supplier accepted, credit note issued",closed
+NCR-0000075,QI-0003374,GRN-0003374,SUP-039,PKG-005,Major,109.0,Wrong artwork version,2025-03-08,2025-03-10,2025-03-22,"Supplier accepted, credit note issued",closed
+NCR-0000076,QI-0003445,GRN-0003445,SUP-039,PKG-005,Critical,8.0,Seal strength low,2025-03-13,2025-03-14,2025-03-26,"Supplier accepted, replacement shipped",closed
+NCR-0000077,QI-0003482,GRN-0003482,SUP-026,RM-001,Major,70.425,Bloom strength below spec,2025-03-13,,,Awaiting supplier response,open
+NCR-0000078,QI-0003503,GRN-0003503,SUP-038,PKG-004,Major,27.843,Wrong artwork version,2025-03-16,2025-03-18,2025-03-29,"Supplier accepted, replacement shipped",closed
+NCR-0000079,QI-0003512,GRN-0003512,SUP-038,PKG-004,Minor,10.28,Carton crush / ECT below spec,2025-03-14,2025-03-14,2025-03-26,"Supplier accepted, replacement shipped",closed
+NCR-0000080,QI-0003523,GRN-0003523,SUP-039,PKG-005,Critical,12.0,Roll core damaged,2025-03-08,2025-03-10,2025-03-19,"Supplier disputed, joint retest agreed",closed
+NCR-0000081,QI-0003559,GRN-0003559,SUP-039,PKG-005,Minor,129.0,Roll core damaged,2025-03-28,2025-03-28,2025-04-04,"Supplier disputed, joint retest agreed",closed
+NCR-0000082,QI-0003580,GRN-0003580,SUP-006,PKG-002,Critical,180.0,Seal strength low,2025-03-24,2025-03-26,2025-03-30,"Supplier accepted, replacement shipped",closed
+NCR-0000083,QI-0003606,GRN-0003606,SUP-004,PKG-002,Minor,222.0,Carton crush / ECT below spec,2025-03-20,2025-03-21,2025-03-27,"Supplier accepted, replacement shipped",closed
+NCR-0000084,QI-0003622,GRN-0003622,SUP-051,RM-013,Critical,0.211,COA missing / mismatched,2025-03-24,2025-03-24,2025-03-29,"Supplier accepted, credit note issued",closed
+NCR-0000085,QI-0003721,GRN-0003721,SUP-004,PKG-002,Minor,497.0,Roll core damaged,2025-04-06,2025-04-09,2025-04-10,"Supplier disputed, joint retest agreed",closed
+NCR-0000086,QI-0003771,GRN-0003771,SUP-019,PKG-001,Major,2.653,Wrong artwork version,2025-04-09,2025-04-09,2025-04-16,"Supplier accepted, replacement shipped",closed
+NCR-0000087,QI-0003859,GRN-0003859,SUP-004,PKG-002,Minor,272.0,Carton crush / ECT below spec,2025-04-08,2025-04-11,2025-04-18,"Supplier disputed, joint retest agreed",CAPA open
+NCR-0000088,QI-0003864,GRN-0003864,SUP-039,PKG-005,Minor,12.0,Print registration off,2025-04-11,2025-04-13,2025-04-24,"Supplier accepted, credit note issued",closed
+NCR-0000089,QI-0003935,GRN-0003935,SUP-004,PKG-002,Major,71.0,Wrong artwork version,2025-04-22,2025-04-22,2025-04-24,"Supplier accepted, replacement shipped",closed
+NCR-0000090,QI-0003995,GRN-0003995,SUP-039,PKG-005,Minor,22.0,Carton crush / ECT below spec,2025-04-20,2025-04-23,2025-04-28,"Supplier accepted, replacement shipped",closed
+NCR-0000091,QI-0004027,GRN-0004027,SUP-004,PKG-002,Critical,293.0,Roll core damaged,2025-04-29,2025-05-01,2025-05-04,"Supplier accepted, replacement shipped",closed
+NCR-0000092,QI-0004092,GRN-0004092,SUP-003,RM-007,Critical,0.595,Colour off-shade,2025-05-02,2025-05-02,2025-05-09,"Supplier accepted, credit note issued",closed
+NCR-0000093,QI-0004097,GRN-0004097,SUP-018,RM-010,Critical,0.19,Bloom strength below spec,2025-05-01,2025-05-02,2025-05-06,"Supplier accepted, replacement shipped",closed
+NCR-0000094,QI-0004125,GRN-0004125,SUP-003,RM-006,Minor,1.346,COA missing / mismatched,2025-05-01,2025-05-03,2025-05-15,"Supplier accepted, replacement shipped",closed
+NCR-0000095,QI-0004223,GRN-0004223,SUP-039,PKG-005,Minor,78.0,Roll core damaged,2025-05-14,2025-05-14,2025-05-19,"Supplier accepted, replacement shipped",closed
+NCR-0000096,QI-0004261,GRN-0004261,SUP-004,PKG-002,Minor,93.0,Print registration off,2025-05-15,2025-05-17,2025-05-27,"Supplier disputed, joint retest agreed",closed
+NCR-0000097,QI-0004297,GRN-0004297,SUP-008,RM-011,Major,0.167,Colour off-shade,2025-05-16,2025-05-19,2025-05-28,"Supplier accepted, credit note issued",closed
+NCR-0000098,QI-0004310,GRN-0004310,SUP-018,RM-010,Minor,1.372,Colour off-shade,2025-05-15,2025-05-18,2025-05-19,"Supplier accepted, replacement shipped",closed
+NCR-0000099,QI-0004408,GRN-0004408,SUP-038,PKG-004,Critical,142.53,Wrong artwork version,2025-05-20,2025-05-20,2025-05-26,"Supplier accepted, replacement shipped",closed
+NCR-0000100,QI-0004432,GRN-0004432,SUP-018,RM-010,Major,0.868,Colour off-shade,2025-05-24,2025-05-27,2025-05-28,"Supplier accepted, credit note issued",closed
+NCR-0000101,QI-0004492,GRN-0004492,SUP-010,PKG-003,Minor,31.0,Wrong artwork version,2025-05-30,2025-05-31,2025-06-04,"Supplier disputed, joint retest agreed",closed
+NCR-0000102,QI-0004493,GRN-0004493,SUP-038,PKG-004,Minor,41.661,Carton crush / ECT below spec,2025-05-25,2025-05-27,2025-05-28,"Supplier accepted, replacement shipped",closed
+NCR-0000103,QI-0004505,GRN-0004505,SUP-039,PKG-005,Major,40.0,Wrong artwork version,2025-05-31,2025-06-01,2025-06-10,"Supplier accepted, replacement shipped",closed
+NCR-0000104,QI-0004506,GRN-0004506,SUP-026,RM-001,Minor,10.93,Moisture above spec,2025-05-30,2025-05-30,2025-06-05,"Supplier accepted, replacement shipped",closed
+NCR-0000105,QI-0004524,GRN-0004524,SUP-004,PKG-002,Critical,88.0,Seal strength low,2025-05-29,2025-05-30,2025-06-01,"Supplier accepted, replacement shipped",closed
+NCR-0000106,QI-0004628,GRN-0004628,SUP-019,PKG-001,Major,2.765,Carton crush / ECT below spec,2025-06-09,2025-06-11,2025-06-22,"Supplier accepted, replacement shipped",closed
+NCR-0000107,QI-0004644,GRN-0004644,SUP-018,RM-010,Minor,0.539,Bloom strength below spec,2025-06-11,2025-06-13,,Awaiting supplier response,open
+NCR-0000108,QI-0004682,GRN-0004682,SUP-004,PKG-002,Minor,154.0,Wrong artwork version,2025-06-10,2025-06-12,,Awaiting supplier response,open
+NCR-0000109,QI-0004689,GRN-0004689,SUP-019,PKG-001,Minor,3.822,Seal strength low,2025-06-11,2025-06-13,2025-06-13,"Supplier accepted, replacement shipped",closed
+NCR-0000110,QI-0004697,GRN-0004697,SUP-026,RM-001,Minor,106.424,COA missing / mismatched,2025-06-11,2025-06-13,2025-06-20,"Supplier accepted, credit note issued",closed
+NCR-0000111,QI-0004779,GRN-0004779,SUP-004,PKG-002,Critical,563.0,Seal strength low,2025-06-19,2025-06-21,,Awaiting supplier response,open
+NCR-0000112,QI-0004867,GRN-0004867,SUP-004,PKG-002,Minor,716.0,Carton crush / ECT below spec,2025-06-27,2025-06-30,2025-07-06,"Supplier accepted, replacement shipped",closed
+NCR-0000113,QI-0004935,GRN-0004935,SUP-001,RM-008,Minor,3.515,Foreign matter detected,2025-07-10,2025-07-13,2025-07-22,"Supplier disputed, joint retest agreed",closed
+NCR-0000114,QI-0004968,GRN-0004968,SUP-005,PKG-002,Minor,185.0,Carton crush / ECT below spec,2025-07-05,2025-07-07,2025-07-11,"Supplier accepted, replacement shipped",closed
+NCR-0000115,QI-0004981,GRN-0004981,SUP-005,PKG-002,Critical,394.0,Carton crush / ECT below spec,2025-07-04,2025-07-06,2025-07-06,"Supplier accepted, replacement shipped",closed
+NCR-0000116,QI-0005032,GRN-0005032,SUP-045,RM-004,Major,7.368,Bloom strength below spec,2025-07-10,2025-07-10,2025-07-15,"Supplier accepted, credit note issued",closed
+NCR-0000117,QI-0005085,GRN-0005085,SUP-038,PKG-005,Minor,58.0,Print registration off,2025-07-11,2025-07-13,2025-07-13,"Supplier accepted, credit note issued",closed
+NCR-0000118,QI-0005137,GRN-0005137,SUP-002,RM-007,Critical,4.85,COA missing / mismatched,2025-07-17,2025-07-19,,Awaiting supplier response,open
+NCR-0000119,QI-0005223,GRN-0005223,SUP-024,RM-003,Minor,11.003,Moisture above spec,2025-08-03,2025-08-03,2025-08-17,"Supplier accepted, replacement shipped",closed
+NCR-0000120,QI-0005259,GRN-0005259,SUP-010,PKG-003,Critical,48.0,Print registration off,2025-07-25,2025-07-27,2025-08-06,"Supplier accepted, replacement shipped",closed
+NCR-0000121,QI-0005300,GRN-0005300,SUP-016,RM-010,Major,0.149,Moisture above spec,2025-07-27,2025-07-29,2025-08-10,"Supplier disputed, joint retest agreed",closed
+NCR-0000122,QI-0005307,GRN-0005307,SUP-038,PKG-004,Minor,58.726,Carton crush / ECT below spec,2025-08-02,2025-08-02,2025-08-07,"Supplier accepted, replacement shipped",closed
+NCR-0000123,QI-0005321,GRN-0005321,SUP-043,RM-004,Critical,28.852,Foreign matter detected,2025-08-01,2025-08-03,2025-08-09,"Supplier accepted, replacement shipped",CAPA open
+NCR-0000124,QI-0005446,GRN-0005446,SUP-005,PKG-002,Major,182.0,Seal strength low,2025-08-04,2025-08-05,2025-08-17,"Supplier accepted, credit note issued",CAPA open
+NCR-0000125,QI-0005448,GRN-0005448,SUP-037,PKG-004,Critical,31.252,Wrong artwork version,2025-08-10,2025-08-10,2025-08-19,"Supplier accepted, replacement shipped",closed
+NCR-0000126,QI-0005473,GRN-0005473,SUP-024,RM-003,Major,33.993,Bloom strength below spec,2025-08-19,2025-08-20,2025-08-23,"Supplier accepted, credit note issued",closed
+NCR-0000127,QI-0005478,GRN-0005478,SUP-041,RM-009,Critical,2.293,Colour off-shade,2025-08-20,,,Awaiting supplier response,open
+NCR-0000128,QI-0005605,GRN-0005605,SUP-005,PKG-002,Minor,416.0,Print registration off,2025-08-18,2025-08-18,2025-08-31,"Supplier accepted, replacement shipped",closed
+NCR-0000129,QI-0005722,GRN-0005722,SUP-019,PKG-001,Major,2.632,Seal strength low,2025-09-05,2025-09-06,2025-09-14,"Supplier accepted, replacement shipped",closed
+NCR-0000130,QI-0005739,GRN-0005739,SUP-038,PKG-004,Major,52.683,Carton crush / ECT below spec,2025-08-27,2025-08-30,2025-09-02,"Supplier accepted, replacement shipped",closed
+NCR-0000131,QI-0005746,GRN-0005746,SUP-019,PKG-001,Minor,2.138,Roll core damaged,2025-08-28,2025-08-29,2025-09-11,"Supplier disputed, joint retest agreed",closed
+NCR-0000132,QI-0005750,GRN-0005750,SUP-038,PKG-004,Minor,52.317,Roll core damaged,2025-08-27,2025-08-28,2025-09-09,"Supplier accepted, replacement shipped",closed
+NCR-0000133,QI-0005797,GRN-0005797,SUP-016,RM-010,Minor,0.205,COA missing / mismatched,2025-09-09,2025-09-10,2025-09-16,"Supplier disputed, joint retest agreed",closed
+NCR-0000134,QI-0005826,GRN-0005826,SUP-016,RM-010,Critical,0.697,Colour off-shade,2025-09-04,2025-09-06,2025-09-06,"Supplier accepted, credit note issued",closed
+NCR-0000135,QI-0005828,GRN-0005828,SUP-019,PKG-001,Critical,1.757,Wrong artwork version,2025-09-05,2025-09-06,2025-09-19,"Supplier accepted, credit note issued",closed
+NCR-0000136,QI-0005907,GRN-0005907,SUP-010,PKG-003,Critical,18.0,Seal strength low,2025-09-08,2025-09-08,2025-09-13,"Supplier accepted, replacement shipped",closed
+NCR-0000137,QI-0005918,GRN-0005918,SUP-005,PKG-002,Critical,186.0,Carton crush / ECT below spec,2025-09-13,2025-09-13,2025-09-23,"Supplier accepted, replacement shipped",closed
+NCR-0000138,QI-0005953,GRN-0005953,SUP-009,RM-011,Minor,0.195,COA missing / mismatched,2025-09-15,2025-09-17,2025-09-20,"Supplier accepted, replacement shipped",closed
+NCR-0000139,QI-0005978,GRN-0005978,SUP-019,PKG-001,Major,2.162,Carton crush / ECT below spec,2025-09-18,2025-09-20,2025-09-29,"Supplier accepted, credit note issued",CAPA open
+NCR-0000140,QI-0006073,GRN-0006073,SUP-045,RM-004,Minor,25.932,Bloom strength below spec,2025-09-22,2025-09-23,2025-10-04,"Supplier accepted, credit note issued",closed
+NCR-0000141,QI-0006116,GRN-0006116,SUP-038,PKG-004,Critical,78.773,Roll core damaged,2025-09-28,2025-09-30,2025-10-05,"Supplier accepted, replacement shipped",closed
+NCR-0000142,QI-0006124,GRN-0006124,SUP-038,PKG-004,Major,5.163,Roll core damaged,2025-09-25,2025-09-25,2025-10-09,"Supplier accepted, replacement shipped",closed
+NCR-0000143,QI-0006182,GRN-0006182,SUP-038,PKG-005,Critical,43.0,Seal strength low,2025-10-02,2025-10-04,2025-10-05,"Supplier accepted, credit note issued",closed
+NCR-0000144,QI-0006190,GRN-0006190,SUP-005,PKG-002,Major,454.0,Carton crush / ECT below spec,2025-10-03,2025-10-06,2025-10-06,"Supplier accepted, credit note issued",closed
+NCR-0000145,QI-0006263,GRN-0006263,SUP-038,PKG-005,Minor,24.0,Roll core damaged,2025-10-10,2025-10-10,2025-10-17,"Supplier accepted, credit note issued",closed
+NCR-0000146,QI-0006302,GRN-0006302,SUP-038,PKG-005,Minor,18.0,Carton crush / ECT below spec,2025-10-07,2025-10-10,,Awaiting supplier response,open
+NCR-0000147,QI-0006309,GRN-0006309,SUP-005,PKG-002,Minor,149.0,Seal strength low,2025-10-13,2025-10-15,2025-10-15,"Supplier disputed, joint retest agreed",closed
+NCR-0000148,QI-0006368,GRN-0006368,SUP-026,RM-001,Major,87.609,Foreign matter detected,2025-10-19,2025-10-22,2025-10-25,"Supplier disputed, joint retest agreed",closed
+NCR-0000149,QI-0006372,GRN-0006372,SUP-003,RM-006,Critical,4.628,Foreign matter detected,2025-10-16,2025-10-17,2025-10-25,"Supplier disputed, joint retest agreed",closed
+NCR-0000150,QI-0006402,GRN-0006402,SUP-047,RM-002,Minor,27.807,Foreign matter detected,2025-10-14,2025-10-14,2025-10-26,"Supplier accepted, credit note issued",closed
+NCR-0000151,QI-0006423,GRN-0006423,SUP-010,PKG-003,Critical,7.0,Roll core damaged,2025-10-16,,,Awaiting supplier response,open
+NCR-0000152,QI-0006447,GRN-0006447,SUP-028,CON-006,Major,150.103,Wrong concentration,2025-10-26,2025-10-29,,Awaiting supplier response,open
+NCR-0000153,QI-0006448,GRN-0006448,SUP-043,CON-007,Minor,4.507,Leaking containers,2025-10-28,2025-10-28,2025-11-07,"Supplier accepted, replacement shipped",closed
+NCR-0000154,QI-0006560,GRN-0006560,SUP-005,PKG-002,Critical,142.0,Carton crush / ECT below spec,2025-10-30,2025-11-01,2025-11-03,"Supplier accepted, replacement shipped",closed
+NCR-0000155,QI-0006581,GRN-0006581,SUP-009,RM-011,Critical,0.285,Foreign matter detected,2025-10-28,2025-10-29,2025-10-30,"Supplier disputed, joint retest agreed",CAPA open
+NCR-0000156,QI-0006627,GRN-0006627,SUP-009,RM-011,Minor,0.049,Foreign matter detected,2025-11-08,2025-11-10,2025-11-12,"Supplier accepted, credit note issued",CAPA open
+NCR-0000157,QI-0006628,GRN-0006628,SUP-013,RM-012,Major,0.448,Bloom strength below spec,2025-11-04,2025-11-06,2025-11-06,"Supplier disputed, joint retest agreed",closed
+NCR-0000158,QI-0006632,GRN-0006632,SUP-038,PKG-004,Major,56.34,Roll core damaged,2025-11-09,2025-11-10,2025-11-12,"Supplier accepted, replacement shipped",closed
+NCR-0000159,QI-0006655,GRN-0006655,SUP-019,PKG-001,Major,7.275,Seal strength low,2025-11-05,2025-11-06,2025-11-07,"Supplier accepted, credit note issued",closed
+NCR-0000160,QI-0006678,GRN-0006678,SUP-047,RM-002,Critical,32.395,Colour off-shade,2025-11-13,2025-11-14,2025-11-23,"Supplier accepted, credit note issued",closed
+NCR-0000161,QI-0006683,GRN-0006683,SUP-010,PKG-003,Major,15.0,Roll core damaged,2025-11-04,2025-11-06,2025-11-09,"Supplier accepted, replacement shipped",closed
+NCR-0000162,QI-0006690,GRN-0006690,SUP-019,PKG-001,Critical,4.716,Carton crush / ECT below spec,2025-11-06,2025-11-08,2025-11-08,"Supplier accepted, credit note issued",closed
+NCR-0000163,QI-0006772,GRN-0006772,SUP-013,RM-012,Critical,1.273,Moisture above spec,2025-11-13,2025-11-15,2025-11-16,"Supplier accepted, replacement shipped",CAPA open
+NCR-0000164,QI-0006842,GRN-0006842,SUP-038,PKG-005,Minor,25.0,Carton crush / ECT below spec,2025-11-21,2025-11-23,2025-11-28,"Supplier accepted, replacement shipped",closed
+NCR-0000165,QI-0006848,GRN-0006848,SUP-038,PKG-005,Critical,62.0,Carton crush / ECT below spec,2025-11-16,2025-11-16,2025-11-22,"Supplier accepted, replacement shipped",closed
+NCR-0000166,QI-0006907,GRN-0006907,SUP-003,RM-006,Critical,4.736,COA missing / mismatched,2025-11-23,2025-11-26,2025-11-30,"Supplier accepted, replacement shipped",closed
+NCR-0000167,QI-0006928,GRN-0006928,SUP-005,PKG-002,Major,147.0,Wrong artwork version,2025-11-23,2025-11-26,,Awaiting supplier response,open
+NCR-0000168,QI-0006977,GRN-0006977,SUP-038,PKG-005,Major,23.0,Roll core damaged,2025-11-29,2025-12-02,2025-12-06,"Supplier disputed, joint retest agreed",closed
+NCR-0000169,QI-0006981,GRN-0006981,SUP-024,RM-003,Major,3.383,Bloom strength below spec,2025-11-29,2025-12-02,2025-12-04,"Supplier accepted, replacement shipped",closed
+NCR-0000170,QI-0007088,GRN-0007088,SUP-013,RM-012,Critical,0.996,COA missing / mismatched,2025-12-14,2025-12-15,2025-12-22,"Supplier accepted, credit note issued",closed
+NCR-0000171,QI-0007105,GRN-0007105,SUP-001,RM-008,Major,1.425,Bloom strength below spec,2025-12-07,2025-12-07,2025-12-19,"Supplier accepted, replacement shipped",closed
+NCR-0000172,QI-0007158,GRN-0007158,SUP-005,PKG-002,Major,247.0,Print registration off,2025-12-14,,,Awaiting supplier response,open
+NCR-0000173,QI-0007247,GRN-0007247,SUP-005,PKG-002,Critical,233.0,Wrong artwork version,2025-12-21,2025-12-22,2025-12-23,"Supplier accepted, credit note issued",closed
+NCR-0000174,QI-0007389,GRN-0007389,SUP-004,PKG-002,Critical,97.0,Print registration off,2026-01-08,2026-01-10,2026-01-21,"Supplier accepted, replacement shipped",closed
+NCR-0000175,QI-0007413,GRN-0007413,SUP-010,PKG-003,Critical,81.0,Print registration off,2026-01-01,2026-01-02,2026-01-11,"Supplier disputed, joint retest agreed",closed
+NCR-0000176,QI-0007450,GRN-0007450,SUP-048,RM-002,Critical,13.162,Colour off-shade,2025-12-31,2026-01-02,2026-01-10,"Supplier accepted, replacement shipped",closed
+NCR-0000177,QI-0007454,GRN-0007454,SUP-018,RM-010,Minor,0.09,Foreign matter detected,2026-01-06,,,Awaiting supplier response,open
+NCR-0000178,QI-0007520,GRN-0007520,SUP-037,PKG-005,Major,67.0,Carton crush / ECT below spec,2026-01-08,2026-01-08,2026-01-10,"Supplier disputed, joint retest agreed",CAPA open
+NCR-0000179,QI-0007604,GRN-0007604,SUP-019,PKG-001,Critical,25.209,Roll core damaged,2026-01-12,2026-01-14,2026-01-21,"Supplier accepted, replacement shipped",closed
+NCR-0000180,QI-0007710,GRN-0007710,SUP-004,PKG-002,Critical,143.0,Carton crush / ECT below spec,2026-01-23,2026-01-26,2026-01-26,"Supplier disputed, joint retest agreed",closed
+NCR-0000181,QI-0007728,GRN-0007728,SUP-037,PKG-005,Minor,19.0,Print registration off,2026-01-20,2026-01-23,,Awaiting supplier response,open
+NCR-0000182,QI-0007744,GRN-0007744,SUP-004,PKG-002,Minor,289.0,Carton crush / ECT below spec,2026-01-26,2026-01-27,2026-02-05,"Supplier accepted, credit note issued",closed
+NCR-0000183,QI-0007775,GRN-0007775,SUP-010,PKG-003,Major,20.0,Wrong artwork version,2026-01-29,2026-01-31,2026-01-31,"Supplier accepted, replacement shipped",closed
+NCR-0000184,QI-0007831,GRN-0007831,SUP-037,PKG-004,Minor,32.632,Roll core damaged,2026-01-28,2026-01-28,2026-02-04,"Supplier accepted, credit note issued",closed
+NCR-0000185,QI-0007890,GRN-0007890,SUP-037,PKG-005,Minor,54.0,Carton crush / ECT below spec,2026-02-21,2026-02-21,2026-03-06,"Supplier accepted, replacement shipped",CAPA open
+NCR-0000186,QI-0007956,GRN-0007956,SUP-042,RM-009,Major,1.353,Colour off-shade,2026-02-09,2026-02-09,2026-02-11,"Supplier accepted, replacement shipped",closed
+NCR-0000187,QI-0008000,GRN-0008000,SUP-026,RM-001,Major,86.875,COA missing / mismatched,2026-02-11,2026-02-12,2026-02-19,"Supplier accepted, replacement shipped",closed
+NCR-0000188,QI-0008007,GRN-0008007,SUP-010,PKG-003,Critical,9.0,Roll core damaged,2026-02-13,2026-02-15,2026-02-22,"Supplier accepted, credit note issued",closed
+NCR-0000189,QI-0008016,GRN-0008016,SUP-037,PKG-005,Critical,27.0,Wrong artwork version,2026-02-10,2026-02-11,,Awaiting supplier response,open
+NCR-0000190,QI-0008022,GRN-0008022,SUP-004,PKG-002,Critical,200.0,Print registration off,2026-02-09,2026-02-11,2026-02-23,"Supplier accepted, replacement shipped",closed
+NCR-0000191,QI-0008116,GRN-0008116,SUP-018,RM-010,Major,0.682,Bloom strength below spec,2026-02-21,2026-02-23,2026-03-04,"Supplier accepted, replacement shipped",closed
+NCR-0000192,QI-0008154,GRN-0008154,SUP-024,RM-003,Minor,77.963,COA missing / mismatched,2026-02-26,2026-02-28,2026-03-07,"Supplier accepted, replacement shipped",closed
+NCR-0000193,QI-0008162,GRN-0008162,SUP-009,RM-011,Minor,0.26,COA missing / mismatched,2026-02-28,2026-03-01,2026-03-06,"Supplier accepted, credit note issued",closed
+NCR-0000194,QI-0008229,GRN-0008229,SUP-037,PKG-005,Critical,3.0,Seal strength low,2026-02-22,2026-02-23,2026-03-01,"Supplier accepted, credit note issued",closed
+NCR-0000195,QI-0008407,GRN-0008407,SUP-004,PKG-002,Minor,258.0,Carton crush / ECT below spec,2026-03-10,2026-03-11,2026-03-20,"Supplier accepted, credit note issued",closed
+NCR-0000196,QI-0008420,GRN-0008420,SUP-004,PKG-002,Minor,53.0,Roll core damaged,2026-03-13,2026-03-14,2026-03-20,"Supplier accepted, replacement shipped",closed
+NCR-0000197,QI-0008495,GRN-0008495,SUP-037,PKG-004,Major,4.702,Seal strength low,2026-03-30,2026-03-31,2026-04-04,"Supplier accepted, credit note issued",closed
+NCR-0000198,QI-0008505,GRN-0008505,SUP-004,PKG-002,Critical,8.0,Carton crush / ECT below spec,2026-03-31,2026-04-02,2026-04-02,"Supplier accepted, replacement shipped",closed
+NCR-0000199,QI-0008544,GRN-0008544,SUP-037,PKG-005,Critical,14.0,Seal strength low,2026-03-26,2026-03-28,2026-04-02,"Supplier disputed, joint retest agreed",closed
+NCR-0000200,QI-0008572,GRN-0008572,SUP-019,PKG-001,Minor,7.806,Carton crush / ECT below spec,2026-03-28,2026-03-30,2026-04-06,"Supplier accepted, credit note issued",closed
+NCR-0000201,QI-0008576,GRN-0008576,SUP-037,PKG-004,Minor,34.036,Print registration off,2026-03-27,2026-03-27,2026-04-05,"Supplier accepted, credit note issued",closed
+NCR-0000202,QI-0008631,GRN-0008631,SUP-037,PKG-004,Minor,72.096,Wrong artwork version,2026-04-01,2026-04-01,,Awaiting supplier response,open
+NCR-0000203,QI-0008652,GRN-0008652,SUP-004,PKG-002,Major,126.0,Roll core damaged,2026-04-04,2026-04-06,2026-04-15,"Supplier accepted, replacement shipped",closed
+NCR-0000204,QI-0008653,GRN-0008653,SUP-004,PKG-002,Minor,857.0,Carton crush / ECT below spec,2026-04-08,2026-04-08,2026-04-15,"Supplier accepted, credit note issued",closed
+NCR-0000205,QI-0008777,GRN-0008777,SUP-004,PKG-002,Minor,329.0,Roll core damaged,2026-04-06,2026-04-08,2026-04-13,"Supplier accepted, replacement shipped",closed
+NCR-0000206,QI-0008791,GRN-0008791,SUP-037,PKG-004,Major,96.932,Carton crush / ECT below spec,2026-04-10,2026-04-11,2026-04-17,"Supplier accepted, replacement shipped",CAPA open
+NCR-0000207,QI-0008886,GRN-0008886,SUP-048,RM-002,Major,3.998,Foreign matter detected,2026-04-17,2026-04-17,2026-04-27,"Supplier accepted, replacement shipped",closed
+NCR-0000208,QI-0009038,GRN-0009038,SUP-004,PKG-002,Major,123.0,Print registration off,2026-05-12,2026-05-15,2026-05-24,"Supplier accepted, credit note issued",closed
+NCR-0000209,QI-0009053,GRN-0009053,SUP-038,PKG-005,Major,35.0,Wrong artwork version,2026-04-29,2026-05-02,2026-05-02,"Supplier disputed, joint retest agreed",closed
+NCR-0000210,QI-0009082,GRN-0009082,SUP-004,PKG-002,Major,154.0,Roll core damaged,2026-04-30,2026-04-30,2026-05-11,"Supplier accepted, replacement shipped",closed
+NCR-0000211,QI-0009084,GRN-0009084,SUP-004,PKG-002,Critical,191.0,Print registration off,2026-04-29,2026-04-29,2026-05-11,"Supplier accepted, replacement shipped",closed
+NCR-0000212,QI-0009085,GRN-0009085,SUP-010,PKG-003,Critical,8.0,Seal strength low,2026-05-04,2026-05-05,2026-05-06,"Supplier accepted, replacement shipped",closed
+NCR-0000213,QI-0009133,GRN-0009133,SUP-015,RM-012,Major,6.474,Colour off-shade,2026-05-06,2026-05-06,2026-05-15,"Supplier accepted, replacement shipped",closed
+NCR-0000214,QI-0009152,GRN-0009152,SUP-037,PKG-004,Critical,99.778,Seal strength low,2026-05-08,2026-05-10,2026-05-20,"Supplier accepted, credit note issued",closed
+NCR-0000215,QI-0009234,GRN-0009234,SUP-019,PKG-001,Critical,8.238,Print registration off,2026-05-20,2026-05-20,2026-05-27,"Supplier accepted, replacement shipped",CAPA open
+NCR-0000216,QI-0009236,GRN-0009236,SUP-004,PKG-002,Major,669.0,Seal strength low,2026-05-18,2026-05-20,2026-05-28,"Supplier accepted, replacement shipped",CAPA open
+NCR-0000217,QI-0009247,GRN-0009247,SUP-018,RM-010,Major,1.402,Bloom strength below spec,2026-05-16,2026-05-16,2026-05-30,"Supplier accepted, credit note issued",CAPA open
+NCR-0000218,QI-0009281,GRN-0009281,SUP-037,PKG-004,Critical,70.057,Print registration off,2026-05-16,2026-05-19,2026-05-27,"Supplier accepted, credit note issued",closed
+NCR-0000219,QI-0009326,GRN-0009326,SUP-004,PKG-002,Minor,137.0,Carton crush / ECT below spec,2026-05-16,2026-05-17,,Awaiting supplier response,open
+NCR-0000220,QI-0009429,GRN-0009429,SUP-004,PKG-002,Major,183.0,Seal strength low,2026-06-01,2026-06-04,2026-06-13,"Supplier accepted, replacement shipped",closed
+NCR-0000221,QI-0009454,GRN-0009454,SUP-048,RM-002,Minor,59.932,Colour off-shade,2026-05-28,,,Awaiting supplier response,open
+NCR-0000222,QI-0009458,GRN-0009458,SUP-004,PKG-002,Major,132.0,Roll core damaged,2026-05-26,2026-05-28,2026-06-01,"Supplier accepted, credit note issued",CAPA open
+NCR-0000223,QI-0009463,GRN-0009463,SUP-048,RM-002,Critical,37.859,Bloom strength below spec,2026-05-25,2026-05-28,2026-05-28,"Supplier accepted, replacement shipped",closed
+NCR-0000224,QI-0009563,GRN-0009563,SUP-010,PKG-003,Minor,9.0,Print registration off,2026-06-02,2026-06-03,2026-06-15,"Supplier accepted, replacement shipped",closed
+NCR-0000225,QI-0009580,GRN-0009580,SUP-004,PKG-002,Minor,325.0,Seal strength low,2026-06-06,2026-06-07,2026-06-20,"Supplier accepted, credit note issued",CAPA open
+NCR-0000226,QI-0009593,GRN-0009593,SUP-009,RM-011,Minor,0.155,Moisture above spec,2026-06-06,2026-06-08,2026-06-10,"Supplier accepted, replacement shipped",closed
+NCR-0000227,QI-0009600,GRN-0009600,SUP-037,PKG-004,Minor,79.323,Print registration off,2026-06-08,2026-06-11,2026-06-19,"Supplier disputed, joint retest agreed",CAPA open
+NCR-0000228,QI-0009643,GRN-0009643,SUP-004,PKG-002,Minor,31.0,Wrong artwork version,2026-06-15,2026-06-17,2026-06-25,"Supplier accepted, replacement shipped",CAPA open
+NCR-0000229,QI-0009644,GRN-0009644,SUP-004,PKG-002,Critical,38.0,Print registration off,2026-06-20,2026-06-21,2026-06-28,"Supplier accepted, replacement shipped",CAPA open
+NCR-0000230,QI-0009726,GRN-0009726,SUP-019,PKG-001,Minor,11.497,Wrong artwork version,2026-06-19,2026-06-22,,Awaiting supplier response,open
+NCR-0000231,QI-0009763,GRN-0009763,SUP-024,RM-003,Minor,45.654,Bloom strength below spec,2026-06-28,,,Awaiting supplier response,open
+NCR-0000232,QI-0009902,GRN-0009902,SUP-032,SP-001,Critical,1.0,Damaged in transit,2024-09-06,2024-09-09,2024-09-12,"Supplier accepted, credit note issued",closed
+NCR-0000233,QI-0009947,GRN-0009947,SUP-036,SP-009,Critical,1.0,Wrong part number,2024-10-29,,,Awaiting supplier response,open
+NCR-0000234,QI-0009981,GRN-0009981,SUP-032,SP-010,Critical,1.0,Dimension out of tolerance,2025-01-02,2025-01-04,2025-01-12,"Supplier accepted, credit note issued",closed
+NCR-0000235,QI-0010006,GRN-0010006,SUP-036,SP-005,Critical,1.0,Damaged in transit,2024-11-29,2024-12-02,2024-12-13,"Supplier accepted, credit note issued",closed
+NCR-0000236,QI-0010018,GRN-0010018,SUP-034,SP-009,Critical,1.0,Damaged in transit,2024-12-30,2024-12-30,2025-01-06,"Supplier accepted, replacement shipped",closed
+NCR-0000237,QI-0010027,GRN-0010027,SUP-035,SP-002,Minor,1.0,Wrong part number,2024-12-25,2024-12-27,2025-01-03,"Supplier accepted, credit note issued",closed
+NCR-0000238,QI-0010130,GRN-0010130,SUP-031,SP-008,Major,1.0,Wrong part number,2025-06-01,2025-06-01,2025-06-03,"Supplier accepted, credit note issued",closed
+NCR-0000239,QI-0010140,GRN-0010140,SUP-035,SP-002,Critical,1.0,Damaged in transit,2025-06-12,2025-06-14,2025-06-19,"Supplier accepted, credit note issued",closed
+NCR-0000240,QI-0010231,GRN-0010231,SUP-034,SP-006,Major,1.0,Damaged in transit,2025-09-23,2025-09-26,2025-10-07,"Supplier accepted, credit note issued",closed
+NCR-0000241,QI-0010345,GRN-0010345,SUP-035,SP-005,Major,2.0,Damaged in transit,2026-01-28,2026-01-29,2026-02-05,"Supplier accepted, replacement shipped",closed
+NCR-0000242,QI-0010382,GRN-0010382,SUP-036,SP-003,Minor,1.0,Damaged in transit,2026-04-08,2026-04-09,2026-04-15,"Supplier accepted, replacement shipped",closed
+NCR-0000243,QI-0010408,GRN-0010408,SUP-035,SP-009,Critical,2.0,Dimension out of tolerance,2026-04-20,2026-04-21,2026-05-02,"Supplier accepted, replacement shipped",closed
+NCR-0000244,QI-0010409,GRN-0010409,SUP-032,SP-001,Critical,1.0,Damaged in transit,2026-05-24,2026-05-24,2026-05-28,"Supplier accepted, replacement shipped",closed

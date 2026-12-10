@@ -1,0 +1,12 @@
+check,result,detail
+All BOM components exist in material/product master,PASS,
+All parents have a bom_header,PASS,
+No circular BOM relationships,PASS,
+No duplicate component within a parent,PASS,
+Non-negative quantities,PASS,
+gross = qty / (1 - scrap%) per line,PASS,
+Jelly mass balance (wet inputs 1.10556 kg/kg; 0.10556 evaporation),PASS,1.105556
+No MRO/consumable in product BOM,PASS,
+Quantities identical to Milestone 2,PASS,asserted line-by-line at build
+Pouch cost roll-up matches M2 (PKR 6.018697),PASS,6.018697
+"1,000-pouch packed cost = 1000 x case cost / 288",PASS,6897.04 vs case/288 x 1000

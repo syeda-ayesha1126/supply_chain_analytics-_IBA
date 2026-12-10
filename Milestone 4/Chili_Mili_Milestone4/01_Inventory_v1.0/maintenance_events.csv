@@ -1,0 +1,81 @@
+maint_id,date,equipment_id,equipment_category,event_type,spare_part_id,spare_qty_used,spare_available,downtime_hours,provenance
+MNT-000001,2023-08-18,EQ-010,Batch coder,breakdown/corrective,SP-010,1,Y,2,SYNTHETIC
+MNT-000002,2023-08-28,EQ-011,Curing / stoving room,breakdown/corrective,SP-005,1,Y,3,SYNTHETIC
+MNT-000003,2024-01-06,EQ-011,Curing / stoving room,breakdown/corrective,SP-005,1,Y,2,SYNTHETIC
+MNT-000004,2024-01-11,EQ-009,Carton sealer,breakdown/corrective,SP-009,1,Y,6,SYNTHETIC
+MNT-000005,2024-01-26,EQ-001,Weighing system,breakdown/corrective,SP-001,1,Y,6,SYNTHETIC
+MNT-000006,2024-02-20,EQ-005,Cooling system,breakdown/corrective,SP-005,1,Y,4,SYNTHETIC
+MNT-000007,2024-02-21,EQ-006,Demoulding system,breakdown/corrective,SP-006,1,Y,3,SYNTHETIC
+MNT-000008,2024-02-27,EQ-006,Demoulding system,breakdown/corrective,SP-006,1,Y,2,SYNTHETIC
+MNT-000009,2024-03-07,EQ-006,Demoulding system,breakdown/corrective,SP-006,0,N,24,SYNTHETIC
+MNT-000010,2024-03-09,EQ-005,Cooling system,breakdown/corrective,SP-005,1,Y,2,SYNTHETIC
+MNT-000011,2024-03-18,EQ-001,Weighing system,breakdown/corrective,SP-001,1,Y,4,SYNTHETIC
+MNT-000012,2024-03-22,EQ-006,Demoulding system,deferred repair (spare received),SP-006,1,Y,0,SYNTHETIC
+MNT-000013,2024-03-29,EQ-002,Mixer/cooker,breakdown/corrective,SP-002,1,Y,2,SYNTHETIC
+MNT-000014,2024-04-02,EQ-001,Weighing system,breakdown/corrective,SP-001,1,Y,3,SYNTHETIC
+MNT-000015,2024-04-12,EQ-004,Depositor/moulds,breakdown/corrective,SP-004,1,Y,6,SYNTHETIC
+MNT-000016,2024-04-13,EQ-001,Weighing system,breakdown/corrective,SP-001,0,N,24,SYNTHETIC
+MNT-000017,2024-05-06,EQ-001,Weighing system,deferred repair (spare received),SP-001,1,Y,0,SYNTHETIC
+MNT-000018,2024-05-20,EQ-007,Form-fill-seal,breakdown/corrective,SP-007,1,Y,6,SYNTHETIC
+MNT-000019,2024-06-28,EQ-001,Weighing system,breakdown/corrective,SP-001,1,Y,2,SYNTHETIC
+MNT-000020,2024-08-10,EQ-010,Batch coder,breakdown/corrective,SP-010,1,Y,2,SYNTHETIC
+MNT-000021,2024-10-16,EQ-008,Checkweigher/metal detector,breakdown/corrective,SP-008,1,Y,3,SYNTHETIC
+MNT-000022,2024-10-23,EQ-010,Batch coder,breakdown/corrective,SP-010,1,Y,6,SYNTHETIC
+MNT-000023,2024-10-28,EQ-007,Form-fill-seal,breakdown/corrective,SP-007,1,Y,3,SYNTHETIC
+MNT-000024,2024-11-07,EQ-006,Demoulding system,breakdown/corrective,SP-006,1,Y,2,SYNTHETIC
+MNT-000025,2024-11-18,EQ-001,Weighing system,breakdown/corrective,SP-001,1,Y,6,SYNTHETIC
+MNT-000026,2024-11-20,EQ-010,Batch coder,breakdown/corrective,SP-010,0,N,24,SYNTHETIC
+MNT-000027,2024-11-24,EQ-010,Batch coder,deferred repair (spare received),SP-010,1,Y,0,SYNTHETIC
+MNT-000028,2024-12-11,EQ-008,Checkweigher/metal detector,breakdown/corrective,SP-008,1,Y,6,SYNTHETIC
+MNT-000029,2024-12-14,EQ-002,Mixer/cooker,breakdown/corrective,SP-002,1,Y,2,SYNTHETIC
+MNT-000030,2024-12-16,EQ-011,Curing / stoving room,breakdown/corrective,SP-005,1,Y,6,SYNTHETIC
+MNT-000031,2025-01-22,EQ-011,Curing / stoving room,breakdown/corrective,SP-005,1,Y,4,SYNTHETIC
+MNT-000032,2025-02-04,EQ-010,Batch coder,breakdown/corrective,SP-010,1,Y,4,SYNTHETIC
+MNT-000033,2025-02-18,EQ-010,Batch coder,breakdown/corrective,SP-010,0,N,24,SYNTHETIC
+MNT-000034,2025-03-03,EQ-011,Curing / stoving room,breakdown/corrective,SP-005,1,Y,6,SYNTHETIC
+MNT-000035,2025-03-05,EQ-004,Depositor/moulds,breakdown/corrective,SP-004,1,Y,4,SYNTHETIC
+MNT-000036,2025-03-08,EQ-010,Batch coder,breakdown/corrective,SP-010,1,Y,6,SYNTHETIC
+MNT-000037,2025-03-08,EQ-010,Batch coder,deferred repair (spare received),SP-010,1,Y,0,SYNTHETIC
+MNT-000038,2025-03-18,EQ-004,Depositor/moulds,breakdown/corrective,SP-004,1,Y,6,SYNTHETIC
+MNT-000039,2025-03-19,EQ-001,Weighing system,breakdown/corrective,SP-001,1,Y,6,SYNTHETIC
+MNT-000040,2025-03-31,EQ-007,Form-fill-seal,breakdown/corrective,SP-007,1,Y,4,SYNTHETIC
+MNT-000041,2025-04-09,EQ-005,Cooling system,breakdown/corrective,SP-005,1,Y,3,SYNTHETIC
+MNT-000042,2025-04-19,EQ-010,Batch coder,breakdown/corrective,SP-010,1,Y,4,SYNTHETIC
+MNT-000043,2025-05-15,EQ-009,Carton sealer,breakdown/corrective,SP-009,1,Y,4,SYNTHETIC
+MNT-000044,2025-05-27,EQ-010,Batch coder,breakdown/corrective,SP-010,1,Y,2,SYNTHETIC
+MNT-000045,2025-06-12,EQ-002,Mixer/cooker,breakdown/corrective,SP-002,1,Y,4,SYNTHETIC
+MNT-000046,2025-06-12,EQ-004,Depositor/moulds,breakdown/corrective,SP-004,1,Y,4,SYNTHETIC
+MNT-000047,2025-08-08,EQ-007,Form-fill-seal,breakdown/corrective,SP-007,1,Y,2,SYNTHETIC
+MNT-000048,2025-08-23,EQ-011,Curing / stoving room,breakdown/corrective,SP-005,1,Y,6,SYNTHETIC
+MNT-000049,2025-09-03,EQ-008,Checkweigher/metal detector,breakdown/corrective,SP-008,1,Y,4,SYNTHETIC
+MNT-000050,2025-09-29,EQ-005,Cooling system,breakdown/corrective,SP-005,1,Y,3,SYNTHETIC
+MNT-000051,2025-10-03,EQ-011,Curing / stoving room,breakdown/corrective,SP-005,1,Y,4,SYNTHETIC
+MNT-000052,2025-10-17,EQ-009,Carton sealer,breakdown/corrective,SP-009,1,Y,6,SYNTHETIC
+MNT-000053,2025-11-03,EQ-010,Batch coder,breakdown/corrective,SP-010,1,Y,4,SYNTHETIC
+MNT-000054,2025-11-08,EQ-011,Curing / stoving room,breakdown/corrective,SP-005,1,Y,6,SYNTHETIC
+MNT-000055,2025-11-24,EQ-011,Curing / stoving room,breakdown/corrective,SP-005,1,Y,4,SYNTHETIC
+MNT-000056,2025-12-18,EQ-001,Weighing system,breakdown/corrective,SP-001,1,Y,2,SYNTHETIC
+MNT-000057,2025-12-18,EQ-002,Mixer/cooker,breakdown/corrective,SP-002,1,Y,6,SYNTHETIC
+MNT-000058,2025-12-27,EQ-005,Cooling system,breakdown/corrective,SP-005,1,Y,3,SYNTHETIC
+MNT-000059,2025-12-30,EQ-011,Curing / stoving room,breakdown/corrective,SP-005,1,Y,6,SYNTHETIC
+MNT-000060,2026-01-06,EQ-001,Weighing system,breakdown/corrective,SP-001,1,Y,2,SYNTHETIC
+MNT-000061,2026-01-12,EQ-011,Curing / stoving room,breakdown/corrective,SP-005,1,Y,2,SYNTHETIC
+MNT-000062,2026-01-21,EQ-004,Depositor/moulds,breakdown/corrective,SP-004,1,Y,3,SYNTHETIC
+MNT-000063,2026-02-14,EQ-006,Demoulding system,breakdown/corrective,SP-006,1,Y,2,SYNTHETIC
+MNT-000064,2026-02-19,EQ-001,Weighing system,breakdown/corrective,SP-001,1,Y,2,SYNTHETIC
+MNT-000065,2026-02-26,EQ-004,Depositor/moulds,breakdown/corrective,SP-004,0,N,24,SYNTHETIC
+MNT-000066,2026-03-02,EQ-004,Depositor/moulds,deferred repair (spare received),SP-004,1,Y,0,SYNTHETIC
+MNT-000067,2026-03-18,EQ-009,Carton sealer,breakdown/corrective,SP-009,1,Y,3,SYNTHETIC
+MNT-000068,2026-03-23,EQ-008,Checkweigher/metal detector,breakdown/corrective,SP-008,1,Y,4,SYNTHETIC
+MNT-000069,2026-04-03,EQ-003,Dosing system,breakdown/corrective,SP-003,1,Y,6,SYNTHETIC
+MNT-000070,2026-04-18,EQ-008,Checkweigher/metal detector,breakdown/corrective,SP-008,1,Y,3,SYNTHETIC
+MNT-000071,2026-04-25,EQ-001,Weighing system,breakdown/corrective,SP-001,1,Y,4,SYNTHETIC
+MNT-000072,2026-04-25,EQ-005,Cooling system,breakdown/corrective,SP-005,1,Y,6,SYNTHETIC
+MNT-000073,2026-04-30,EQ-011,Curing / stoving room,breakdown/corrective,SP-005,1,Y,3,SYNTHETIC
+MNT-000074,2026-05-13,EQ-006,Demoulding system,breakdown/corrective,SP-006,1,Y,4,SYNTHETIC
+MNT-000075,2026-05-15,EQ-003,Dosing system,breakdown/corrective,SP-003,1,Y,2,SYNTHETIC
+MNT-000076,2026-05-22,EQ-009,Carton sealer,breakdown/corrective,SP-009,1,Y,2,SYNTHETIC
+MNT-000077,2026-05-27,EQ-001,Weighing system,breakdown/corrective,SP-001,0,N,24,SYNTHETIC
+MNT-000078,2026-06-10,EQ-005,Cooling system,breakdown/corrective,SP-005,1,Y,4,SYNTHETIC
+MNT-000079,2026-06-16,EQ-001,Weighing system,deferred repair (spare received),SP-001,1,Y,0,SYNTHETIC
+MNT-000080,2026-06-27,EQ-005,Cooling system,breakdown/corrective,SP-005,1,Y,6,SYNTHETIC

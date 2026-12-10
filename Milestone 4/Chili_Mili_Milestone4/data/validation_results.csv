@@ -1,0 +1,112 @@
+area,check,result,detail
+Foreign keys,pr_lines.pr_id -> pr_header,PASS,0 orphans of 10000
+Foreign keys,pr_approvals.pr_id -> pr_header,PASS,0 orphans of 321
+Foreign keys,pr_lines.material_id -> dim_material,PASS,0 orphans of 10000
+Foreign keys,rfq_header.material_id -> dim_material,PASS,0 orphans of 92
+Foreign keys,rfq_bids.rfq_id -> rfq_header,PASS,0 orphans of 262
+Foreign keys,rfq_bids.supplier_id -> dim_supplier,PASS,0 orphans of 262
+Foreign keys,rfq_awards.bid_id -> rfq_bids,PASS,0 orphans of 92
+Foreign keys,contracts.award_id -> rfq_awards,PASS,0 orphans of 92
+Foreign keys,contracts.supplier_id -> dim_supplier,PASS,0 orphans of 92
+Foreign keys,po_header.supplier_id -> dim_supplier,PASS,0 orphans of 6920
+Foreign keys,po_header.plant_id -> dim_plant,PASS,0 orphans of 6920
+Foreign keys,po_lines.po_id -> po_header,PASS,0 orphans of 10000
+Foreign keys,po_lines.pr_line_id -> pr_lines,PASS,0 orphans of 10000
+Foreign keys,po_lines.contract_id -> contracts,PASS,0 orphans of 8937
+Foreign keys,po_lines.material_id -> dim_material,PASS,0 orphans of 10000
+Foreign keys,po_lines.equipment_id -> dim_equipment,PASS,0 orphans of 834
+Foreign keys,po_approvals.po_id -> po_header,PASS,0 orphans of 6920
+Foreign keys,shipments.po_id -> po_header,PASS,0 orphans of 9640
+Foreign keys,grn_lines.po_line_id -> po_lines,PASS,0 orphans of 10442
+Foreign keys,grn_lines.shipment_id -> shipments,PASS,0 orphans of 10442
+Foreign keys,quality_inspections.grn_line_id -> grn_lines,PASS,0 orphans of 10442
+Foreign keys,ncr.inspection_id -> quality_inspections,PASS,0 orphans of 244
+Foreign keys,capa.ncr_id -> ncr,PASS,0 orphans of 215
+Foreign keys,invoice_lines.invoice_id -> invoice_header,PASS,0 orphans of 10399
+Foreign keys,invoice_lines.po_line_id -> po_lines,PASS,0 orphans of 10399
+Foreign keys,invoice_lines.grn_line_id -> grn_lines,PASS,0 orphans of 10399
+Foreign keys,credit_debit_notes.invoice_line_id -> invoice_lines,PASS,0 orphans of 763
+Foreign keys,payment_allocations.payment_id -> payments,PASS,0 orphans of 10499
+Foreign keys,payment_allocations.invoice_line_id -> invoice_lines,PASS,0 orphans of 10499
+Foreign keys,dim_bom_component.component_id -> dim_material,PASS,0 orphans of 18
+Foreign keys,bridge_equipment_material.material_id -> dim_material,PASS,0 orphans of 18
+Duplicates,pr_lines.pr_line_id unique,PASS,10000 rows
+Duplicates,po_lines.po_line_id unique,PASS,10000 rows
+Duplicates,grn_lines.grn_line_id unique,PASS,10442 rows
+Duplicates,invoice_lines.invoice_line_id unique,PASS,10399 rows
+Duplicates,payments.payment_id unique,PASS,10499 rows
+Duplicates,payment_allocations.allocation_id unique,PASS,10499 rows
+Duplicates,dim_supplier.supplier_id unique,PASS,51 rows
+Duplicates,dim_material.material_id unique,PASS,35 rows
+Duplicates,fact_po_line.po_line_id unique,PASS,10000 rows
+Dates,PR line date <= PR approval <= PO approved <= PO issue,PASS,
+Dates,PO created <= approved,PASS,
+Dates,PO issue <= dispatch <= GRN,PASS,0 dispatch-before-PO
+Dates,Imports: dispatch <= customs clearance <= GRN,PASS,709 import receipts
+Dates,Invoice date >= PO issue date,PASS,
+Dates,Payment date >= invoice date,PASS,
+Dates,NCR notified <= supplier response,PASS,
+Dates,"No transaction after cut-off 2026-06-28 (PR, PO, GRN, invoice, payment, NCR)",PASS,
+Quantities,received = accepted + rejected (each GRN line),PASS,
+Quantities,No negative quantities,PASS,
+Quantities,Sum GRN received <= ordered,PASS,
+Quantities,pending = ordered - received >= 0,PASS,
+Quantities,pcs-UOM quantities are whole numbers,PASS,
+Quantities,Billed qty = received qty of the GRN invoiced,PASS,
+Costs & FX,USD lines: unit_price_PKR = doc x fx,PASS,
+Costs & FX,PKR lines: fx = 1 and PKR = doc,PASS,
+Costs & FX,line_value = qty x unit price PKR,PASS,
+Costs & FX,PPV = (price - std) x qty,PASS,
+Costs & FX,FX within assumed band 276-290 PKR/USD,PASS,min 276.00 max 279.36
+Costs & FX,Invoice gross = net x (1+tax),PASS,
+Costs & FX,Payments PKR = doc x fx,PASS,
+Units,PO line UOM = material base UOM,PASS,
+Units,GRN UOM = PO line UOM,PASS,
+Missing values,po_lines mandatory fields,PASS,0 nulls
+Missing values,po_header mandatory fields,PASS,0 nulls
+Missing values,pr_lines mandatory fields,PASS,0 nulls
+Missing values,pr_header mandatory fields,PASS,0 nulls
+Missing values,grn_lines mandatory fields,PASS,0 nulls
+Missing values,invoice_lines mandatory fields,PASS,0 nulls
+Missing values,invoice_header mandatory fields,PASS,0 nulls
+Missing values,payments mandatory fields,PASS,0 nulls
+BOM,Chili Mili BOM lines carry bom_component_id in dim_bom_component,PASS,1768 lines
+BOM,All Chili Mili lines tagged bom_version 1.0,PASS,
+BOM,Non-Chili Mili lines carry no BOM reference,PASS,
+BOM,bom_component_id matches material_id,PASS,
+BOM,Chili Mili ordered qty = production x BOM v1.0 gross factor (per material; pcs round-up <=1/line; kg/m 3-dp rounding <=0.0005/line),PASS,"3,325,248 pouches; mismatches []"
+Mapping,Contract supplier = PO supplier and contract material = PO material,PASS,
+Mapping,PO issue date inside contract window (+/- 60 d lead buffer),PASS,
+Mapping,MRO spares only on Maintenance-department PRs,PASS,
+Mapping,Spares never carry a BOM component,PASS,
+3-way match,"MATCHED lines: billed qty = accepted qty, price = PO price (0.5%), tax 18%",PASS,
+3-way match,Every EXCEPTION line has an actual qty/price/tax variance,PASS,782 exceptions = 7.5%
+3-way match,Blocked invoices have no payment,PASS,
+Totals,PO header value = sum of its lines,PASS,
+Totals,Fact spend = po_lines spend (no join duplication),PASS,"PKR 185,148,133"
+Totals,Fact invoiced = invoice_lines total,PASS,
+Totals,Fact paid = allocation total = payments total,PASS,
+Totals,Fact accepted qty = GRN accepted total,PASS,
+Totals,Allocations per invoice line <= payable,PASS,
+Duplicates,Each GRN line invoiced at most once,PASS,
+Volume,At least 130 fields across normalized schema,PASS,366
+Open cases,Open PO lines exist,PASS,296 (3.0%)
+Open cases,Unresolved NCRs exist,PASS,52 of 244
+Open cases,Unpaid / overdue invoices exist,PASS,2041 PO lines with open payable
+Foreign keys,grn_lines.grn_header_id -> grn_headers,PASS,0 orphans of 10442
+Foreign keys,grn_headers.shipment_id -> shipments_asn,PASS,0 orphans of 9640
+Foreign keys,bid_evaluations.bid_id -> supplier_bids,PASS,0 orphans of 262
+Foreign keys,supplier_communications.ncr_id -> ncr_cases,PASS,0 orphans of 1126
+Foreign keys,three_way_match_exceptions.invoice_line_id -> invoice_lines,PASS,0 orphans of 782
+Foreign keys,pr_headers.plant_id -> dim_plant,PASS,0 orphans of 217
+Volume,"Exactly 10,000 PO-line records",PASS,10000
+Volume,All 28 brief tables present,PASS,
+Dates,NCR notified <= acknowledged <= response,PASS,
+Dates,Supplier communications on/after NCR notification and <= cut-off,PASS,
+Mapping,GRN line date and PO = GRN header,PASS,
+Sourcing,Weighted score = 0.4 x technical + 0.6 x commercial,PASS,
+Sourcing,Every award = rank-1 evaluated bid,PASS,
+Sourcing,Off-contract lines have no contract_id and a reference contract,PASS,385 off-contract lines (3.9%)
+Costs & FX,Volume-discount lines: PO price = list x (1 - discount),PASS,2969 lines
+3-way match,Exception table rows = invoice lines flagged EXCEPTION,PASS,
+Totals,Committed >= invoiced net >= 0 at PO-line level (excl. price/tax overbilling),PASS,

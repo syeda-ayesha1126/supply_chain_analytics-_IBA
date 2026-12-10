@@ -1,0 +1,19 @@
+equipment_id,material_id,link_type,quantity,uom,basis
+EQ-001,SP-001,maintenance,1,pcs,1 pc per maintenance event; event frequency set in maintenance schedule (ASSUMED)
+EQ-002,SP-002,maintenance,1,pcs,1 pc per maintenance event; event frequency set in maintenance schedule (ASSUMED)
+EQ-003,SP-003,maintenance,1,pcs,1 pc per maintenance event; event frequency set in maintenance schedule (ASSUMED)
+EQ-004,SP-004,maintenance,1,pcs,1 pc per maintenance event; event frequency set in maintenance schedule (ASSUMED)
+EQ-005,SP-005,maintenance,1,pcs,1 pc per maintenance event; event frequency set in maintenance schedule (ASSUMED)
+EQ-006,SP-006,maintenance,1,pcs,1 pc per maintenance event; event frequency set in maintenance schedule (ASSUMED)
+EQ-007,SP-007,maintenance,1,pcs,1 pc per maintenance event; event frequency set in maintenance schedule (ASSUMED)
+EQ-008,SP-008,maintenance,1,pcs,1 pc per maintenance event; event frequency set in maintenance schedule (ASSUMED)
+EQ-009,SP-009,maintenance,1,pcs,1 pc per maintenance event; event frequency set in maintenance schedule (ASSUMED)
+EQ-010,SP-010,maintenance,1,pcs,1 pc per maintenance event; event frequency set in maintenance schedule (ASSUMED)
+EQ-002,CON-001,consumable,0.01,L,Per 1000 packs; illustrative allocation
+EQ-002,CON-002,consumable,0.1,L,Per 1000 packs; illustrative allocation
+EQ-002,CON-003,consumable,0.05,L,Per 1000 packs; illustrative allocation
+EQ-002,CON-004,consumable,20,L,Per 1000 packs; illustrative allocation
+EQ-010,CON-005,consumable,2,mL,Per 1000 packs; illustrative allocation
+EQ-006,CON-006,consumable,2,pairs,Per 1000 packs; illustrative allocation
+EQ-004,CON-007,consumable,0.5,kg,Per 1000 packs; moulding starch top-up; illustrative (A7)
+EQ-011,SP-005,maintenance,1,pcs,Air filter; 1 pc per event (ASSUMED)

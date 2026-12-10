@@ -1,0 +1,5 @@
+sku,name,brand,product_family,level_type,uom,net_weight_g,pouches_per_unit,shelf_life_months,provenance_tag
+FG-CM-CASE,Shipping case - filled (12 boxes x 24 x 18 g),Candyland,Chili Mili,FG,pcs,5184,288,12,VERIFIED pack counts & shelf life (IIL catalogue p.29); other fields ASSUMED
+FG-CM-BOX,Display box - filled (24 x 18 g),Candyland,Chili Mili,FG,pcs,432,24,12,VERIFIED pack counts & shelf life (IIL catalogue p.29); other fields ASSUMED
+FG-CM-018,Chili Mili 18 g retail pouch,Candyland,Chili Mili,FG,pcs,18,1,12,VERIFIED pack counts & shelf life (IIL catalogue p.29); other fields ASSUMED
+SFG-JELLY,Chili Mili bulk jelly (semi-finished),Candyland,Chili Mili,SFG,kg,,n/a (kg basis),,VERIFIED pack counts & shelf life (IIL catalogue p.29); other fields ASSUMED

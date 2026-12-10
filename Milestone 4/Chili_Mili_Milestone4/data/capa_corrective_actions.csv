@@ -1,0 +1,216 @@
+capa_id,ncr_id,root_cause,corrective_action,owner,due_date,closed_date,resolution_status,effectiveness_check
+CAPA-0000001,NCR-0000001,Documentation error,Packaging redesign,Supplier QA + IIL Procurement,2024-08-15,2024-08-25,closed - effective,verified on next 3 lots
+CAPA-0000002,NCR-0000002,Process control at supplier,COA verification step,Supplier QA + IIL Procurement,2024-08-10,2024-08-09,closed - effective,verified on next 3 lots
+CAPA-0000003,NCR-0000004,Process control at supplier,COA verification step,Supplier QA + IIL Procurement,2024-09-04,2024-09-10,closed - effective,verified on next 3 lots
+CAPA-0000004,NCR-0000005,Transport damage,COA verification step,Supplier QA + IIL Procurement,2024-09-05,2024-08-29,closed - effective,verified on next 3 lots
+CAPA-0000005,NCR-0000006,Raw material variation,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2024-09-14,2024-08-29,closed - effective,verified on next 3 lots
+CAPA-0000006,NCR-0000007,Machine setting,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2024-09-08,2024-08-25,closed - effective,verified on next 3 lots
+CAPA-0000007,NCR-0000008,Process control at supplier,Operator retraining,Supplier QA + IIL Procurement,2024-09-10,2024-08-21,closed - effective,verified on next 3 lots
+CAPA-0000008,NCR-0000009,Raw material variation,COA verification step,Supplier QA + IIL Procurement,2024-09-19,2024-09-19,closed - effective,verified on next 3 lots
+CAPA-0000009,NCR-0000010,Raw material variation,COA verification step,Supplier QA + IIL Procurement,2024-09-15,2024-09-11,closed - effective,verified on next 3 lots
+CAPA-0000010,NCR-0000011,Process control at supplier,Operator retraining,Supplier QA + IIL Procurement,2024-09-19,2024-09-29,closed - effective,verified on next 3 lots
+CAPA-0000011,NCR-0000012,Transport damage,Packaging redesign,Supplier QA + IIL Procurement,2024-09-09,2024-08-25,closed - effective,verified on next 3 lots
+CAPA-0000012,NCR-0000013,Raw material variation,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2024-09-15,2024-08-29,closed - effective,verified on next 3 lots
+CAPA-0000013,NCR-0000014,Transport damage,Packaging redesign,Supplier QA + IIL Procurement,2024-09-19,2024-09-18,closed - effective,verified on next 3 lots
+CAPA-0000014,NCR-0000017,Documentation error,Packaging redesign,Supplier QA + IIL Procurement,2024-09-30,,open - in progress,
+CAPA-0000015,NCR-0000018,Machine setting,Operator retraining,Supplier QA + IIL Procurement,2024-09-28,2024-09-09,closed - effective,verified on next 3 lots
+CAPA-0000016,NCR-0000019,Raw material variation,COA verification step,Supplier QA + IIL Procurement,2024-09-30,2024-09-19,closed - effective,verified on next 3 lots
+CAPA-0000017,NCR-0000020,Transport damage,COA verification step,Supplier QA + IIL Procurement,2024-09-25,2024-09-08,closed - effective,verified on next 3 lots
+CAPA-0000018,NCR-0000021,Raw material variation,Packaging redesign,Supplier QA + IIL Procurement,2024-10-07,2024-10-15,closed - effective,verified on next 3 lots
+CAPA-0000019,NCR-0000022,Documentation error,COA verification step,Supplier QA + IIL Procurement,2024-10-05,2024-09-19,closed - effective,verified on next 3 lots
+CAPA-0000020,NCR-0000023,Machine setting,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2024-10-03,2024-09-27,closed - effective,verified on next 3 lots
+CAPA-0000021,NCR-0000024,Documentation error,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2024-10-12,2024-10-07,closed - effective,verified on next 3 lots
+CAPA-0000022,NCR-0000025,Transport damage,COA verification step,Supplier QA + IIL Procurement,2024-10-22,,open - in progress,
+CAPA-0000023,NCR-0000026,Documentation error,COA verification step,Supplier QA + IIL Procurement,2024-10-16,2024-09-27,closed - effective,verified on next 3 lots
+CAPA-0000024,NCR-0000027,Process control at supplier,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2024-10-09,2024-10-14,closed - effective,verified on next 3 lots
+CAPA-0000025,NCR-0000028,Process control at supplier,Packaging redesign,Supplier QA + IIL Procurement,2024-10-16,2024-09-23,closed - effective,verified on next 3 lots
+CAPA-0000026,NCR-0000029,Transport damage,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2024-10-28,2024-10-25,closed - effective,verified on next 3 lots
+CAPA-0000027,NCR-0000030,Documentation error,Packaging redesign,Supplier QA + IIL Procurement,2024-11-19,2024-11-15,closed - effective,verified on next 3 lots
+CAPA-0000028,NCR-0000032,Machine setting,Packaging redesign,Supplier QA + IIL Procurement,2024-11-11,2024-10-26,closed - effective,verified on next 3 lots
+CAPA-0000029,NCR-0000033,Machine setting,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2024-11-03,2024-11-12,closed - effective,verified on next 3 lots
+CAPA-0000030,NCR-0000034,Raw material variation,Operator retraining,Supplier QA + IIL Procurement,2024-11-24,,open - in progress,
+CAPA-0000031,NCR-0000035,Transport damage,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2024-11-12,2024-11-20,closed - effective,verified on next 3 lots
+CAPA-0000032,NCR-0000036,Machine setting,Operator retraining,Supplier QA + IIL Procurement,2024-11-25,2024-11-21,closed - effective,verified on next 3 lots
+CAPA-0000033,NCR-0000037,Transport damage,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2024-11-23,2024-10-31,closed - effective,verified on next 3 lots
+CAPA-0000034,NCR-0000038,Documentation error,COA verification step,Supplier QA + IIL Procurement,2024-12-02,2024-11-25,closed - effective,verified on next 3 lots
+CAPA-0000035,NCR-0000040,Raw material variation,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2024-12-30,2025-01-06,closed - effective,verified on next 3 lots
+CAPA-0000036,NCR-0000042,Transport damage,Operator retraining,Supplier QA + IIL Procurement,2024-12-25,2024-12-27,closed - effective,verified on next 3 lots
+CAPA-0000037,NCR-0000043,Process control at supplier,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2024-12-22,2024-12-22,closed - effective,verified on next 3 lots
+CAPA-0000038,NCR-0000044,Raw material variation,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-01-10,2025-01-07,closed - effective,verified on next 3 lots
+CAPA-0000039,NCR-0000045,Transport damage,Operator retraining,Supplier QA + IIL Procurement,2024-12-29,2024-12-29,closed - effective,verified on next 3 lots
+CAPA-0000040,NCR-0000047,Raw material variation,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-01-11,2025-01-04,closed - effective,verified on next 3 lots
+CAPA-0000041,NCR-0000048,Documentation error,COA verification step,Supplier QA + IIL Procurement,2025-01-19,2025-01-08,closed - effective,verified on next 3 lots
+CAPA-0000042,NCR-0000049,Transport damage,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-01-14,2025-01-18,closed - effective,verified on next 3 lots
+CAPA-0000043,NCR-0000050,Transport damage,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-01-16,,open - in progress,
+CAPA-0000044,NCR-0000051,Raw material variation,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-01-22,2025-01-06,closed - effective,verified on next 3 lots
+CAPA-0000045,NCR-0000052,Machine setting,Packaging redesign,Supplier QA + IIL Procurement,2025-02-10,2025-01-30,closed - effective,verified on next 3 lots
+CAPA-0000046,NCR-0000053,Documentation error,COA verification step,Supplier QA + IIL Procurement,2025-02-13,2025-02-11,closed - effective,verified on next 3 lots
+CAPA-0000047,NCR-0000054,Documentation error,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-02-17,2025-02-03,closed - effective,verified on next 3 lots
+CAPA-0000048,NCR-0000056,Raw material variation,COA verification step,Supplier QA + IIL Procurement,2025-02-13,,open - in progress,
+CAPA-0000049,NCR-0000057,Process control at supplier,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-02-25,2025-03-07,closed - effective,verified on next 3 lots
+CAPA-0000050,NCR-0000058,Machine setting,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-02-10,2025-02-16,closed - effective,verified on next 3 lots
+CAPA-0000051,NCR-0000059,Raw material variation,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-03-05,2025-02-21,closed - effective,verified on next 3 lots
+CAPA-0000052,NCR-0000060,Machine setting,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-03-02,2025-02-25,closed - effective,verified on next 3 lots
+CAPA-0000053,NCR-0000061,Machine setting,Packaging redesign,Supplier QA + IIL Procurement,2025-03-02,2025-02-08,closed - effective,verified on next 3 lots
+CAPA-0000054,NCR-0000062,Raw material variation,Packaging redesign,Supplier QA + IIL Procurement,2025-03-06,2025-03-11,closed - effective,verified on next 3 lots
+CAPA-0000055,NCR-0000063,Transport damage,Packaging redesign,Supplier QA + IIL Procurement,2025-03-16,2025-03-21,closed - effective,verified on next 3 lots
+CAPA-0000056,NCR-0000064,Machine setting,COA verification step,Supplier QA + IIL Procurement,2025-03-17,2025-02-22,closed - effective,verified on next 3 lots
+CAPA-0000057,NCR-0000065,Raw material variation,Packaging redesign,Supplier QA + IIL Procurement,2025-03-19,2025-03-06,closed - effective,verified on next 3 lots
+CAPA-0000058,NCR-0000066,Documentation error,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-03-24,2025-04-01,closed - effective,verified on next 3 lots
+CAPA-0000059,NCR-0000067,Process control at supplier,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-04-04,2025-03-18,closed - effective,verified on next 3 lots
+CAPA-0000060,NCR-0000068,Process control at supplier,Operator retraining,Supplier QA + IIL Procurement,2025-03-26,2025-03-19,closed - effective,verified on next 3 lots
+CAPA-0000061,NCR-0000069,Process control at supplier,Operator retraining,Supplier QA + IIL Procurement,2025-04-09,2025-04-16,closed - effective,verified on next 3 lots
+CAPA-0000062,NCR-0000070,Raw material variation,Operator retraining,Supplier QA + IIL Procurement,2025-04-16,2025-03-28,closed - effective,verified on next 3 lots
+CAPA-0000063,NCR-0000071,Documentation error,Operator retraining,Supplier QA + IIL Procurement,2025-04-11,2025-04-12,closed - effective,verified on next 3 lots
+CAPA-0000064,NCR-0000073,Process control at supplier,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-04-14,2025-03-22,closed - effective,verified on next 3 lots
+CAPA-0000065,NCR-0000074,Raw material variation,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-04-12,2025-04-02,closed - effective,verified on next 3 lots
+CAPA-0000066,NCR-0000075,Machine setting,Packaging redesign,Supplier QA + IIL Procurement,2025-04-21,2025-04-22,closed - effective,verified on next 3 lots
+CAPA-0000067,NCR-0000076,Transport damage,Packaging redesign,Supplier QA + IIL Procurement,2025-04-25,2025-04-12,closed - effective,verified on next 3 lots
+CAPA-0000068,NCR-0000078,Documentation error,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-04-28,2025-04-20,closed - effective,verified on next 3 lots
+CAPA-0000069,NCR-0000079,Machine setting,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-04-25,2025-04-28,closed - effective,verified on next 3 lots
+CAPA-0000070,NCR-0000080,Transport damage,Operator retraining,Supplier QA + IIL Procurement,2025-04-18,2025-04-14,closed - effective,verified on next 3 lots
+CAPA-0000071,NCR-0000081,Process control at supplier,COA verification step,Supplier QA + IIL Procurement,2025-05-04,2025-04-22,closed - effective,verified on next 3 lots
+CAPA-0000072,NCR-0000082,Transport damage,Packaging redesign,Supplier QA + IIL Procurement,2025-04-29,2025-04-24,closed - effective,verified on next 3 lots
+CAPA-0000073,NCR-0000083,Documentation error,Packaging redesign,Supplier QA + IIL Procurement,2025-04-26,2025-04-18,closed - effective,verified on next 3 lots
+CAPA-0000074,NCR-0000084,Machine setting,Packaging redesign,Supplier QA + IIL Procurement,2025-04-28,2025-04-27,closed - effective,verified on next 3 lots
+CAPA-0000075,NCR-0000085,Transport damage,Packaging redesign,Supplier QA + IIL Procurement,2025-05-10,2025-05-13,closed - effective,verified on next 3 lots
+CAPA-0000076,NCR-0000086,Process control at supplier,Packaging redesign,Supplier QA + IIL Procurement,2025-05-16,2025-05-11,closed - effective,verified on next 3 lots
+CAPA-0000077,NCR-0000087,Raw material variation,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-05-18,,open - in progress,
+CAPA-0000078,NCR-0000088,Transport damage,Operator retraining,Supplier QA + IIL Procurement,2025-05-24,2025-05-17,closed - effective,verified on next 3 lots
+CAPA-0000079,NCR-0000089,Transport damage,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-05-24,2025-05-26,closed - effective,verified on next 3 lots
+CAPA-0000080,NCR-0000090,Machine setting,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-05-28,2025-05-10,closed - effective,verified on next 3 lots
+CAPA-0000081,NCR-0000091,Process control at supplier,Packaging redesign,Supplier QA + IIL Procurement,2025-06-03,2025-05-13,closed - effective,verified on next 3 lots
+CAPA-0000082,NCR-0000092,Transport damage,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-06-08,2025-05-29,closed - effective,verified on next 3 lots
+CAPA-0000083,NCR-0000093,Machine setting,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-06-05,2025-05-27,closed - effective,verified on next 3 lots
+CAPA-0000084,NCR-0000094,Documentation error,COA verification step,Supplier QA + IIL Procurement,2025-06-14,2025-05-25,closed - effective,verified on next 3 lots
+CAPA-0000085,NCR-0000095,Raw material variation,Packaging redesign,Supplier QA + IIL Procurement,2025-06-18,2025-06-14,closed - effective,verified on next 3 lots
+CAPA-0000086,NCR-0000096,Process control at supplier,COA verification step,Supplier QA + IIL Procurement,2025-06-26,2025-06-23,closed - effective,verified on next 3 lots
+CAPA-0000087,NCR-0000097,Raw material variation,Packaging redesign,Supplier QA + IIL Procurement,2025-06-27,2025-06-07,closed - effective,verified on next 3 lots
+CAPA-0000088,NCR-0000098,Raw material variation,Operator retraining,Supplier QA + IIL Procurement,2025-06-18,2025-06-12,closed - effective,verified on next 3 lots
+CAPA-0000089,NCR-0000099,Raw material variation,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-06-25,2025-06-02,closed - effective,verified on next 3 lots
+CAPA-0000090,NCR-0000100,Documentation error,Operator retraining,Supplier QA + IIL Procurement,2025-06-27,2025-06-26,closed - effective,verified on next 3 lots
+CAPA-0000091,NCR-0000101,Machine setting,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-07-04,2025-06-10,closed - effective,verified on next 3 lots
+CAPA-0000092,NCR-0000102,Transport damage,COA verification step,Supplier QA + IIL Procurement,2025-06-27,2025-06-18,closed - effective,verified on next 3 lots
+CAPA-0000093,NCR-0000103,Process control at supplier,Packaging redesign,Supplier QA + IIL Procurement,2025-07-10,2025-07-11,closed - effective,verified on next 3 lots
+CAPA-0000094,NCR-0000104,Raw material variation,Operator retraining,Supplier QA + IIL Procurement,2025-07-05,2025-07-04,closed - effective,verified on next 3 lots
+CAPA-0000095,NCR-0000105,Process control at supplier,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-07-01,2025-06-11,closed - effective,verified on next 3 lots
+CAPA-0000096,NCR-0000106,Documentation error,Packaging redesign,Supplier QA + IIL Procurement,2025-07-22,2025-06-30,closed - effective,verified on next 3 lots
+CAPA-0000097,NCR-0000109,Transport damage,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-07-13,2025-07-02,closed - effective,verified on next 3 lots
+CAPA-0000098,NCR-0000110,Transport damage,Operator retraining,Supplier QA + IIL Procurement,2025-07-20,2025-07-06,closed - effective,verified on next 3 lots
+CAPA-0000099,NCR-0000112,Raw material variation,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-08-05,2025-08-03,closed - effective,verified on next 3 lots
+CAPA-0000100,NCR-0000113,Transport damage,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-08-21,2025-08-07,closed - effective,verified on next 3 lots
+CAPA-0000101,NCR-0000114,Process control at supplier,COA verification step,Supplier QA + IIL Procurement,2025-08-10,2025-08-07,closed - effective,verified on next 3 lots
+CAPA-0000102,NCR-0000115,Raw material variation,Operator retraining,Supplier QA + IIL Procurement,2025-08-05,2025-08-10,closed - effective,verified on next 3 lots
+CAPA-0000103,NCR-0000116,Process control at supplier,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-08-14,2025-07-28,closed - effective,verified on next 3 lots
+CAPA-0000104,NCR-0000117,Raw material variation,COA verification step,Supplier QA + IIL Procurement,2025-08-12,2025-07-24,closed - effective,verified on next 3 lots
+CAPA-0000105,NCR-0000119,Raw material variation,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-09-16,2025-09-06,closed - effective,verified on next 3 lots
+CAPA-0000106,NCR-0000120,Machine setting,Packaging redesign,Supplier QA + IIL Procurement,2025-09-05,2025-09-04,closed - effective,verified on next 3 lots
+CAPA-0000107,NCR-0000121,Transport damage,Operator retraining,Supplier QA + IIL Procurement,2025-09-09,2025-09-19,closed - effective,verified on next 3 lots
+CAPA-0000108,NCR-0000122,Process control at supplier,Packaging redesign,Supplier QA + IIL Procurement,2025-09-06,2025-08-20,closed - effective,verified on next 3 lots
+CAPA-0000109,NCR-0000123,Machine setting,COA verification step,Supplier QA + IIL Procurement,2025-09-08,,open - in progress,
+CAPA-0000110,NCR-0000124,Process control at supplier,COA verification step,Supplier QA + IIL Procurement,2025-09-16,,open - in progress,
+CAPA-0000111,NCR-0000125,Raw material variation,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-09-18,2025-09-18,closed - effective,verified on next 3 lots
+CAPA-0000112,NCR-0000126,Transport damage,Operator retraining,Supplier QA + IIL Procurement,2025-09-22,2025-08-31,closed - effective,verified on next 3 lots
+CAPA-0000113,NCR-0000128,Transport damage,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-09-30,2025-10-02,closed - effective,verified on next 3 lots
+CAPA-0000114,NCR-0000129,Transport damage,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-10-14,2025-09-22,closed - effective,verified on next 3 lots
+CAPA-0000115,NCR-0000130,Documentation error,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-10-02,2025-09-15,closed - effective,verified on next 3 lots
+CAPA-0000116,NCR-0000131,Process control at supplier,COA verification step,Supplier QA + IIL Procurement,2025-10-11,2025-09-18,closed - effective,verified on next 3 lots
+CAPA-0000117,NCR-0000132,Machine setting,Packaging redesign,Supplier QA + IIL Procurement,2025-10-09,2025-09-17,closed - effective,verified on next 3 lots
+CAPA-0000118,NCR-0000133,Machine setting,Operator retraining,Supplier QA + IIL Procurement,2025-10-16,2025-09-23,closed - effective,verified on next 3 lots
+CAPA-0000119,NCR-0000134,Documentation error,Operator retraining,Supplier QA + IIL Procurement,2025-10-06,2025-10-01,closed - effective,verified on next 3 lots
+CAPA-0000120,NCR-0000135,Documentation error,Packaging redesign,Supplier QA + IIL Procurement,2025-10-19,2025-10-11,closed - effective,verified on next 3 lots
+CAPA-0000121,NCR-0000136,Raw material variation,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-10-13,2025-10-18,closed - effective,verified on next 3 lots
+CAPA-0000122,NCR-0000137,Documentation error,Packaging redesign,Supplier QA + IIL Procurement,2025-10-23,2025-10-06,closed - effective,verified on next 3 lots
+CAPA-0000123,NCR-0000138,Process control at supplier,Packaging redesign,Supplier QA + IIL Procurement,2025-10-20,2025-10-27,closed - effective,verified on next 3 lots
+CAPA-0000124,NCR-0000139,Machine setting,Packaging redesign,Supplier QA + IIL Procurement,2025-10-29,,open - in progress,
+CAPA-0000125,NCR-0000140,Process control at supplier,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-11-03,2025-11-08,closed - effective,verified on next 3 lots
+CAPA-0000126,NCR-0000141,Process control at supplier,Operator retraining,Supplier QA + IIL Procurement,2025-11-04,2025-11-11,closed - effective,verified on next 3 lots
+CAPA-0000127,NCR-0000142,Process control at supplier,COA verification step,Supplier QA + IIL Procurement,2025-11-08,2025-11-05,closed - effective,verified on next 3 lots
+CAPA-0000128,NCR-0000143,Process control at supplier,Packaging redesign,Supplier QA + IIL Procurement,2025-11-04,2025-10-12,closed - effective,verified on next 3 lots
+CAPA-0000129,NCR-0000144,Documentation error,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-11-05,2025-10-19,closed - effective,verified on next 3 lots
+CAPA-0000130,NCR-0000145,Documentation error,COA verification step,Supplier QA + IIL Procurement,2025-11-16,2025-11-05,closed - effective,verified on next 3 lots
+CAPA-0000131,NCR-0000147,Process control at supplier,COA verification step,Supplier QA + IIL Procurement,2025-11-14,2025-10-28,closed - effective,verified on next 3 lots
+CAPA-0000132,NCR-0000148,Process control at supplier,Operator retraining,Supplier QA + IIL Procurement,2025-11-24,2025-12-03,closed - effective,verified on next 3 lots
+CAPA-0000133,NCR-0000149,Transport damage,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-11-24,2025-11-15,closed - effective,verified on next 3 lots
+CAPA-0000134,NCR-0000150,Documentation error,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-11-25,2025-12-05,closed - effective,verified on next 3 lots
+CAPA-0000135,NCR-0000153,Transport damage,Packaging redesign,Supplier QA + IIL Procurement,2025-12-07,2025-12-12,closed - effective,verified on next 3 lots
+CAPA-0000136,NCR-0000154,Transport damage,Packaging redesign,Supplier QA + IIL Procurement,2025-12-03,2025-12-01,closed - effective,verified on next 3 lots
+CAPA-0000137,NCR-0000155,Machine setting,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-11-29,,open - in progress,
+CAPA-0000138,NCR-0000156,Raw material variation,COA verification step,Supplier QA + IIL Procurement,2025-12-12,,open - in progress,
+CAPA-0000139,NCR-0000157,Documentation error,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2025-12-06,2025-12-14,closed - effective,verified on next 3 lots
+CAPA-0000140,NCR-0000158,Process control at supplier,Packaging redesign,Supplier QA + IIL Procurement,2025-12-12,2025-11-22,closed - effective,verified on next 3 lots
+CAPA-0000141,NCR-0000159,Raw material variation,Operator retraining,Supplier QA + IIL Procurement,2025-12-07,2025-12-15,closed - effective,verified on next 3 lots
+CAPA-0000142,NCR-0000160,Machine setting,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-12-23,2025-12-02,closed - effective,verified on next 3 lots
+CAPA-0000143,NCR-0000161,Raw material variation,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-12-09,2025-12-19,closed - effective,verified on next 3 lots
+CAPA-0000144,NCR-0000162,Machine setting,Operator retraining,Supplier QA + IIL Procurement,2025-12-08,2025-11-29,closed - effective,verified on next 3 lots
+CAPA-0000145,NCR-0000163,Raw material variation,Operator retraining,Supplier QA + IIL Procurement,2025-12-16,,open - in progress,
+CAPA-0000146,NCR-0000164,Raw material variation,Packaging redesign,Supplier QA + IIL Procurement,2025-12-28,2025-12-23,closed - effective,verified on next 3 lots
+CAPA-0000147,NCR-0000165,Machine setting,Operator retraining,Supplier QA + IIL Procurement,2025-12-22,2025-11-30,closed - effective,verified on next 3 lots
+CAPA-0000148,NCR-0000166,Raw material variation,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-12-30,2025-12-22,closed - effective,verified on next 3 lots
+CAPA-0000149,NCR-0000168,Documentation error,Operator retraining,Supplier QA + IIL Procurement,2026-01-05,2025-12-24,closed - effective,verified on next 3 lots
+CAPA-0000150,NCR-0000169,Documentation error,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2026-01-03,2026-01-10,closed - effective,verified on next 3 lots
+CAPA-0000151,NCR-0000170,Machine setting,Packaging redesign,Supplier QA + IIL Procurement,2026-01-21,2026-01-02,closed - effective,verified on next 3 lots
+CAPA-0000152,NCR-0000171,Transport damage,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2026-01-18,2026-01-01,closed - effective,verified on next 3 lots
+CAPA-0000153,NCR-0000173,Process control at supplier,COA verification step,Supplier QA + IIL Procurement,2026-01-22,2025-12-31,closed - effective,verified on next 3 lots
+CAPA-0000154,NCR-0000174,Process control at supplier,Operator retraining,Supplier QA + IIL Procurement,2026-02-20,2026-03-02,closed - effective,verified on next 3 lots
+CAPA-0000155,NCR-0000175,Machine setting,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2026-02-10,2026-01-26,closed - effective,verified on next 3 lots
+CAPA-0000156,NCR-0000176,Raw material variation,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2026-02-09,2026-01-18,closed - effective,verified on next 3 lots
+CAPA-0000157,NCR-0000178,Machine setting,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2026-02-09,,open - in progress,
+CAPA-0000158,NCR-0000179,Transport damage,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2026-02-20,2026-02-12,closed - effective,verified on next 3 lots
+CAPA-0000159,NCR-0000180,Transport damage,COA verification step,Supplier QA + IIL Procurement,2026-02-25,2026-03-02,closed - effective,verified on next 3 lots
+CAPA-0000160,NCR-0000182,Raw material variation,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2026-03-07,2026-03-10,closed - effective,verified on next 3 lots
+CAPA-0000161,NCR-0000183,Raw material variation,Operator retraining,Supplier QA + IIL Procurement,2026-03-02,2026-02-19,closed - effective,verified on next 3 lots
+CAPA-0000162,NCR-0000184,Process control at supplier,Operator retraining,Supplier QA + IIL Procurement,2026-03-06,2026-02-11,closed - effective,verified on next 3 lots
+CAPA-0000163,NCR-0000185,Raw material variation,Operator retraining,Supplier QA + IIL Procurement,2026-04-05,,open - in progress,
+CAPA-0000164,NCR-0000186,Machine setting,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2026-03-13,2026-03-13,closed - effective,verified on next 3 lots
+CAPA-0000165,NCR-0000187,Documentation error,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2026-03-21,2026-02-28,closed - effective,verified on next 3 lots
+CAPA-0000166,NCR-0000188,Transport damage,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2026-03-24,2026-03-22,closed - effective,verified on next 3 lots
+CAPA-0000167,NCR-0000190,Machine setting,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2026-03-25,2026-04-02,closed - effective,verified on next 3 lots
+CAPA-0000168,NCR-0000191,Machine setting,Operator retraining,Supplier QA + IIL Procurement,2026-04-03,2026-03-13,closed - effective,verified on next 3 lots
+CAPA-0000169,NCR-0000192,Process control at supplier,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2026-04-06,2026-04-11,closed - effective,verified on next 3 lots
+CAPA-0000170,NCR-0000193,Raw material variation,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2026-04-05,2026-04-14,closed - effective,verified on next 3 lots
+CAPA-0000171,NCR-0000194,Process control at supplier,Packaging redesign,Supplier QA + IIL Procurement,2026-03-31,2026-03-22,closed - effective,verified on next 3 lots
+CAPA-0000172,NCR-0000195,Documentation error,Packaging redesign,Supplier QA + IIL Procurement,2026-04-19,2026-04-15,closed - effective,verified on next 3 lots
+CAPA-0000173,NCR-0000196,Process control at supplier,Packaging redesign,Supplier QA + IIL Procurement,2026-04-19,2026-04-06,closed - effective,verified on next 3 lots
+CAPA-0000174,NCR-0000197,Process control at supplier,Operator retraining,Supplier QA + IIL Procurement,2026-05-04,2026-04-22,closed - effective,verified on next 3 lots
+CAPA-0000175,NCR-0000198,Raw material variation,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2026-05-02,2026-04-19,closed - effective,verified on next 3 lots
+CAPA-0000176,NCR-0000199,Transport damage,Operator retraining,Supplier QA + IIL Procurement,2026-05-02,2026-04-22,closed - effective,verified on next 3 lots
+CAPA-0000177,NCR-0000200,Process control at supplier,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2026-05-06,2026-04-14,closed - effective,verified on next 3 lots
+CAPA-0000178,NCR-0000201,Documentation error,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2026-05-05,2026-05-12,closed - effective,verified on next 3 lots
+CAPA-0000179,NCR-0000203,Machine setting,Packaging redesign,Supplier QA + IIL Procurement,2026-05-15,2026-05-20,closed - effective,verified on next 3 lots
+CAPA-0000180,NCR-0000204,Transport damage,COA verification step,Supplier QA + IIL Procurement,2026-05-15,2026-04-22,closed - effective,verified on next 3 lots
+CAPA-0000181,NCR-0000205,Documentation error,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2026-05-13,2026-05-20,closed - effective,verified on next 3 lots
+CAPA-0000182,NCR-0000206,Process control at supplier,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2026-05-17,,open - in progress,
+CAPA-0000183,NCR-0000207,Process control at supplier,Operator retraining,Supplier QA + IIL Procurement,2026-05-27,2026-05-09,closed - effective,verified on next 3 lots
+CAPA-0000184,NCR-0000208,Machine setting,COA verification step,Supplier QA + IIL Procurement,2026-06-23,2026-06-01,closed - effective,verified on next 3 lots
+CAPA-0000185,NCR-0000209,Raw material variation,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2026-06-01,2026-05-16,closed - effective,verified on next 3 lots
+CAPA-0000186,NCR-0000210,Raw material variation,Packaging redesign,Supplier QA + IIL Procurement,2026-06-10,2026-05-20,closed - effective,verified on next 3 lots
+CAPA-0000187,NCR-0000211,Process control at supplier,Supplier SPC on critical parameter,Supplier QA + IIL Procurement,2026-06-10,2026-06-05,closed - effective,verified on next 3 lots
+CAPA-0000188,NCR-0000212,Raw material variation,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2026-06-05,2026-05-15,closed - effective,verified on next 3 lots
+CAPA-0000189,NCR-0000213,Machine setting,Operator retraining,Supplier QA + IIL Procurement,2026-06-14,2026-06-22,closed - effective,verified on next 3 lots
+CAPA-0000190,NCR-0000214,Raw material variation,COA verification step,Supplier QA + IIL Procurement,2026-06-19,2026-06-15,closed - effective,verified on next 3 lots
+CAPA-0000191,NCR-0000215,Machine setting,Packaging redesign,Supplier QA + IIL Procurement,2026-06-26,,open - in progress,
+CAPA-0000192,NCR-0000216,Documentation error,Packaging redesign,Supplier QA + IIL Procurement,2026-06-27,,open - in progress,
+CAPA-0000193,NCR-0000217,Documentation error,Packaging redesign,Supplier QA + IIL Procurement,2026-06-29,,open - in progress,
+CAPA-0000194,NCR-0000218,Documentation error,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2026-06-26,2026-06-11,closed - effective,verified on next 3 lots
+CAPA-0000195,NCR-0000220,Raw material variation,COA verification step,Supplier QA + IIL Procurement,2026-07-13,2026-06-27,closed - effective,verified on next 3 lots
+CAPA-0000196,NCR-0000222,Raw material variation,Packaging redesign,Supplier QA + IIL Procurement,2026-07-01,,open - in progress,
+CAPA-0000197,NCR-0000223,Transport damage,Operator retraining,Supplier QA + IIL Procurement,2026-06-27,2026-06-12,closed - effective,verified on next 3 lots
+CAPA-0000198,NCR-0000224,Machine setting,COA verification step,Supplier QA + IIL Procurement,2026-07-15,2026-06-22,closed - effective,verified on next 3 lots
+CAPA-0000199,NCR-0000225,Process control at supplier,Operator retraining,Supplier QA + IIL Procurement,2026-07-20,,open - in progress,
+CAPA-0000200,NCR-0000226,Transport damage,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2026-07-10,2026-06-22,closed - effective,verified on next 3 lots
+CAPA-0000201,NCR-0000227,Documentation error,Packaging redesign,Supplier QA + IIL Procurement,2026-07-19,,open - in progress,
+CAPA-0000202,NCR-0000228,Process control at supplier,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2026-07-25,,open - in progress,
+CAPA-0000203,NCR-0000229,Transport damage,Operator retraining,Supplier QA + IIL Procurement,2026-07-28,,open - in progress,
+CAPA-0000204,NCR-0000232,Transport damage,Packaging redesign,Supplier QA + IIL Procurement,2024-10-12,2024-09-23,closed - effective,verified on next 3 lots
+CAPA-0000205,NCR-0000234,Process control at supplier,Packaging redesign,Supplier QA + IIL Procurement,2025-02-11,2025-01-30,closed - effective,verified on next 3 lots
+CAPA-0000206,NCR-0000235,Process control at supplier,Operator retraining,Supplier QA + IIL Procurement,2025-01-12,2024-12-20,closed - effective,verified on next 3 lots
+CAPA-0000207,NCR-0000236,Raw material variation,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-02-05,2025-02-12,closed - effective,verified on next 3 lots
+CAPA-0000208,NCR-0000237,Documentation error,Packaging redesign,Supplier QA + IIL Procurement,2025-02-02,2025-01-30,closed - effective,verified on next 3 lots
+CAPA-0000209,NCR-0000238,Machine setting,COA verification step,Supplier QA + IIL Procurement,2025-07-03,2025-07-08,closed - effective,verified on next 3 lots
+CAPA-0000210,NCR-0000239,Raw material variation,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-07-19,2025-07-01,closed - effective,verified on next 3 lots
+CAPA-0000211,NCR-0000240,Transport damage,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2025-11-06,2025-11-06,closed - effective,verified on next 3 lots
+CAPA-0000212,NCR-0000241,Machine setting,Additional pre-dispatch inspection,Supplier QA + IIL Procurement,2026-03-07,2026-02-13,closed - effective,verified on next 3 lots
+CAPA-0000213,NCR-0000242,Raw material variation,COA verification step,Supplier QA + IIL Procurement,2026-05-15,2026-05-18,closed - effective,verified on next 3 lots
+CAPA-0000214,NCR-0000243,Process control at supplier,Operator retraining,Supplier QA + IIL Procurement,2026-06-01,2026-05-09,closed - effective,verified on next 3 lots
+CAPA-0000215,NCR-0000244,Process control at supplier,COA verification step,Supplier QA + IIL Procurement,2026-06-27,2026-06-23,closed - effective,verified on next 3 lots

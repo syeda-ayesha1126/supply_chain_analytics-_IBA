@@ -1,0 +1,47 @@
+material_id,name,type,base_uom,unit_cost_PKR,MOQ,lead_low_days,lead_high_days,sourcing,provenance_tag,procured,in_product_bom,import_flag,criticality_class,bom_component_id,hs_code_assumed,bom_version,record_type,item_id,equipment_id,equipment_category,critical_flag,mtbf_days_assumed,plant_id
+RM-001,Glucose syrup,ingredient,kg,180.0,250.0,3.0,7.0,purchased,ASSUMED,Y,Y,N,A,BC-BOM-004-RM-001,17/35/29xx,1.0,material,RM-001,,,,,
+RM-002,Sugar,ingredient,kg,160.0,500.0,3.0,7.0,purchased,ASSUMED,Y,Y,N,A,BC-BOM-004-RM-002,17/35/29xx,1.0,material,RM-002,,,,,
+RM-003,Halal gelatin,ingredient,kg,1800.0,25.0,20.0,45.0,purchased,ASSUMED,Y,Y,Y,A,BC-BOM-004-RM-003,17/35/29xx,1.0,material,RM-003,,,,,
+RM-004,Corn starch,ingredient,kg,180.0,25.0,3.0,10.0,purchased,ASSUMED,Y,Y,N,B,BC-BOM-004-RM-004,17/35/29xx,1.0,material,RM-004,,,,,
+RM-005,Process water,ingredient,kg,0.3,0.0,0.0,0.0,internal utility,ASSUMED,N,Y,N,B,BC-BOM-004-RM-005,17/35/29xx,1.0,material,RM-005,,,,,
+RM-006,Citric acid,ingredient,kg,450.0,25.0,10.0,30.0,purchased,ASSUMED,Y,Y,N,B,BC-BOM-004-RM-006,17/35/29xx,1.0,material,RM-006,,,,,
+RM-007,Lactic acid,ingredient,kg,600.0,25.0,10.0,30.0,purchased,ASSUMED,Y,Y,N,B,BC-BOM-004-RM-007,17/35/29xx,1.0,material,RM-007,,,,,
+RM-008,Fumaric acid,ingredient,kg,650.0,25.0,10.0,30.0,purchased,ASSUMED,Y,Y,N,B,BC-BOM-004-RM-008,17/35/29xx,1.0,material,RM-008,,,,,
+RM-009,Red chilli powder,ingredient,kg,900.0,10.0,5.0,10.0,purchased,ASSUMED,Y,Y,N,B,BC-BOM-004-RM-009,17/35/29xx,1.0,material,RM-009,,,,,
+RM-010,Tamarind flavour,ingredient,kg,2000.0,5.0,10.0,30.0,purchased,ASSUMED,Y,Y,Y,B,BC-BOM-004-RM-010,17/35/29xx,1.0,material,RM-010,,,,,
+RM-011,Food colour blend,ingredient,kg,3000.0,1.0,15.0,30.0,purchased,ASSUMED,Y,Y,Y,B,BC-BOM-004-RM-011,17/35/29xx,1.0,material,RM-011,,,,,
+RM-012,Vegetable fat,ingredient,kg,500.0,20.0,3.0,7.0,purchased,ASSUMED,Y,Y,N,B,BC-BOM-004-RM-012,17/35/29xx,1.0,material,RM-012,,,,,
+RM-013,Ascorbic acid,ingredient,kg,2200.0,1.0,15.0,30.0,purchased,ASSUMED,Y,Y,Y,B,BC-BOM-004-RM-013,17/35/29xx,1.0,material,RM-013,,,,,
+PKG-001,Printed film,packaging,kg,650.0,100.0,7.0,15.0,purchased,ASSUMED,Y,Y,N,A,BC-BOM-003-PKG-001,39/48xx,1.0,material,PKG-001,,,,,
+PKG-002,"Display box - empty, purchased",packaging,pcs,12.0,500.0,5.0,10.0,purchased,ASSUMED,Y,Y,N,A,BC-BOM-002-PKG-002,39/48xx,1.0,material,PKG-002,,,,,
+PKG-003,"Shipping carton - empty, purchased",packaging,pcs,100.0,100.0,3.0,7.0,purchased,ASSUMED,Y,Y,N,B,BC-BOM-001-PKG-003,39/48xx,1.0,material,PKG-003,,,,,
+PKG-004,Tape,packaging,m,3.0,1000.0,2.0,5.0,purchased,ASSUMED,Y,Y,N,B,BC-BOM-001-PKG-004,39/48xx,1.0,material,PKG-004,,,,,
+PKG-005,Shipping label,packaging,pcs,2.0,500.0,2.0,5.0,purchased,ASSUMED,Y,Y,N,B,BC-BOM-001-PKG-005,39/48xx,1.0,material,PKG-005,,,,,
+CON-001,Lubricant,consumable,L,1200.0,5.0,3.0,7.0,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N,N,C,,34/38xx,1.0,material,CON-001,,,,,
+CON-002,Detergent,consumable,L,450.0,20.0,3.0,7.0,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N,N,C,,34/38xx,1.0,material,CON-002,,,,,
+CON-003,Sanitizer,consumable,L,900.0,10.0,3.0,7.0,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N,N,C,,34/38xx,1.0,material,CON-003,,,,,
+CON-004,Cleaning water,consumable,L,0.05,0.0,3.0,7.0,internal utility,SYNTHETIC cost/MOQ (approved v1.0),N,N,N,C,,34/38xx,1.0,material,CON-004,,,,,
+CON-005,Coding ink,consumable,mL,25.0,500.0,3.0,7.0,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N,N,C,,34/38xx,1.0,material,CON-005,,,,,
+CON-006,Gloves,consumable,pairs,60.0,100.0,3.0,7.0,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N,N,C,,34/38xx,1.0,material,CON-006,,,,,
+SP-001,Load cell,MRO,pcs,45000.0,1.0,7.0,60.0,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N,Y,A,,84/85xx,1.0,material,SP-001,,,,,
+SP-002,Gasket,MRO,pcs,1500.0,5.0,7.0,60.0,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N,N,B,,84/85xx,1.0,material,SP-002,,,,,
+SP-003,Dosing tube,MRO,pcs,6000.0,2.0,7.0,60.0,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N,N,B,,84/85xx,1.0,material,SP-003,,,,,
+SP-004,Nozzle,MRO,pcs,8000.0,2.0,7.0,60.0,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N,N,B,,84/85xx,1.0,material,SP-004,,,,,
+SP-005,Filter,MRO,pcs,3500.0,5.0,7.0,60.0,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N,N,B,,84/85xx,1.0,material,SP-005,,,,,
+SP-006,Bearing,MRO,pcs,4000.0,4.0,7.0,60.0,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N,N,B,,84/85xx,1.0,material,SP-006,,,,,
+SP-007,Sealing jaw,MRO,pcs,65000.0,1.0,7.0,60.0,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N,Y,A,,84/85xx,1.0,material,SP-007,,,,,
+SP-008,Sensor,MRO,pcs,18000.0,1.0,7.0,60.0,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N,Y,B,,84/85xx,1.0,material,SP-008,,,,,
+SP-009,Roller,MRO,pcs,9000.0,2.0,7.0,60.0,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N,N,B,,84/85xx,1.0,material,SP-009,,,,,
+SP-010,Print head,MRO,pcs,55000.0,1.0,7.0,60.0,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N,Y,A,,84/85xx,1.0,material,SP-010,,,,,
+CON-007,Moulding starch top-up (recycled starch makeup),consumable,kg,180.0,25.0,3.0,10.0,purchased,INFERRED/ASSUMED (A7),Y,N,N,C,,34/38xx,1.0,material,CON-007,,,,,
+,Weighing system,machine,,,,,,,INFERRED; actual installation unknown,,,,,,,,machine,EQ-001,EQ-001,Weighing system,N,76.0,PLT-HUB
+,Mixer/cooker,machine,,,,,,,INFERRED; actual installation unknown,,,,,,,,machine,EQ-002,EQ-002,Mixer/cooker,Y,199.0,PLT-HUB
+,Dosing system,machine,,,,,,,INFERRED; actual installation unknown,,,,,,,,machine,EQ-003,EQ-003,Dosing system,N,177.0,PLT-HUB
+,Depositor/moulds,machine,,,,,,,INFERRED; actual installation unknown,,,,,,,,machine,EQ-004,EQ-004,Depositor/moulds,Y,138.0,PLT-HUB
+,Cooling system,machine,,,,,,,INFERRED; actual installation unknown,,,,,,,,machine,EQ-005,EQ-005,Cooling system,N,137.0,PLT-HUB
+,Demoulding system,machine,,,,,,,INFERRED; actual installation unknown,,,,,,,,machine,EQ-006,EQ-006,Demoulding system,N,214.0,PLT-HUB
+,Form-fill-seal,machine,,,,,,,INFERRED; actual installation unknown,,,,,,,,machine,EQ-007,EQ-007,Form-fill-seal,Y,75.0,PLT-HUB
+,Checkweigher/metal detector,machine,,,,,,,INFERRED; actual installation unknown,,,,,,,,machine,EQ-008,EQ-008,Checkweigher/metal detector,N,185.0,PLT-HUB
+,Carton sealer,machine,,,,,,,INFERRED; actual installation unknown,,,,,,,,machine,EQ-009,EQ-009,Carton sealer,N,96.0,PLT-HUB
+,Batch coder,machine,,,,,,,INFERRED; actual installation unknown,,,,,,,,machine,EQ-010,EQ-010,Batch coder,N,76.0,PLT-HUB
+,Curing / stoving room,machine,,,,,,,INFERRED; actual installation unknown,,,,,,,,machine,EQ-011,EQ-011,Curing / stoving room,N,154.0,PLT-HUB

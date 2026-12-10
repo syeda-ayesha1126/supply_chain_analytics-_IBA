@@ -1,0 +1,36 @@
+material_id,name,type,base_uom,unit_cost_PKR,MOQ,lead_low_days,lead_high_days,sourcing,provenance_tag,procured,in_product_bom
+RM-001,Glucose syrup,ingredient,kg,180,250,3,7,purchased,ASSUMED,Y,Y
+RM-002,Sugar,ingredient,kg,160,500,3,7,purchased,ASSUMED,Y,Y
+RM-003,Halal gelatin,ingredient,kg,1800,25,20,45,purchased,ASSUMED,Y,Y
+RM-004,Corn starch,ingredient,kg,180,25,3,10,purchased,ASSUMED,Y,Y
+RM-005,Process water,ingredient,kg,0.3,0,0,0,internal utility,ASSUMED,N,Y
+RM-006,Citric acid,ingredient,kg,450,25,10,30,purchased,ASSUMED,Y,Y
+RM-007,Lactic acid,ingredient,kg,600,25,10,30,purchased,ASSUMED,Y,Y
+RM-008,Fumaric acid,ingredient,kg,650,25,10,30,purchased,ASSUMED,Y,Y
+RM-009,Red chilli powder,ingredient,kg,900,10,5,10,purchased,ASSUMED,Y,Y
+RM-010,Tamarind flavour,ingredient,kg,2000,5,10,30,purchased,ASSUMED,Y,Y
+RM-011,Food colour blend,ingredient,kg,3000,1,15,30,purchased,ASSUMED,Y,Y
+RM-012,Vegetable fat,ingredient,kg,500,20,3,7,purchased,ASSUMED,Y,Y
+RM-013,Ascorbic acid,ingredient,kg,2200,1,15,30,purchased,ASSUMED,Y,Y
+PKG-001,Printed film,packaging,kg,650,100,7,15,purchased,ASSUMED,Y,Y
+PKG-002,"Display box - empty, purchased",packaging,pcs,12,500,5,10,purchased,ASSUMED,Y,Y
+PKG-003,"Shipping carton - empty, purchased",packaging,pcs,100,100,3,7,purchased,ASSUMED,Y,Y
+PKG-004,Tape,packaging,m,3,1000,2,5,purchased,ASSUMED,Y,Y
+PKG-005,Shipping label,packaging,pcs,2,500,2,5,purchased,ASSUMED,Y,Y
+CON-001,Lubricant,consumable,L,1200,5,3,7,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N
+CON-002,Detergent,consumable,L,450,20,3,7,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N
+CON-003,Sanitizer,consumable,L,900,10,3,7,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N
+CON-004,Cleaning water,consumable,L,0.05,0,3,7,internal utility,SYNTHETIC cost/MOQ (approved v1.0),N,N
+CON-005,Coding ink,consumable,mL,25,500,3,7,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N
+CON-006,Gloves,consumable,pairs,60,100,3,7,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N
+SP-001,Load cell,MRO,pcs,45000,1,7,60,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N
+SP-002,Gasket,MRO,pcs,1500,5,7,60,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N
+SP-003,Dosing tube,MRO,pcs,6000,2,7,60,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N
+SP-004,Nozzle,MRO,pcs,8000,2,7,60,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N
+SP-005,Filter,MRO,pcs,3500,5,7,60,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N
+SP-006,Bearing,MRO,pcs,4000,4,7,60,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N
+SP-007,Sealing jaw,MRO,pcs,65000,1,7,60,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N
+SP-008,Sensor,MRO,pcs,18000,1,7,60,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N
+SP-009,Roller,MRO,pcs,9000,2,7,60,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N
+SP-010,Print head,MRO,pcs,55000,1,7,60,purchased,SYNTHETIC cost/MOQ (approved v1.0),Y,N
+CON-007,Moulding starch top-up (recycled starch makeup),consumable,kg,180,25,3,10,purchased,INFERRED/ASSUMED (A7),Y,N

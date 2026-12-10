@@ -1,0 +1,19 @@
+material_id,name,uom,std_qty_before_loss,gross_qty_after_loss,whole_unit_issue_qty,unit_cost_PKR,gross_cost_PKR,procured
+RM-001,Glucose syrup,kg,975.0,1004.947434,,180.0,180890.54,Y
+RM-002,Sugar,kg,510.0,525.664812,,160.0,84106.37,Y
+RM-003,Halal gelatin,kg,125.0,128.839415,,1800.0,231910.95,Y
+RM-004,Corn starch,kg,50.0,51.535766,,180.0,9276.44,Y
+RM-005,Process water,kg,280.0,288.600289,,0.3,86.58,N
+RM-006,Citric acid,kg,14.0,14.430014,,450.0,6493.51,Y
+RM-007,Lactic acid,kg,8.0,8.245723,,600.0,4947.43,Y
+RM-008,Fumaric acid,kg,5.0,5.153577,,650.0,3349.82,Y
+RM-009,Red chilli powder,kg,8.0,8.245723,,900.0,7421.15,Y
+RM-010,Tamarind flavour,kg,5.0,5.153577,,2000.0,10307.15,Y
+RM-011,Food colour blend,kg,1.0,1.030715,,3000.0,3092.15,Y
+RM-012,Vegetable fat,kg,8.0,8.245723,,500.0,4122.86,Y
+RM-013,Ascorbic acid,kg,1.0,1.030715,,2200.0,2267.57,Y
+PKG-001,Printed film,kg,80.0,82.45723,,650.0,53597.2,Y
+PKG-002,"Display box - empty, purchased",pcs,4166.666667,4208.754209,4167,12.0,50505.05,Y
+PKG-003,"Shipping carton - empty, purchased",pcs,347.222222,350.729517,348,100.0,35072.95,Y
+PKG-004,Tape,m,520.833333,520.833333,522.0,3.0,1562.5,Y
+PKG-005,Shipping label,pcs,347.222222,347.222222,348,2.0,694.44,Y

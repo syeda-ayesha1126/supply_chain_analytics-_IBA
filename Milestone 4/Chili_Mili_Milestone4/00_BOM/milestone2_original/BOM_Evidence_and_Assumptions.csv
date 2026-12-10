@@ -1,0 +1,11 @@
+claim,provenance,source_or_basis,qualification
+Brand,PUBLIC SOURCE LEAD,https://ismailindustries.com.pk/companies/candyland,Recorded in original README; not independently rechecked
+Pack counts and shelf life,PUBLIC SOURCE LEAD,https://ismailindustries.com.pk/wp-content/themes/IIL/assets/pdf/catalogue_export.pdf p.29,Original README reports 24 × 12; recheck
+18 g variant,PUBLIC SOURCE LEAD,https://exhibitor-manual-004.s3.ap-south-1.amazonaws.com/Production/exb_doc/2005/1089/ODT_Product_Catalogue_2023-24.pdf p.12,Recheck
+Ingredient clues,PUBLIC SOURCE LEAD,https://zakiasianfoods.de/product/jelly-chillimilli-18-bag/,Different variant; not proof of recipe
+M1 conversion,ASSUMED,1 standardized unit = 1 pouch,Requires verification
+Monthly output,ASSUMED,100000 pouches,"Worked planning example, not actual forecast"
+Recipe and yield,ASSUMED,Requirements_1000.csv; low/base/high,98% process and 99% packing base; evaporation 1.9 kg
+Cost and sourcing,ASSUMED,material_master.csv,Synthetic PKR and supplier categories
+Equipment,ASSUMED,equipment_master.csv,Actual installation unknown
+Alternates,ASSUMED,Alternative approved film supplier or equivalent food-grade packaging,"Requires technical, food safety and procurement approval; no automatic substitution"

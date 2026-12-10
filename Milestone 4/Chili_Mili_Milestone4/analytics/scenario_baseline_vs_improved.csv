@@ -1,0 +1,19 @@
+scenario,policy,annual_cost_PKR_m,chili_mili_pouches_at_risk,expected_OTIF_pct,delta_cost_vs_baseline_policy_PKR_m
+Baseline assumptions,baseline,81.121,0.0,84.77,0.0
+Baseline assumptions,improved,82.307,0.0,84.77,1.186
+Baseline assumptions,buffer,82.394,0.0,84.77,1.273
+Supplier failure (SUP-024 out 8 weeks),baseline,86.817,185858.775,84.77,0.0
+Supplier failure (SUP-024 out 8 weeks),improved,85.041,89212.212,84.77,-1.776
+Supplier failure (SUP-024 out 8 weeks),buffer,82.394,0.0,84.77,-4.422
+FX +15% (imported lines),baseline,81.121,0.0,84.77,0.0
+FX +15% (imported lines),improved,83.774,0.0,84.77,2.653
+FX +15% (imported lines),buffer,82.394,0.0,84.77,1.273
+Material cost +12%,baseline,90.856,0.0,84.77,0.0
+Material cost +12%,improved,92.184,0.0,84.77,1.328
+Material cost +12%,buffer,92.282,0.0,84.77,1.426
+Defect rate doubles,baseline,83.048,0.0,83.923,0.0
+Defect rate doubles,improved,84.54,0.0,84.346,1.492
+Defect rate doubles,buffer,84.352,0.0,84.431,1.305
+Promised lead time +25%,baseline,81.259,0.0,79.472,0.0
+Promised lead time +25%,improved,82.472,0.0,82.121,1.213
+Promised lead time +25%,buffer,82.535,0.0,82.651,1.276

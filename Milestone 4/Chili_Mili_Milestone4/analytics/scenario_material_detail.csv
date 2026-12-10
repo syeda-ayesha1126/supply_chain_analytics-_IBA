@@ -1,0 +1,397 @@
+material_id,volume_12m,cost_PKR,top_share,suppliers_used,shortfall_qty,scenario,policy
+CON-001,16.24,20969.45,1.0,1,0.0,Baseline assumptions,baseline
+CON-002,174.44,86097.166,1.0,1,0.0,Baseline assumptions,baseline
+CON-003,81.188,83286.651,1.0,1,0.0,Baseline assumptions,baseline
+CON-005,3247.488,87072.474,1.0,1,0.0,Baseline assumptions,baseline
+CON-006,3247.488,223814.231,1.0,1,0.0,Baseline assumptions,baseline
+CON-007,872.208,166778.561,1.0,1,0.0,Baseline assumptions,baseline
+PKG-001,8642.904,5929274.267,1.0,1,0.0,Baseline assumptions,baseline
+PKG-002,454924.0,5917944.099,1.0,1,0.0,Baseline assumptions,baseline
+PKG-003,39027.0,4262414.668,1.0,1,0.0,Baseline assumptions,baseline
+PKG-004,57130.963,194296.443,1.0,1,0.0,Baseline assumptions,baseline
+PKG-005,39265.0,85162.224,1.0,1,0.0,Baseline assumptions,baseline
+RM-001,110426.063,20573774.008,1.0,1,0.0,Baseline assumptions,baseline
+RM-002,60059.225,10473155.832,1.0,1,0.0,Baseline assumptions,baseline
+RM-003,13657.536,27826678.418,1.0,1,0.0,Baseline assumptions,baseline
+RM-004,5345.477,1033554.566,1.0,1,0.0,Baseline assumptions,baseline
+RM-007,869.037,620999.724,1.0,1,0.0,Baseline assumptions,baseline
+RM-008,542.545,392612.367,1.0,1,0.0,Baseline assumptions,baseline
+RM-009,868.286,901456.661,1.0,1,0.0,Baseline assumptions,baseline
+RM-010,517.909,1153214.511,1.0,1,0.0,Baseline assumptions,baseline
+RM-011,103.649,334215.062,1.0,1,0.0,Baseline assumptions,baseline
+RM-012,941.028,497725.462,1.0,1,0.0,Baseline assumptions,baseline
+RM-013,108.888,256996.539,1.0,1,0.0,Baseline assumptions,baseline
+CON-001,16.24,20948.574,1.0,1,0.0,Baseline assumptions,improved
+CON-002,174.44,86097.166,1.0,1,0.0,Baseline assumptions,improved
+CON-003,81.188,82763.508,1.0,1,0.0,Baseline assumptions,improved
+CON-005,3247.488,86315.219,1.0,1,0.0,Baseline assumptions,improved
+CON-006,3247.488,218654.177,1.0,1,0.0,Baseline assumptions,improved
+CON-007,872.208,166778.561,1.0,1,0.0,Baseline assumptions,improved
+PKG-001,8642.904,5929274.267,1.0,1,0.0,Baseline assumptions,improved
+PKG-002,454924.0,5917944.099,1.0,1,0.0,Baseline assumptions,improved
+PKG-003,39027.0,4262414.668,1.0,1,0.0,Baseline assumptions,improved
+PKG-004,57130.963,194296.443,1.0,1,0.0,Baseline assumptions,improved
+PKG-005,39265.0,85162.224,1.0,1,0.0,Baseline assumptions,improved
+RM-001,110426.063,20862179.464,0.7,2,0.0,Baseline assumptions,improved
+RM-002,60059.225,10473155.832,1.0,1,0.0,Baseline assumptions,improved
+RM-003,13657.536,28699173.836,0.7,2,0.0,Baseline assumptions,improved
+RM-004,5345.477,1033554.566,1.0,1,0.0,Baseline assumptions,improved
+RM-007,869.037,615760.005,1.0,1,0.0,Baseline assumptions,improved
+RM-008,542.545,392612.367,1.0,1,0.0,Baseline assumptions,improved
+RM-009,868.286,901456.661,1.0,1,0.0,Baseline assumptions,improved
+RM-010,517.909,1173504.624,0.7,2,0.0,Baseline assumptions,improved
+RM-011,103.649,345961.442,0.7,2,0.0,Baseline assumptions,improved
+RM-012,941.028,497725.462,1.0,1,0.0,Baseline assumptions,improved
+RM-013,108.888,261527.395,0.7,2,0.0,Baseline assumptions,improved
+CON-001,16.24,20969.45,1.0,1,0.0,Baseline assumptions,buffer
+CON-002,174.44,86097.166,1.0,1,0.0,Baseline assumptions,buffer
+CON-003,81.188,83286.651,1.0,1,0.0,Baseline assumptions,buffer
+CON-005,3247.488,87072.474,1.0,1,0.0,Baseline assumptions,buffer
+CON-006,3247.488,223814.231,1.0,1,0.0,Baseline assumptions,buffer
+CON-007,872.208,166778.561,1.0,1,0.0,Baseline assumptions,buffer
+PKG-001,8642.904,5929274.267,1.0,1,0.0,Baseline assumptions,buffer
+PKG-002,454924.0,5917944.099,1.0,1,0.0,Baseline assumptions,buffer
+PKG-003,39027.0,4262414.668,1.0,1,0.0,Baseline assumptions,buffer
+PKG-004,57130.963,194296.443,1.0,1,0.0,Baseline assumptions,buffer
+PKG-005,39265.0,85162.224,1.0,1,0.0,Baseline assumptions,buffer
+RM-001,110426.063,21096031.348,1.0,1,0.0,Baseline assumptions,buffer
+RM-002,60059.225,10473155.832,1.0,1,0.0,Baseline assumptions,buffer
+RM-003,13657.536,28533047.947,1.0,1,0.0,Baseline assumptions,buffer
+RM-004,5345.477,1033554.566,1.0,1,0.0,Baseline assumptions,buffer
+RM-007,869.037,620999.724,1.0,1,0.0,Baseline assumptions,buffer
+RM-008,542.545,392612.367,1.0,1,0.0,Baseline assumptions,buffer
+RM-009,868.286,901456.661,1.0,1,0.0,Baseline assumptions,buffer
+RM-010,517.909,1182488.418,1.0,1,0.0,Baseline assumptions,buffer
+RM-011,103.649,342698.982,1.0,1,0.0,Baseline assumptions,buffer
+RM-012,941.028,497725.462,1.0,1,0.0,Baseline assumptions,buffer
+RM-013,108.888,263520.297,1.0,1,0.0,Baseline assumptions,buffer
+CON-001,16.24,20969.45,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+CON-002,174.44,86097.166,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+CON-003,81.188,83286.651,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+CON-005,3247.488,87072.474,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+CON-006,3247.488,223814.231,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+CON-007,872.208,166778.561,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+PKG-001,8642.904,5929274.267,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+PKG-002,454924.0,5917944.099,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+PKG-003,39027.0,4262414.668,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+PKG-004,57130.963,194296.443,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+PKG-005,39265.0,85162.224,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+RM-001,110426.063,20573774.008,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+RM-002,60059.225,10473155.832,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+RM-003,13657.536,33521878.664,1.0,1,1575.87,Supplier failure (SUP-024 out 8 weeks),baseline
+RM-004,5345.477,1033554.566,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+RM-007,869.037,620999.724,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+RM-008,542.545,392612.367,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+RM-009,868.286,901456.661,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+RM-010,517.909,1153214.511,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+RM-011,103.649,334215.062,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+RM-012,941.028,497725.462,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+RM-013,108.888,256996.539,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),baseline
+CON-001,16.24,20948.574,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+CON-002,174.44,86097.166,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+CON-003,81.188,82763.508,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+CON-005,3247.488,86315.219,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+CON-006,3247.488,218654.177,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+CON-007,872.208,166778.561,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+PKG-001,8642.904,5929274.267,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+PKG-002,454924.0,5917944.099,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+PKG-003,39027.0,4262414.668,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+PKG-004,57130.963,194296.443,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+PKG-005,39265.0,85162.224,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+RM-001,110426.063,20862179.464,0.7,2,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+RM-002,60059.225,10473155.832,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+RM-003,13657.536,31432869.954,0.7,2,756.417,Supplier failure (SUP-024 out 8 weeks),improved
+RM-004,5345.477,1033554.566,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+RM-007,869.037,615760.005,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+RM-008,542.545,392612.367,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+RM-009,868.286,901456.661,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+RM-010,517.909,1173504.624,0.7,2,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+RM-011,103.649,345961.442,0.7,2,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+RM-012,941.028,497725.462,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+RM-013,108.888,261527.395,0.7,2,0.0,Supplier failure (SUP-024 out 8 weeks),improved
+CON-001,16.24,20969.45,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+CON-002,174.44,86097.166,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+CON-003,81.188,83286.651,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+CON-005,3247.488,87072.474,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+CON-006,3247.488,223814.231,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+CON-007,872.208,166778.561,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+PKG-001,8642.904,5929274.267,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+PKG-002,454924.0,5917944.099,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+PKG-003,39027.0,4262414.668,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+PKG-004,57130.963,194296.443,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+PKG-005,39265.0,85162.224,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+RM-001,110426.063,21096031.348,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+RM-002,60059.225,10473155.832,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+RM-003,13657.536,28533047.947,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+RM-004,5345.477,1033554.566,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+RM-007,869.037,620999.724,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+RM-008,542.545,392612.367,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+RM-009,868.286,901456.661,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+RM-010,517.909,1182488.418,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+RM-011,103.649,342698.982,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+RM-012,941.028,497725.462,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+RM-013,108.888,263520.297,1.0,1,0.0,Supplier failure (SUP-024 out 8 weeks),buffer
+CON-001,16.24,20969.45,1.0,1,0.0,FX +15% (imported lines),baseline
+CON-002,174.44,86097.166,1.0,1,0.0,FX +15% (imported lines),baseline
+CON-003,81.188,83286.651,1.0,1,0.0,FX +15% (imported lines),baseline
+CON-005,3247.488,87072.474,1.0,1,0.0,FX +15% (imported lines),baseline
+CON-006,3247.488,223814.231,1.0,1,0.0,FX +15% (imported lines),baseline
+CON-007,872.208,166778.561,1.0,1,0.0,FX +15% (imported lines),baseline
+PKG-001,8642.904,5929274.267,1.0,1,0.0,FX +15% (imported lines),baseline
+PKG-002,454924.0,5917944.099,1.0,1,0.0,FX +15% (imported lines),baseline
+PKG-003,39027.0,4262414.668,1.0,1,0.0,FX +15% (imported lines),baseline
+PKG-004,57130.963,194296.443,1.0,1,0.0,FX +15% (imported lines),baseline
+PKG-005,39265.0,85162.224,1.0,1,0.0,FX +15% (imported lines),baseline
+RM-001,110426.063,20573774.008,1.0,1,0.0,FX +15% (imported lines),baseline
+RM-002,60059.225,10473155.832,1.0,1,0.0,FX +15% (imported lines),baseline
+RM-003,13657.536,27826678.418,1.0,1,0.0,FX +15% (imported lines),baseline
+RM-004,5345.477,1033554.566,1.0,1,0.0,FX +15% (imported lines),baseline
+RM-007,869.037,620999.724,1.0,1,0.0,FX +15% (imported lines),baseline
+RM-008,542.545,392612.367,1.0,1,0.0,FX +15% (imported lines),baseline
+RM-009,868.286,901456.661,1.0,1,0.0,FX +15% (imported lines),baseline
+RM-010,517.909,1153214.511,1.0,1,0.0,FX +15% (imported lines),baseline
+RM-011,103.649,334215.062,1.0,1,0.0,FX +15% (imported lines),baseline
+RM-012,941.028,497725.462,1.0,1,0.0,FX +15% (imported lines),baseline
+RM-013,108.888,256996.539,1.0,1,0.0,FX +15% (imported lines),baseline
+CON-001,16.24,20948.574,1.0,1,0.0,FX +15% (imported lines),improved
+CON-002,174.44,86097.166,1.0,1,0.0,FX +15% (imported lines),improved
+CON-003,81.188,82763.508,1.0,1,0.0,FX +15% (imported lines),improved
+CON-005,3247.488,86315.219,1.0,1,0.0,FX +15% (imported lines),improved
+CON-006,3247.488,218654.177,1.0,1,0.0,FX +15% (imported lines),improved
+CON-007,872.208,166778.561,1.0,1,0.0,FX +15% (imported lines),improved
+PKG-001,8642.904,5929274.267,1.0,1,0.0,FX +15% (imported lines),improved
+PKG-002,454924.0,5917944.099,1.0,1,0.0,FX +15% (imported lines),improved
+PKG-003,39027.0,4262414.668,1.0,1,0.0,FX +15% (imported lines),improved
+PKG-004,57130.963,194296.443,1.0,1,0.0,FX +15% (imported lines),improved
+PKG-005,39265.0,85162.224,1.0,1,0.0,FX +15% (imported lines),improved
+RM-001,110426.063,20862179.464,0.7,2,0.0,FX +15% (imported lines),improved
+RM-002,60059.225,10473155.832,1.0,1,0.0,FX +15% (imported lines),improved
+RM-003,13657.536,30082248.677,0.7,2,0.0,FX +15% (imported lines),improved
+RM-004,5345.477,1033554.566,1.0,1,0.0,FX +15% (imported lines),improved
+RM-007,869.037,615760.005,1.0,1,0.0,FX +15% (imported lines),improved
+RM-008,542.545,392612.367,1.0,1,0.0,FX +15% (imported lines),improved
+RM-009,868.286,901456.661,1.0,1,0.0,FX +15% (imported lines),improved
+RM-010,517.909,1228442.794,0.7,2,0.0,FX +15% (imported lines),improved
+RM-011,103.649,362763.077,0.7,2,0.0,FX +15% (imported lines),improved
+RM-012,941.028,497725.462,1.0,1,0.0,FX +15% (imported lines),improved
+RM-013,108.888,273771.867,0.7,2,0.0,FX +15% (imported lines),improved
+CON-001,16.24,20969.45,1.0,1,0.0,FX +15% (imported lines),buffer
+CON-002,174.44,86097.166,1.0,1,0.0,FX +15% (imported lines),buffer
+CON-003,81.188,83286.651,1.0,1,0.0,FX +15% (imported lines),buffer
+CON-005,3247.488,87072.474,1.0,1,0.0,FX +15% (imported lines),buffer
+CON-006,3247.488,223814.231,1.0,1,0.0,FX +15% (imported lines),buffer
+CON-007,872.208,166778.561,1.0,1,0.0,FX +15% (imported lines),buffer
+PKG-001,8642.904,5929274.267,1.0,1,0.0,FX +15% (imported lines),buffer
+PKG-002,454924.0,5917944.099,1.0,1,0.0,FX +15% (imported lines),buffer
+PKG-003,39027.0,4262414.668,1.0,1,0.0,FX +15% (imported lines),buffer
+PKG-004,57130.963,194296.443,1.0,1,0.0,FX +15% (imported lines),buffer
+PKG-005,39265.0,85162.224,1.0,1,0.0,FX +15% (imported lines),buffer
+RM-001,110426.063,21096031.348,1.0,1,0.0,FX +15% (imported lines),buffer
+RM-002,60059.225,10473155.832,1.0,1,0.0,FX +15% (imported lines),buffer
+RM-003,13657.536,28533047.947,1.0,1,0.0,FX +15% (imported lines),buffer
+RM-004,5345.477,1033554.566,1.0,1,0.0,FX +15% (imported lines),buffer
+RM-007,869.037,620999.724,1.0,1,0.0,FX +15% (imported lines),buffer
+RM-008,542.545,392612.367,1.0,1,0.0,FX +15% (imported lines),buffer
+RM-009,868.286,901456.661,1.0,1,0.0,FX +15% (imported lines),buffer
+RM-010,517.909,1182488.418,1.0,1,0.0,FX +15% (imported lines),buffer
+RM-011,103.649,342698.982,1.0,1,0.0,FX +15% (imported lines),buffer
+RM-012,941.028,497725.462,1.0,1,0.0,FX +15% (imported lines),buffer
+RM-013,108.888,263520.297,1.0,1,0.0,FX +15% (imported lines),buffer
+CON-001,16.24,23485.784,1.0,1,0.0,Material cost +12%,baseline
+CON-002,174.44,96428.826,1.0,1,0.0,Material cost +12%,baseline
+CON-003,81.188,93281.049,1.0,1,0.0,Material cost +12%,baseline
+CON-005,3247.488,97521.171,1.0,1,0.0,Material cost +12%,baseline
+CON-006,3247.488,250671.938,1.0,1,0.0,Material cost +12%,baseline
+CON-007,872.208,186791.988,1.0,1,0.0,Material cost +12%,baseline
+PKG-001,8642.904,6640787.179,1.0,1,0.0,Material cost +12%,baseline
+PKG-002,454924.0,6628097.391,1.0,1,0.0,Material cost +12%,baseline
+PKG-003,39027.0,4773904.429,1.0,1,0.0,Material cost +12%,baseline
+PKG-004,57130.963,217612.016,1.0,1,0.0,Material cost +12%,baseline
+PKG-005,39265.0,95381.691,1.0,1,0.0,Material cost +12%,baseline
+RM-001,110426.063,23042626.889,1.0,1,0.0,Material cost +12%,baseline
+RM-002,60059.225,11729934.532,1.0,1,0.0,Material cost +12%,baseline
+RM-003,13657.536,31165879.828,1.0,1,0.0,Material cost +12%,baseline
+RM-004,5345.477,1157581.113,1.0,1,0.0,Material cost +12%,baseline
+RM-007,869.037,695519.691,1.0,1,0.0,Material cost +12%,baseline
+RM-008,542.545,439725.851,1.0,1,0.0,Material cost +12%,baseline
+RM-009,868.286,1009631.461,1.0,1,0.0,Material cost +12%,baseline
+RM-010,517.909,1291600.252,1.0,1,0.0,Material cost +12%,baseline
+RM-011,103.649,374320.869,1.0,1,0.0,Material cost +12%,baseline
+RM-012,941.028,557452.518,1.0,1,0.0,Material cost +12%,baseline
+RM-013,108.888,287836.123,1.0,1,0.0,Material cost +12%,baseline
+CON-001,16.24,23462.403,1.0,1,0.0,Material cost +12%,improved
+CON-002,174.44,96428.826,1.0,1,0.0,Material cost +12%,improved
+CON-003,81.188,92695.129,1.0,1,0.0,Material cost +12%,improved
+CON-005,3247.488,96673.046,1.0,1,0.0,Material cost +12%,improved
+CON-006,3247.488,244892.678,1.0,1,0.0,Material cost +12%,improved
+CON-007,872.208,186791.988,1.0,1,0.0,Material cost +12%,improved
+PKG-001,8642.904,6640787.179,1.0,1,0.0,Material cost +12%,improved
+PKG-002,454924.0,6628097.391,1.0,1,0.0,Material cost +12%,improved
+PKG-003,39027.0,4773904.429,1.0,1,0.0,Material cost +12%,improved
+PKG-004,57130.963,217612.016,1.0,1,0.0,Material cost +12%,improved
+PKG-005,39265.0,95381.691,1.0,1,0.0,Material cost +12%,improved
+RM-001,110426.063,23365641.0,0.7,2,0.0,Material cost +12%,improved
+RM-002,60059.225,11729934.532,1.0,1,0.0,Material cost +12%,improved
+RM-003,13657.536,32143074.696,0.7,2,0.0,Material cost +12%,improved
+RM-004,5345.477,1157581.113,1.0,1,0.0,Material cost +12%,improved
+RM-007,869.037,689651.206,1.0,1,0.0,Material cost +12%,improved
+RM-008,542.545,439725.851,1.0,1,0.0,Material cost +12%,improved
+RM-009,868.286,1009631.461,1.0,1,0.0,Material cost +12%,improved
+RM-010,517.909,1314325.179,0.7,2,0.0,Material cost +12%,improved
+RM-011,103.649,387476.815,0.7,2,0.0,Material cost +12%,improved
+RM-012,941.028,557452.518,1.0,1,0.0,Material cost +12%,improved
+RM-013,108.888,292910.682,0.7,2,0.0,Material cost +12%,improved
+CON-001,16.24,23485.784,1.0,1,0.0,Material cost +12%,buffer
+CON-002,174.44,96428.826,1.0,1,0.0,Material cost +12%,buffer
+CON-003,81.188,93281.049,1.0,1,0.0,Material cost +12%,buffer
+CON-005,3247.488,97521.171,1.0,1,0.0,Material cost +12%,buffer
+CON-006,3247.488,250671.938,1.0,1,0.0,Material cost +12%,buffer
+CON-007,872.208,186791.988,1.0,1,0.0,Material cost +12%,buffer
+PKG-001,8642.904,6640787.179,1.0,1,0.0,Material cost +12%,buffer
+PKG-002,454924.0,6628097.391,1.0,1,0.0,Material cost +12%,buffer
+PKG-003,39027.0,4773904.429,1.0,1,0.0,Material cost +12%,buffer
+PKG-004,57130.963,217612.016,1.0,1,0.0,Material cost +12%,buffer
+PKG-005,39265.0,95381.691,1.0,1,0.0,Material cost +12%,buffer
+RM-001,110426.063,23627555.11,1.0,1,0.0,Material cost +12%,buffer
+RM-002,60059.225,11729934.532,1.0,1,0.0,Material cost +12%,buffer
+RM-003,13657.536,31957013.7,1.0,1,0.0,Material cost +12%,buffer
+RM-004,5345.477,1157581.113,1.0,1,0.0,Material cost +12%,buffer
+RM-007,869.037,695519.691,1.0,1,0.0,Material cost +12%,buffer
+RM-008,542.545,439725.851,1.0,1,0.0,Material cost +12%,buffer
+RM-009,868.286,1009631.461,1.0,1,0.0,Material cost +12%,buffer
+RM-010,517.909,1324387.028,1.0,1,0.0,Material cost +12%,buffer
+RM-011,103.649,383822.86,1.0,1,0.0,Material cost +12%,buffer
+RM-012,941.028,557452.518,1.0,1,0.0,Material cost +12%,buffer
+RM-013,108.888,295142.733,1.0,1,0.0,Material cost +12%,buffer
+CON-001,16.24,21414.334,1.0,1,0.0,Defect rate doubles,baseline
+CON-002,174.44,87924.323,1.0,1,0.0,Defect rate doubles,baseline
+CON-003,81.188,86310.15,1.0,1,0.0,Defect rate doubles,baseline
+CON-005,3247.488,88921.417,1.0,1,0.0,Defect rate doubles,baseline
+CON-006,3247.488,228565.421,1.0,1,0.0,Defect rate doubles,baseline
+CON-007,872.208,171518.985,1.0,1,0.0,Defect rate doubles,baseline
+PKG-001,8642.904,6035266.375,1.0,1,0.0,Defect rate doubles,baseline
+PKG-002,454924.0,6210647.651,1.0,1,0.0,Defect rate doubles,baseline
+PKG-003,39027.0,4340069.073,1.0,1,0.0,Defect rate doubles,baseline
+PKG-004,57130.963,201855.537,1.0,1,0.0,Defect rate doubles,baseline
+PKG-005,39265.0,88476.412,1.0,1,0.0,Defect rate doubles,baseline
+RM-001,110426.063,20829345.285,1.0,1,0.0,Defect rate doubles,baseline
+RM-002,60059.225,10550866.914,1.0,1,0.0,Defect rate doubles,baseline
+RM-003,13657.536,28764859.974,1.0,1,0.0,Defect rate doubles,baseline
+RM-004,5345.477,1054270.653,1.0,1,0.0,Defect rate doubles,baseline
+RM-007,869.037,626679.614,1.0,1,0.0,Defect rate doubles,baseline
+RM-008,542.545,403272.393,1.0,1,0.0,Defect rate doubles,baseline
+RM-009,868.286,945342.417,1.0,1,0.0,Defect rate doubles,baseline
+RM-010,517.909,1198279.69,1.0,1,0.0,Defect rate doubles,baseline
+RM-011,103.649,341401.51,1.0,1,0.0,Defect rate doubles,baseline
+RM-012,941.028,510992.704,1.0,1,0.0,Defect rate doubles,baseline
+RM-013,108.888,261271.874,1.0,1,0.0,Defect rate doubles,baseline
+CON-001,16.24,21708.836,1.0,1,0.0,Defect rate doubles,improved
+CON-002,174.44,87924.323,1.0,1,0.0,Defect rate doubles,improved
+CON-003,81.188,84519.402,1.0,1,0.0,Defect rate doubles,improved
+CON-005,3247.488,89447.756,1.0,1,0.0,Defect rate doubles,improved
+CON-006,3247.488,229532.644,1.0,1,0.0,Defect rate doubles,improved
+CON-007,872.208,171518.985,1.0,1,0.0,Defect rate doubles,improved
+PKG-001,8642.904,6035266.375,1.0,1,0.0,Defect rate doubles,improved
+PKG-002,454924.0,6210647.651,1.0,1,0.0,Defect rate doubles,improved
+PKG-003,39027.0,4340069.073,1.0,1,0.0,Defect rate doubles,improved
+PKG-004,57130.963,201855.537,1.0,1,0.0,Defect rate doubles,improved
+PKG-005,39265.0,88476.412,1.0,1,0.0,Defect rate doubles,improved
+RM-001,110426.063,21228615.742,0.7,2,0.0,Defect rate doubles,improved
+RM-002,60059.225,10550866.914,1.0,1,0.0,Defect rate doubles,improved
+RM-003,13657.536,29805436.642,0.7,2,0.0,Defect rate doubles,improved
+RM-004,5345.477,1054270.653,1.0,1,0.0,Defect rate doubles,improved
+RM-007,869.037,644931.259,1.0,1,0.0,Defect rate doubles,improved
+RM-008,542.545,403272.393,1.0,1,0.0,Defect rate doubles,improved
+RM-009,868.286,945342.417,1.0,1,0.0,Defect rate doubles,improved
+RM-010,517.909,1216233.067,0.7,2,0.0,Defect rate doubles,improved
+RM-011,103.649,353460.88,0.7,2,0.0,Defect rate doubles,improved
+RM-012,941.028,510992.704,1.0,1,0.0,Defect rate doubles,improved
+RM-013,108.888,265331.525,0.7,2,0.0,Defect rate doubles,improved
+CON-001,16.24,21414.334,1.0,1,0.0,Defect rate doubles,buffer
+CON-002,174.44,87924.323,1.0,1,0.0,Defect rate doubles,buffer
+CON-003,81.188,86310.15,1.0,1,0.0,Defect rate doubles,buffer
+CON-005,3247.488,88921.417,1.0,1,0.0,Defect rate doubles,buffer
+CON-006,3247.488,228565.421,1.0,1,0.0,Defect rate doubles,buffer
+CON-007,872.208,171518.985,1.0,1,0.0,Defect rate doubles,buffer
+PKG-001,8642.904,6035266.375,1.0,1,0.0,Defect rate doubles,buffer
+PKG-002,454924.0,6210647.651,1.0,1,0.0,Defect rate doubles,buffer
+PKG-003,39027.0,4340069.073,1.0,1,0.0,Defect rate doubles,buffer
+PKG-004,57130.963,201855.537,1.0,1,0.0,Defect rate doubles,buffer
+PKG-005,39265.0,88476.412,1.0,1,0.0,Defect rate doubles,buffer
+RM-001,110426.063,21358090.204,1.0,1,0.0,Defect rate doubles,buffer
+RM-002,60059.225,10550866.914,1.0,1,0.0,Defect rate doubles,buffer
+RM-003,13657.536,29495044.881,1.0,1,0.0,Defect rate doubles,buffer
+RM-004,5345.477,1054270.653,1.0,1,0.0,Defect rate doubles,buffer
+RM-007,869.037,626679.614,1.0,1,0.0,Defect rate doubles,buffer
+RM-008,542.545,403272.393,1.0,1,0.0,Defect rate doubles,buffer
+RM-009,868.286,945342.417,1.0,1,0.0,Defect rate doubles,buffer
+RM-010,517.909,1228697.559,1.0,1,0.0,Defect rate doubles,buffer
+RM-011,103.649,350067.856,1.0,1,0.0,Defect rate doubles,buffer
+RM-012,941.028,510992.704,1.0,1,0.0,Defect rate doubles,buffer
+RM-013,108.888,267904.16,1.0,1,0.0,Defect rate doubles,buffer
+CON-001,16.24,20986.988,1.0,1,0.0,Promised lead time +25%,baseline
+CON-002,174.44,86162.865,1.0,1,0.0,Promised lead time +25%,baseline
+CON-003,81.188,83355.749,1.0,1,0.0,Promised lead time +25%,baseline
+CON-005,3247.488,87126.146,1.0,1,0.0,Promised lead time +25%,baseline
+CON-006,3247.488,223968.609,1.0,1,0.0,Promised lead time +25%,baseline
+CON-007,872.208,166978.37,1.0,1,0.0,Promised lead time +25%,baseline
+PKG-001,8642.904,5937115.175,1.0,1,0.0,Promised lead time +25%,baseline
+PKG-002,454924.0,5922417.303,1.0,1,0.0,Promised lead time +25%,baseline
+PKG-003,39027.0,4264862.744,1.0,1,0.0,Promised lead time +25%,baseline
+PKG-004,57130.963,194491.887,1.0,1,0.0,Promised lead time +25%,baseline
+PKG-005,39265.0,85241.771,1.0,1,0.0,Promised lead time +25%,baseline
+RM-001,110426.063,20582466.015,1.0,1,0.0,Promised lead time +25%,baseline
+RM-002,60059.225,10481647.631,1.0,1,0.0,Promised lead time +25%,baseline
+RM-003,13657.536,27923226.674,1.0,1,0.0,Promised lead time +25%,baseline
+RM-004,5345.477,1034743.654,1.0,1,0.0,Promised lead time +25%,baseline
+RM-007,869.037,622144.466,1.0,1,0.0,Promised lead time +25%,baseline
+RM-008,542.545,393596.682,1.0,1,0.0,Promised lead time +25%,baseline
+RM-009,868.286,902604.707,1.0,1,0.0,Promised lead time +25%,baseline
+RM-010,517.909,1155128.652,1.0,1,0.0,Promised lead time +25%,baseline
+RM-011,103.649,335043.747,1.0,1,0.0,Promised lead time +25%,baseline
+RM-012,941.028,498009.034,1.0,1,0.0,Promised lead time +25%,baseline
+RM-013,108.888,257671.943,1.0,1,0.0,Promised lead time +25%,baseline
+CON-001,16.24,20967.464,1.0,1,0.0,Promised lead time +25%,improved
+CON-002,174.44,86162.865,1.0,1,0.0,Promised lead time +25%,improved
+CON-003,81.188,82832.726,1.0,1,0.0,Promised lead time +25%,improved
+CON-005,3247.488,86393.053,1.0,1,0.0,Promised lead time +25%,improved
+CON-006,3247.488,218795.881,1.0,1,0.0,Promised lead time +25%,improved
+CON-007,872.208,166978.37,1.0,1,0.0,Promised lead time +25%,improved
+PKG-001,8642.904,5937115.175,1.0,1,0.0,Promised lead time +25%,improved
+PKG-002,454924.0,5922417.303,1.0,1,0.0,Promised lead time +25%,improved
+PKG-003,39027.0,4264862.744,1.0,1,0.0,Promised lead time +25%,improved
+PKG-004,57130.963,194491.887,1.0,1,0.0,Promised lead time +25%,improved
+PKG-005,39265.0,85241.771,1.0,1,0.0,Promised lead time +25%,improved
+RM-001,110426.063,20873710.988,0.7,2,0.0,Promised lead time +25%,improved
+RM-002,60059.225,10481647.631,1.0,1,0.0,Promised lead time +25%,improved
+RM-003,13657.536,28818852.148,0.7,2,0.0,Promised lead time +25%,improved
+RM-004,5345.477,1034743.654,1.0,1,0.0,Promised lead time +25%,improved
+RM-007,869.037,617276.581,1.0,1,0.0,Promised lead time +25%,improved
+RM-008,542.545,393596.682,1.0,1,0.0,Promised lead time +25%,improved
+RM-009,868.286,902604.707,1.0,1,0.0,Promised lead time +25%,improved
+RM-010,517.909,1176109.953,0.7,2,0.0,Promised lead time +25%,improved
+RM-011,103.649,347032.418,0.7,2,0.0,Promised lead time +25%,improved
+RM-012,941.028,498009.034,1.0,1,0.0,Promised lead time +25%,improved
+RM-013,108.888,262317.636,0.7,2,0.0,Promised lead time +25%,improved
+CON-001,16.24,20986.988,1.0,1,0.0,Promised lead time +25%,buffer
+CON-002,174.44,86162.865,1.0,1,0.0,Promised lead time +25%,buffer
+CON-003,81.188,83355.749,1.0,1,0.0,Promised lead time +25%,buffer
+CON-005,3247.488,87126.146,1.0,1,0.0,Promised lead time +25%,buffer
+CON-006,3247.488,223968.609,1.0,1,0.0,Promised lead time +25%,buffer
+CON-007,872.208,166978.37,1.0,1,0.0,Promised lead time +25%,buffer
+PKG-001,8642.904,5937115.175,1.0,1,0.0,Promised lead time +25%,buffer
+PKG-002,454924.0,5922417.303,1.0,1,0.0,Promised lead time +25%,buffer
+PKG-003,39027.0,4264862.744,1.0,1,0.0,Promised lead time +25%,buffer
+PKG-004,57130.963,194491.887,1.0,1,0.0,Promised lead time +25%,buffer
+PKG-005,39265.0,85241.771,1.0,1,0.0,Promised lead time +25%,buffer
+RM-001,110426.063,21104943.999,1.0,1,0.0,Promised lead time +25%,buffer
+RM-002,60059.225,10481647.631,1.0,1,0.0,Promised lead time +25%,buffer
+RM-003,13657.536,28632047.043,1.0,1,0.0,Promised lead time +25%,buffer
+RM-004,5345.477,1034743.654,1.0,1,0.0,Promised lead time +25%,buffer
+RM-007,869.037,622144.466,1.0,1,0.0,Promised lead time +25%,buffer
+RM-008,542.545,393596.682,1.0,1,0.0,Promised lead time +25%,buffer
+RM-009,868.286,902604.707,1.0,1,0.0,Promised lead time +25%,buffer
+RM-010,517.909,1184451.149,1.0,1,0.0,Promised lead time +25%,buffer
+RM-011,103.649,343548.704,1.0,1,0.0,Promised lead time +25%,buffer
+RM-012,941.028,498009.034,1.0,1,0.0,Promised lead time +25%,buffer
+RM-013,108.888,264212.846,1.0,1,0.0,Promised lead time +25%,buffer

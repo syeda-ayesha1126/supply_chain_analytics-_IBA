@@ -1,0 +1,27 @@
+{
+  "failed_supplier": "SUP-024",
+  "failed_supplier_name": "Gelatin Supplier C (synthetic)",
+  "materials_hit": [
+    "RM-003"
+  ],
+  "improved_policy_premium_PKR_m": 1.1857671780658663,
+  "avoided_failure_cost_PKR_m_per_event": 2.9615041279066654,
+  "break_even_failure_probability_per_year": 0.4003935591013422,
+  "pouches_at_risk_baseline": 185858.77546882228,
+  "pouches_at_risk_improved": 89212.21222503469,
+  "margin_break_even_PKR_per_pouch_at_10pct_failure_prob": 17.987113454250903,
+  "buffer_policy_premium_PKR_m": 1.2729084551577121,
+  "buffer_avoided_failure_cost_PKR_m": 5.695200245974362,
+  "pouches_at_risk_buffer": 0.0,
+  "buffer_break_even_failure_probability": 0.22350547832931147,
+  "premium_under_fx15_PKR_m": {
+    "improved": 2.6528262970232963,
+    "buffer": 1.2729084551577121
+  },
+  "reversal_conditions": [
+    "Annual probability of an 8-week outage at the main supplier below the break-even value",
+    "Second source price premium rising so that premium exceeds avoided failure cost",
+    "Safety stock raised above ~ (8 - 2) weeks for single-sourced items (removes shortfall)",
+    "Defect rate of the second source > 2x main supplier (quality cost offsets resilience)"
+  ]
+}

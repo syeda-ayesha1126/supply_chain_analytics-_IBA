@@ -1,0 +1,15 @@
+check,result,detail
+"Consumption = completed pouches x BOM v1.0 factor (every day, every material)",PASS,27300 rows
+Inventory balance opening+receipts-issues=closing,PASS,
+Opening(t) = closing(t-1),PASS,
+No negative inventory,PASS,
+FG balance,PASS,
+Every PO has an approved PR and an awarded RFQ,PASS,
+PO qty >= MOQ,PASS,
+GR qty <= PO qty,PASS,
+Receipts in inventory = accepted GR qty,PASS,
+"No PO for non-procured utilities (RM-005, CON-004)",PASS,
+MRO/spares never consumed by production,PASS,
+All IDs exist in material_master,PASS,
+All inventory rows tagged BOM v1.0,PASS,
+Gelatin issued = total pouches x factor,PASS,4715424 pouches x 0.00128839 kg

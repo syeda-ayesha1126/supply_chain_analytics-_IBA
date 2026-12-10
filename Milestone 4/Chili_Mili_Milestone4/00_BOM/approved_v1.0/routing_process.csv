@@ -1,0 +1,14 @@
+operation_id,sku,operation,equipment_id,provenance_tag,illustrative_rate,rate_tag
+OP-010,SFG-JELLY,Receiving / QC inspection,,INFERRED,batch / dwell,ASSUMED
+OP-020,SFG-JELLY,Weighing,EQ-001,INFERRED,batch / dwell,ASSUMED
+OP-030,SFG-JELLY,Cooking,EQ-002,INFERRED,500 kg/h,ASSUMED
+OP-040,SFG-JELLY,"Flavour, acid & colour dosing",EQ-003,INFERRED,500 kg/h,ASSUMED
+OP-050,SFG-JELLY,Depositing into starch moulds,EQ-004,INFERRED,500 kg/h,ASSUMED
+OP-060,SFG-JELLY,Cooling / setting,EQ-005,INFERRED,500 kg/h,ASSUMED
+OP-065,SFG-JELLY,Curing / stoving (added v1.0),EQ-011,INFERRED; ASSUMED 24 h dwell,batch / dwell,ASSUMED
+OP-070,SFG-JELLY,Demoulding & starch recovery,EQ-006,INFERRED,500 kg/h,ASSUMED
+OP-075,SFG-JELLY,Finishing / anti-stick (added v1.0),EQ-006,INFERRED,500 kg/h,ASSUMED
+OP-080,FG-CM-018,Primary pouch packing (form-fill-seal),EQ-007,INFERRED,6000 pouches/h,ASSUMED
+OP-085,FG-CM-018,"Check-weigh, metal detect, batch code (added v1.0)",EQ-008;EQ-010,INFERRED,6000 pouches/h,ASSUMED
+OP-090,FG-CM-BOX,Display box packing (manual),,INFERRED,250 boxes/h,ASSUMED
+OP-100,FG-CM-CASE,Carton packing & sealing,EQ-009,INFERRED,25 cases/h,ASSUMED

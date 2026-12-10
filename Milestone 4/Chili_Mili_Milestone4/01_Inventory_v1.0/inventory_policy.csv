@@ -1,0 +1,36 @@
+material_id,name,uom,type,gross_factor_per_pouch,avg_daily_usage,sd_daily_usage,lead_mean_days,lead_sd_days,service_level,z,safety_stock,reorder_point,EOQ,MOQ,order_qty,max_capacity,procured,review,basis
+RM-001,Glucose syrup,kg,ingredient,0.010049,43.473014,7.162179,5.0,1.0,0.98,2.05,94.974686,312.339755,980.650681,250.0,1000.0,2312.339755,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+RM-002,Sugar,kg,ingredient,0.005257,22.73973,3.74637,5.0,1.0,0.98,2.05,49.679067,163.377718,752.269364,500.0,1000.0,2163.377718,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+RM-003,Halal gelatin,kg,ingredient,0.001288,5.573463,0.918228,32.5,6.25,0.98,2.05,72.211809,253.349366,111.036824,25.0,125.0,503.349366,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+RM-004,Corn starch,kg,ingredient,0.000515,2.229385,0.367291,6.5,1.75,0.98,2.05,8.225069,22.716074,222.073649,25.0,225.0,472.716074,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+RM-005,Process water,kg,ingredient,0.002886,12.484558,2.056831,0.0,0.0,0.98,2.05,0.0,0.0,0,0,0,0.0,N,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+RM-006,Citric acid,kg,ingredient,0.000144,0.624228,0.102842,20.0,5.0,0.98,2.05,6.46743,18.951987,74.320058,25.0,75.0,168.951987,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+RM-007,Lactic acid,kg,ingredient,8.2e-05,0.356702,0.058767,20.0,5.0,0.98,2.05,3.695674,10.829707,48.653899,25.0,50.0,110.829707,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+RM-008,Fumaric acid,kg,ingredient,5.2e-05,0.222939,0.036729,20.0,5.0,0.98,2.05,2.309796,6.768567,36.955289,25.0,50.0,106.768567,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+RM-009,Red chilli powder,kg,ingredient,8.2e-05,0.356702,0.058767,7.5,1.25,0.98,2.05,0.971769,3.647031,39.725742,10.0,40.0,83.647031,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+RM-010,Tamarind flavour,kg,ingredient,5.2e-05,0.222939,0.036729,20.0,5.0,0.98,2.05,2.309796,6.768567,21.067756,5.0,25.0,56.768567,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+RM-011,Food colour blend,kg,ingredient,1e-05,0.044588,0.007346,22.5,3.75,0.98,2.05,0.350132,1.353355,7.692857,1.0,8.0,17.353355,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+RM-012,Vegetable fat,kg,ingredient,8.2e-05,0.356702,0.058767,5.0,1.0,0.98,2.05,0.779279,2.562788,53.297676,20.0,60.0,122.562788,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+RM-013,Ascorbic acid,kg,ingredient,1e-05,0.044588,0.007346,22.5,3.75,0.98,2.05,0.350132,1.353355,8.983321,1.0,9.0,19.353355,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+PKG-001,Printed film,kg,packaging,0.000825,3.567017,0.587666,11.0,2.0,0.98,2.05,15.160758,54.397942,147.82116,100.0,200.0,454.397942,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+PKG-002,"Display box - empty, purchased",pcs,packaging,0.042088,182.066467,29.995449,7.5,1.25,0.98,2.05,496.006862,1861.505368,7772.577707,500.0,8000.0,17861.505368,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+PKG-003,"Shipping carton - empty, purchased",pcs,packaging,0.003507,15.172206,2.499621,5.0,1.0,0.98,2.05,33.146436,109.007464,777.257771,100.0,800.0,1709.007464,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+PKG-004,Tape,m,packaging,0.005208,22.530725,3.711937,3.5,0.75,0.98,2.05,37.452134,116.309673,5468.493146,1000.0,6000.0,12116.309673,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+PKG-005,Shipping label,pcs,packaging,0.003472,15.020484,2.474625,3.5,0.75,0.98,2.05,24.968089,77.539782,5468.493146,500.0,5500.0,11077.539782,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+CON-001,Lubricant,L,consumable,1e-05,0.043259,0.007127,5.0,1.0,0.98,2.05,0.094507,0.310802,8.471753,5.0,10.0,20.310802,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+CON-002,Detergent,L,consumable,0.0001,0.43259,0.071269,5.0,1.0,0.98,2.05,0.945071,3.108021,43.747945,20.0,60.0,123.108021,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+CON-003,Sanitizer,L,consumable,5e-05,0.216295,0.035635,5.0,1.0,0.98,2.05,0.472536,1.55401,21.873973,10.0,30.0,61.55401,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+CON-004,Cleaning water,L,consumable,0.02,86.517985,14.253837,5.0,1.0,0.98,2.05,189.014237,621.604164,0,0,0,621.604164,N,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+CON-005,Coding ink,mL,consumable,0.002,8.651799,1.425384,5.0,1.0,0.98,2.05,18.901424,62.160416,830.058898,500.0,1000.0,2062.160416,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+CON-006,Gloves,pairs,consumable,0.002,8.651799,1.425384,5.0,1.0,0.98,2.05,18.901424,62.160416,535.800715,100.0,600.0,1262.160416,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+CON-007,Moulding starch top-up (recycled starch makeup),kg,consumable,0.0005,2.16295,0.356346,6.5,1.75,0.98,2.05,7.979962,22.039135,154.672343,25.0,175.0,372.039135,Y,"daily continuous (s,Q)",BOM v1.0 x M2 demand
+SP-001,Load cell,pcs,MRO,0,,,33.5,,,,1,1,,1.0,2,4,Y,event-driven min/max (min 1),equipment_material_links
+SP-002,Gasket,pcs,MRO,0,,,33.5,,,,1,1,,5.0,5.0,4,Y,event-driven min/max (min 1),equipment_material_links
+SP-003,Dosing tube,pcs,MRO,0,,,33.5,,,,1,1,,2.0,2,4,Y,event-driven min/max (min 1),equipment_material_links
+SP-004,Nozzle,pcs,MRO,0,,,33.5,,,,1,1,,2.0,2,4,Y,event-driven min/max (min 1),equipment_material_links
+SP-005,Filter,pcs,MRO,0,,,33.5,,,,1,1,,5.0,5.0,4,Y,event-driven min/max (min 1),equipment_material_links
+SP-006,Bearing,pcs,MRO,0,,,33.5,,,,1,1,,4.0,4.0,4,Y,event-driven min/max (min 1),equipment_material_links
+SP-007,Sealing jaw,pcs,MRO,0,,,33.5,,,,1,1,,1.0,2,4,Y,event-driven min/max (min 1),equipment_material_links
+SP-008,Sensor,pcs,MRO,0,,,33.5,,,,1,1,,1.0,2,4,Y,event-driven min/max (min 1),equipment_material_links
+SP-009,Roller,pcs,MRO,0,,,33.5,,,,1,1,,2.0,2,4,Y,event-driven min/max (min 1),equipment_material_links
+SP-010,Print head,pcs,MRO,0,,,33.5,,,,1,1,,1.0,2,4,Y,event-driven min/max (min 1),equipment_material_links

@@ -1,0 +1,9 @@
+site_id,site_name,city,province,role,provenance,record_type,department_id,department_name
+PLT-HUB,"Candyland confectionery unit, H.I.T.E. Hub (unit INFERRED)",Hub,Balochistan,manufacturing,REAL: IIL units at H.I.T.E. Hub (export catalogue); unit used for Chili Mili INFERRED,site,,
+WH-KHI,Karachi import receiving / port warehouse,Karachi,Sindh,import consolidation,ILLUSTRATIVE,site,,
+PLT-HUB,,,,raises BOM-driven PRs,,department,DEP-PP,Production Planning
+PLT-HUB,,,,raises MRO/spares PRs,,department,DEP-MNT,Maintenance
+PLT-HUB,,,,"RFQ, contracts, POs",,department,DEP-PROC,Procurement
+PLT-HUB,,,,"inspection, NCR, CAPA",,department,DEP-QA,Quality Assurance
+PLT-HUB,,,,GRN,,department,DEP-STR,Stores
+PLT-HUB,,,,"invoice match, payment",,department,DEP-FIN,Finance / AP
