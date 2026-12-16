@@ -19,16 +19,65 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+def _find_root():
+    """Walk up from this file until the folder that contains 'Milestone 4' is found."""
+    p = os.path.dirname(os.path.abspath(__file__))
+    while True:
+        if os.path.isdir(os.path.join(p, "Milestone 4")):
+            return p
+        parent = os.path.dirname(p)
+        if parent == p:
+            raise FileNotFoundError("Run this app inside the repository (folder 'Milestone 4' not found).")
+        p = parent
+
+
+ROOT = _find_root()
 M4 = os.path.join(ROOT, "Milestone 4", "Chili_Mili_Milestone4")
 INV = os.path.join(M4, "01_Inventory_v1.0")
 NET = os.path.join(ROOT, "03- Network Sourcing", "outputs")
-ML = os.path.join(ROOT, "05- Capstone", "ml")
+ML = os.path.dirname(os.path.abspath(__file__)).replace("control_tower", "ml")
 CUT = pd.Timestamp("2026-06-28")          # data cut-off ("today" in the dashboard)
 FORECAST_WAPE = 6.98                      # M1 best model, holdout WAPE % (01-Forecasting/README.md)
 DISCLAIMER = "Synthetic data calibrated to public information. Not Ismail Industries internal data."
 
-st.set_page_config(page_title="Chili Mili Control Tower", layout="wide")
+st.set_page_config(page_title="Chili Mili Control Tower", page_icon="🌶️", layout="wide")
+
+# ---------------------------------------------------------------- Chilli Milli theme (colours sampled from the brand artwork)
+PLUM, PLUM_DARK, CHILLI, CHILLI_ORANGE, MILI = "#92236C", "#641650", "#C42222", "#FF8F29", "#7EC143"
+MAGENTA, YELLOW, BLUE, CREAM = "#E30D7D", "#F6D804", "#3D56A5", "#FBF4F8"
+FLAME, MAROON, GOLD = CHILLI_ORANGE, PLUM_DARK, YELLOW            # aliases used by the charts below
+ASSETS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
+_HERE = os.path.dirname(os.path.abspath(__file__))
+_IMG = (".png", ".jpg", ".jpeg", ".webp")
+MASCOT = next((os.path.join(d, f) for d in (_HERE, ASSETS) if os.path.isdir(d)
+               for f in sorted(os.listdir(d)) if f.lower().endswith(_IMG)), None)   # first image next to app.py (or in assets/)
+MASCOT_CREDIT = "Chilli Milli characters © Candyland / Ismail Industries Ltd, used for academic purposes."
+st.markdown(f"""
+<style>
+  .stApp {{ background: {CREAM}; }}
+  [data-testid="stSidebar"] {{ background: {PLUM_DARK}; }}
+  [data-testid="stSidebar"] label, [data-testid="stSidebar"] p, [data-testid="stSidebar"] h1, [data-testid="stSidebar"] small,
+  [data-testid="stSidebar"] [data-testid="stSliderTickBarMin"], [data-testid="stSidebar"] [data-testid="stSliderTickBarMax"],
+  [data-testid="stSidebar"] [data-testid="stSliderThumbValue"] {{ color: #FFFFFF !important; }}
+  [data-testid="stSidebar"] [data-testid="stSelectbox"] [role="combobox"], [data-testid="stSidebar"] [data-testid="stSelectbox"] > div > div {{ background: #FFFFFF !important; }}
+  [data-testid="stSidebar"] [data-testid="stSelectbox"] div, [data-testid="stSidebar"] [data-testid="stSelectbox"] span,
+  [data-testid="stSidebar"] [data-testid="stSelectbox"] input {{ color: {PLUM_DARK} !important; -webkit-text-fill-color: {PLUM_DARK} !important; }}
+  [data-testid="stSidebar"] [data-testid="stSelectbox"] label, [data-testid="stSidebar"] [data-testid="stSelectbox"] label * {{ color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }}
+  .cm-stripe {{ display: flex; height: 8px; border-radius: 18px 18px 0 0; overflow: hidden; }}
+  .cm-stripe div {{ flex: 1; }}
+  .cm-hero {{ background: {PLUM}; border-radius: 0 0 18px 18px; padding: 20px 28px; margin-bottom: 14px; }}
+  .cm-hero h1 {{ color: #FFFFFF; margin: 0; font-size: 2.1rem; font-weight: 800; }}
+  .cm-hero .c {{ color: {CHILLI_ORANGE}; }} .cm-hero .m {{ color: {MILI}; }}
+  .cm-hero p  {{ color: #F7E3EF; margin: 4px 0 0 0; font-size: .95rem; }}
+  .cm-chip {{ display:inline-block; border-radius: 999px; padding: 2px 12px; font-weight: 700; font-size: .8rem; margin-right: 6px; }}
+  [data-testid="stMetric"] {{ background: #FFFFFF; border-top: 5px solid {PLUM}; border-radius: 0; padding: 12px 14px; }}
+  [data-testid="stMetricLabel"] p {{ color: {PLUM_DARK} !important; font-weight: 600; }}
+  [data-testid="stMetricValue"] {{ color: {PLUM}; font-weight: 800; }}
+  .stTabs [role="tab"] {{ background: #F3DDEA; border-radius: 10px 10px 0 0; padding: 8px 16px; color: {PLUM_DARK}; font-weight: 600; }}
+  .stTabs [role="tab"][aria-selected="true"] p {{ color: #FFFFFF !important; }}
+  .stTabs [role="tab"][aria-selected="true"] {{ background: {PLUM} !important; color: #FFFFFF !important; }}
+  h2, h3 {{ color: {PLUM_DARK} !important; }}
+</style>""", unsafe_allow_html=True)
 
 
 # ---------------------------------------------------------------- data
@@ -70,6 +119,8 @@ delay_mat = st.sidebar.selectbox("Critical material delayed", ["(none)"] + sorte
 delay_days = st.sidebar.slider("Delay of that material (days)", 0, 30, 0, 1)
 st.sidebar.divider()
 st.sidebar.caption(DISCLAIMER)
+if MASCOT:
+    st.sidebar.caption(MASCOT_CREDIT)
 
 Z = {0.90: 1.2816, 0.95: 1.6449, 0.98: 2.0537, 0.99: 2.3263}[service]
 
@@ -138,8 +189,20 @@ if delay_mat != "(none)" and delay_days > 0:
 ALERTS = pd.DataFrame(alerts[:7], columns=["Priority", "Owner", "What is happening", "Recommended action", "Impact"])
 
 # ---------------------------------------------------------------- layout
-st.title("Chili Mili Supply Chain Control Tower")
-st.caption(f"Ismail Industries Ltd · Candyland Chili Mili 18 g · data as at {CUT:%d %b %Y} · {DISCLAIMER}")
+HERO = f"""<div class="cm-stripe"><div style="background:{CHILLI_ORANGE}"></div><div style="background:{YELLOW}"></div>
+<div style="background:{MAGENTA}"></div><div style="background:{BLUE}"></div><div style="background:{MILI}"></div><div style="background:{CHILLI}"></div></div>
+<div class="cm-hero"><h1><span class="c">Chilli</span> <span class="m">Milli</span> · Supply Chain Control Tower</h1>
+<p><span class="cm-chip" style="background:{YELLOW};color:{PLUM_DARK}">Ismail Industries Ltd</span>
+<span class="cm-chip" style="background:{CHILLI};color:#fff">Candyland Chili Mili 18 g</span>
+<span class="cm-chip" style="background:{MILI};color:#24400D">Data as at {CUT:%d %b %Y}</span></p>
+<p>From raw material to retail shelf · {DISCLAIMER}</p></div>"""
+if MASCOT:
+    h_txt, h_img = st.columns([5, 1], vertical_alignment="center")
+    h_txt.markdown(HERO, unsafe_allow_html=True)
+    h_img.image(MASCOT, width="stretch")
+    h_img.caption(MASCOT_CREDIT)
+else:
+    st.markdown(HERO, unsafe_allow_html=True)
 if demand_up or lead_up or service != 0.98 or delay_days:
     st.warning(f"SCENARIO ACTIVE: demand {demand_up:+d}% · lead time +{lead_up}d · service {service:.0%}"
                + (f" · {delay_mat} delayed {delay_days}d" if delay_days and delay_mat != '(none)' else ""))
@@ -163,7 +226,7 @@ with ceo:
     st.dataframe(ALERTS, hide_index=True, width="stretch")
     st.subheader("Why: production lost to material stockouts (diagnostic)")
     lost = SO.dropna(subset=["lost_production_pouches"]).groupby("material_id").lost_production_pouches.sum().sort_values(ascending=False).head(8).reset_index()
-    st.altair_chart(alt.Chart(lost).mark_bar().encode(x=alt.X("lost_production_pouches", title="Pouches of production lost (3 yrs)"),
+    st.altair_chart(alt.Chart(lost).mark_bar(color=CHILLI, cornerRadiusEnd=4).encode(x=alt.X("lost_production_pouches", title="Pouches of production lost (3 yrs)"),
                     y=alt.Y("material_id", sort="-x", title=None), tooltip=list(lost.columns)), width="stretch")
     st.caption("Customer fill rate stays high because finished-goods stock absorbs the shortfalls; the cost shows up as lost production days.")
 
@@ -176,7 +239,7 @@ with proc:
     left, right = st.columns(2)
     sp = F.groupby("category").committed_spend_PKR.sum().sort_values(ascending=False).head(10).reset_index()
     left.markdown("**Spend by supplier category (PKR)**")
-    left.altair_chart(alt.Chart(sp).mark_bar().encode(x=alt.X("committed_spend_PKR", title="PKR"), y=alt.Y("category", sort="-x", title=None)), width="stretch")
+    left.altair_chart(alt.Chart(sp).mark_bar(color=PLUM, cornerRadiusEnd=4).encode(x=alt.X("committed_spend_PKR", title="PKR"), y=alt.Y("category", sort="-x", title=None)), width="stretch")
     right.markdown("**Supplier risk ranking (lowest score first)**")
     right.dataframe(SCORE.sort_values("score_0_100")[["supplier_name", "category", "spend_PKR", "otif_pct", "quality_accept_pct", "score_0_100", "grade"]]
                     .head(10).round(1), hide_index=True, width="stretch")
