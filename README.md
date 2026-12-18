@@ -36,7 +36,7 @@ Each milestone builds on the previous one: the forecast from Milestone 1 drives 
 | 3 | [**Distribution Network**](03-%20Network%20Sourcing) | Is the current 6-DC network the cheapest way to serve demand? | Keep **3 of 6 DCs**, save **PKR 564k/yr (4.3%)** | [🔴 Live dashboard](https://syeda-ayesha1126.github.io/supply_chain_analytics-_IBA/03-%20Network%20Sourcing/dashboards/Distribution_Dashboards_interactive.html) |
 | 4 | [**Procurement Analytics**](Milestone%204/Chili_Mili_Milestone4) | Where is procure-to-pay losing time, money and reliability? | OTIF **84.8%**, PKR **7.38m** off-contract spend, **111/111** validation checks pass | [Folder](Milestone%204/Chili_Mili_Milestone4) |
 | 5 | [**Risk & ESG**](04-%20Risk-ESG) | What are the main supply risks, and what does the supply chain cost the environment? | Cheapest network adds **+1.6% freight CO₂e**; 1.43 t plastic film/yr; 9-risk register | [Notebook](04-%20Risk-ESG/01_Risk_ESG_Indicators.ipynb) |
-| 6 | [**Capstone: Control Tower**](05-%20Capstone) | What should management do now? | 4 dashboards, 5 live scenarios, ≤7 priority actions; ML tested honestly | [🔴 Live app](LIVE_APP_URL) |
+| 6 | [**Capstone: Control Tower**](05-%20Capstone) | What should management do now? | 4 dashboards, 5 live scenarios, ≤7 priority actions; ML tested honestly | [🔴 Live app](https://syeda-ayesha1126-supply-chai-05-capstonecontrol-towerapp-np6cd9.streamlit.app/) |
 
 ```
  Forecast demand ──▶ Inventory policy ──▶ Network design ──▶ Procurement (BOM → POs) ──▶ Risk & ESG ──▶ Control Tower
