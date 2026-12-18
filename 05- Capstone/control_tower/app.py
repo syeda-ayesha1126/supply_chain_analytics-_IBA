@@ -124,86 +124,200 @@ F, KPI, SCORE, SEG, POL, MI, SO, PROD, FG, NET, SCEN, REG = load()
 k = lambda name: float(KPI.loc[KPI.kpi.str.strip() == name, "value"].iloc[0])
 pkr = lambda v: f"PKR {v / 1e6:,.2f}m"
 
-# ---------------------------------------------------------------- scenario sidebar
+# ---------------------------------------------------------------- extra styling for cards
+GREEN_T, RED_T, AMBER_T = "#2F6B0E", "#A51C1C", "#8A6A00"
+RAG = {"red": (CHILLI, "Act now"), "amber": ("#E3A600", "Watch"), "green": (MILI, "On track"), "grey": ("#9C8A96", "Info")}
+st.markdown(f"""<style>
+ .kpi {{ background:#fff; border-radius:12px; padding:14px 16px; border:1px solid #EFDDE8; height:100%; }}
+ .kpi .lab {{ color:{PLUM_DARK}; font-weight:600; font-size:.88rem; }}
+ .kpi .val {{ color:#3D0C30; font-weight:800; font-size:1.9rem; line-height:1.15; margin:4px 0; }}
+ .kpi .tgt {{ color:#6B5563; font-size:.8rem; }}
+ .dot {{ display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:6px; }}
+ .pill {{ display:inline-block; border-radius:999px; padding:1px 9px; font-size:.72rem; font-weight:700; color:#fff; float:right; }}
+ .q {{ display:flex; align-items:center; gap:10px; margin:18px 0 8px; }}
+ .q .n {{ background:{PLUM}; color:#fff; border-radius:8px; padding:2px 10px; font-weight:800; }}
+ .q .t {{ color:{PLUM_DARK}; font-weight:800; font-size:1.25rem; }}
+ .q .s {{ color:#6B5563; font-size:.9rem; }}
+ .alert {{ background:#fff; border-radius:12px; padding:12px 14px; border:1px solid #EFDDE8; border-left:7px solid; margin-bottom:10px; }}
+ .alert .h {{ font-weight:700; color:#3D0C30; }} .alert .a {{ color:#3D0C30; margin-top:4px; }}
+ .alert .m {{ color:#6B5563; font-size:.8rem; margin-top:6px; }}
+ .delta {{ background:#fff; border-radius:12px; padding:10px 12px; border:2px dashed {PLUM}; }}
+ .delta .lab {{ color:{PLUM_DARK}; font-size:.8rem; font-weight:600; }}
+ .delta .v {{ color:#3D0C30; font-size:1.05rem; font-weight:700; }}
+ [data-testid="stSidebar"] .stButton button {{ background:#FFFFFF; border:0; }}
+ [data-testid="stSidebar"] .stButton button p {{ color:{PLUM_DARK} !important; font-weight:700; }}
+ [data-testid="stSidebar"] .stButton button:hover {{ background:{YELLOW}; }}
+ .up {{ color:{RED_T}; }} .down {{ color:{GREEN_T}; }}
+</style>""", unsafe_allow_html=True)
+
+
+def kpi(col, label, value, target, rag):
+    c, word = RAG[rag]
+    col.markdown(f"""<div class="kpi"><div class="lab"><span class="dot" style="background:{c}"></span>{label}
+    <span class="pill" style="background:{c}">{word}</span></div><div class="val">{value}</div>
+    <div class="tgt">{target}</div></div>""", unsafe_allow_html=True)
+
+
+def question(n, title, sub):
+    st.markdown(f'<div class="q"><span class="n">{n}</span><span class="t">{title}</span><span class="s">{sub}</span></div>',
+                unsafe_allow_html=True)
+
+
+def alert_card(col, prio, owner, what, action, impact):
+    c = {"High": CHILLI, "Medium": "#E3A600", "Low": MILI}[prio]
+    col.markdown(f"""<div class="alert" style="border-left-color:{c}"><div class="h">
+    <span class="pill" style="background:{c};float:none;margin-right:6px">{prio}</span>{what}</div>
+    <div class="a">&#10140; {action}</div><div class="m">Owner: {owner} &nbsp;·&nbsp; Impact: {impact}</div></div>""",
+                 unsafe_allow_html=True)
+
+
+def table(df, **fmt):
+    """Dataframe with friendly number formats: fmt maps column -> format string."""
+    cfg = {c: st.column_config.NumberColumn(c, format=f) for c, f in fmt.items()}
+    return st.dataframe(df, hide_index=True, width="stretch", column_config=cfg)
+
+
+# ---------------------------------------------------------------- scenario presets (the five guideline scenarios)
+DEFAULTS = {"dem": 0, "lead": 0, "svc": 0.98, "svc_bc": 0.98, "q_bc": 0, "dmat": "(none)", "ddays": 0, "focus5": False}
+for key, v in DEFAULTS.items():
+    st.session_state.setdefault(key, v)
+PRESETS = {
+    "1 · Demand +20%": {"dem": 20},
+    "2 · Lead time +7 days": {"lead": 7},
+    "3 · Five POs need attention": {"focus5": True},
+    "4 · Inventory −10%": {"svc_bc": 0.90, "q_bc": -30},
+    "5 · Gelatin delayed 30 days": {"dmat": "RM-003", "ddays": 30},
+}
+
+
+def apply(name):
+    for key, v in DEFAULTS.items():
+        st.session_state[key] = v
+    for key, v in PRESETS.get(name, {}).items():
+        st.session_state[key] = v
+    st.session_state["active"] = name
+
+
 st.sidebar.title("Executive Decision Challenge")
-st.sidebar.caption("Move a lever; every view and alert recalculates.")
-demand_up = st.sidebar.slider("Demand change %", -20, 40, 0, 5)
-lead_up = st.sidebar.slider("Supplier lead time + days", 0, 21, 0, 1)
-service = st.sidebar.select_slider("Target service level (safety stock)", [0.90, 0.95, 0.98, 0.99], value=0.98)
-delay_mat = st.sidebar.selectbox("Critical material delayed", ["(none)"] + sorted(POL[POL.procured == "Y"].material_id))
-delay_days = st.sidebar.slider("Delay of that material (days)", 0, 30, 0, 1)
+st.sidebar.caption("Pick a guideline scenario, or move the levers yourself.")
+for name in PRESETS:
+    st.sidebar.button(name, on_click=apply, args=(name,), width="stretch")
+st.sidebar.button("↺ Reset to base case", on_click=apply, args=("",), width="stretch")
+st.sidebar.divider()
+st.sidebar.slider("Demand change %", -20, 40, step=5, key="dem")
+st.sidebar.slider("Supplier lead time + days", 0, 21, step=1, key="lead")
+st.sidebar.select_slider("Service level, A-class materials", [0.90, 0.95, 0.98, 0.99], key="svc")
+st.sidebar.select_slider("Service level, B/C-class materials", [0.90, 0.95, 0.98, 0.99], key="svc_bc")
+st.sidebar.slider("Order size change, B/C materials %", -50, 0, step=10, key="q_bc")
+st.sidebar.selectbox("Critical material delayed", ["(none)"] + sorted(POL[POL.procured == "Y"].material_id), key="dmat")
+st.sidebar.slider("Delay of that material (days)", 0, 30, step=1, key="ddays")
 st.sidebar.divider()
 st.sidebar.caption(DISCLAIMER)
 if MASCOT:
     st.sidebar.caption(MASCOT_CREDIT)
+S = st.session_state
+ZMAP = {0.90: 1.2816, 0.95: 1.6449, 0.98: 2.0537, 0.99: 2.3263}
 
-Z = {0.90: 1.2816, 0.95: 1.6449, 0.98: 2.0537, 0.99: 2.3263}[service]
-
-# ---------------------------------------------------------------- inventory engine (recomputed live)
+# ---------------------------------------------------------------- inventory engine (one function -> base case and scenario)
+mm_crit = pd.read_csv(os.path.join(M4, "data", "materials_machines.csv"))[["material_id", "criticality_class"]]
 last = MI[MI.date == MI.date.max()][["material_id", "closing_qty", "on_order_qty", "std_cost_PKR"]]
-P = POL[(POL.procured == "Y") & (POL.type != "MRO")].merge(last, on="material_id")
-d = P.avg_daily_usage * (1 + demand_up / 100)
-sd = P.sd_daily_usage * (1 + demand_up / 100)
-L = P.lead_mean_days + lead_up
-P["safety_stock_new"] = Z * np.sqrt(L * sd ** 2 + d ** 2 * P.lead_sd_days ** 2)
-P["ROP_new"] = d * L + P.safety_stock_new
-P["daily_use_new"] = d
-P["position"] = P.closing_qty + P.on_order_qty
-P["days_cover"] = P.closing_qty / d
-P["below_ROP"] = P.position < P.ROP_new
-P["order_now_qty"] = np.where(P.below_ROP, np.maximum(P.order_qty, P.ROP_new - P.position + P.order_qty), 0)
-base_inv = ((P.safety_stock + P.order_qty / 2) * P.std_cost_PKR).sum()
-new_inv = ((P.safety_stock_new + P.order_qty / 2) * P.std_cost_PKR).sum()
-pouches_per_day = 1 / P.set_index("material_id").gross_factor_per_pouch * P.set_index("material_id").avg_daily_usage
-pouches_per_day = float(pouches_per_day.median()) * (1 + demand_up / 100)
+BASE_P = POL[(POL.procured == "Y") & (POL.type != "MRO")].merge(last, on="material_id").merge(mm_crit, on="material_id", how="left")
+BASE_P["criticality_class"] = BASE_P.criticality_class.fillna("C")
 
-# ---------------------------------------------------------------- procurement facts at cut-off
+
+def engine(dem=0, lead=0, svc=0.98, svc_bc=0.98, q_bc=0, dmat="(none)", ddays=0):
+    P = BASE_P.copy()
+    is_a = P.criticality_class == "A"
+    z = np.where(is_a, ZMAP[svc], ZMAP[svc_bc])
+    P["d"] = P.avg_daily_usage * (1 + dem / 100)
+    sd = P.sd_daily_usage * (1 + dem / 100)
+    P["L"] = P.lead_mean_days + lead
+    P["SS"] = z * np.sqrt(P.L * sd ** 2 + P.d ** 2 * P.lead_sd_days ** 2)
+    P["ROP"] = P.d * P.L + P.SS
+    P["Q"] = np.where(is_a, P.order_qty, P.order_qty * (1 + q_bc / 100))
+    P["position"] = P.closing_qty + P.on_order_qty
+    P["days_cover"] = P.closing_qty / P.d
+    P["status"] = np.select(
+        [(P.closing_qty < P.SS) & (P.on_order_qty > 0), P.position < P.ROP, P.closing_qty < P.ROP],
+        ["Expedite incoming PO", "Order now", "Watch"], "OK")
+    P["order_qty_now"] = np.where(P.status == "Order now", np.maximum(P.Q, P.ROP - P.position + P.Q), 0)
+    P["inv_value"] = (P.SS + P.Q / 2) * P.std_cost_PKR
+    pouches_day = float((P.avg_daily_usage / P.gross_factor_per_pouch).median()) * (1 + dem / 100)
+    lost = 0.0
+    if dmat != "(none)" and ddays > 0:
+        r = P[P.material_id == dmat]
+        if len(r):
+            lost = max(0.0, ddays - float(r.days_cover.iloc[0])) * pouches_day
+    m = {"inv": P.inv_value.sum(), "action": int((P.status.isin(["Expedite incoming PO", "Order now"])).sum()),
+         "cash": float((P.order_qty_now * P.std_cost_PKR).sum()), "lost": lost,
+         "gel_cover": float(P.loc[P.material_id == "RM-003", "days_cover"].iloc[0])}
+    return P, m
+
+
+BASE, MB = engine()
+P, MS = engine(S.dem, S.lead, S.svc, S.svc_bc, S.q_bc, S.dmat, S.ddays)
+scenario_on = any(S[k_] != v for k_, v in DEFAULTS.items())
+
+# ---------------------------------------------------------------- facts used across views
 open_ = F[F.line_status != "closed"].copy()
 open_["days_overdue"] = (CUT - open_.promised_date).dt.days
 stale = open_[open_.days_overdue > 90]
-recent_late = open_[(open_.days_overdue > 0) & (open_.days_overdue <= 90)]
-not_due = open_[open_.days_overdue <= 0]
 otif = k("OTIF")
 off_contract = k("Off-contract (maverick) spend")
 top5 = k("Top-5 supplier spend share")
+fg_fill = FG.shipped_pouches.sum() / FG.demand_pouches.sum()
+attain = PROD.completed_pouches.sum() / PROD.planned_pouches.sum()
+net_fill = SCEN.loc[(SCEN.scenario_id == "S2") & (SCEN.status == "Optimal"), "fill_rate"].min()
 
-# ---------------------------------------------------------------- alerts (business rules)
+if REG is not None:
+    R = REG.copy()
+    R["days_overdue"] = (CUT - R.promised_date).dt.days
+    R["Priority"] = np.select([R.days_overdue > 90, (R.days_overdue > 0) & (R.criticality_class == "A"), R.days_overdue > 0],
+                              ["1 Clean up (stale)", "2 Expedite (A-class, late)", "3 Chase (late)"], "4 Monitor (not due)")
+    TOP5 = (R[(R.days_overdue > 0) & (R.days_overdue <= 90)]
+            .sort_values(["criticality_class", "line_value_PKR"], ascending=[True, False]).head(5))
+else:
+    R = TOP5 = None
+
+# ---------------------------------------------------------------- alerts (business rules, max 7)
 alerts = []
+if S.dmat != "(none)" and S.ddays > 0:
+    r = P[P.material_id == S.dmat].iloc[0]
+    alerts.append(("High" if MS["lost"] > 0 else "Low", "Supply Planning",
+                   f"{r['name']} ({S.dmat}) delayed {S.ddays} days; stock covers {r.days_cover:.0f} days",
+                   "Air-freight the open PO, call the second supplier, re-sequence production" if MS["lost"] > 0 else "Absorbed by stock; monitor daily",
+                   f"~{MS['lost']:,.0f} pouches of production at risk" if MS["lost"] > 0 else "No production loss"))
+exp = P[P.status == "Expedite incoming PO"]
+if len(exp):
+    alerts.append(("High", "Procurement", f"Stock below safety level with a PO in transit: {', '.join(exp.name)}",
+                   "Confirm dispatch / ASN with the supplier today and expedite", "Line-stop risk on an A-class material"))
+orders = P[P.status == "Order now"]
+if len(orders):
+    alerts.append(("High", "Inventory", f"{len(orders)} materials below reorder point: {', '.join(orders.name.head(4))}",
+                   "Release replenishment POs (Inventory view lists quantities)", f"PKR {MS['cash'] / 1e6:,.2f}m to order"))
 if len(stale):
-    alerts.append(("High", "Procurement", f"{len(stale)} open PO lines are >90 days past promise ({pkr(stale.committed_spend_PKR.sum())})",
-                   "Clean up: cancel or re-confirm; open-commitment figure is overstated", f"{pkr(stale.committed_spend_PKR.sum())} commitment to verify"))
-low = P[P.below_ROP]
-if len(low):
-    crit = ", ".join(low.material_id.head(6))
-    alerts.append(("High" if (low.days_cover < L[low.index]).any() else "Medium", "Inventory",
-                   f"{len(low)} materials at/below reorder point ({crit})", "Release replenishment POs now (see Inventory view)",
-                   pkr((low.order_now_qty * low.std_cost_PKR).sum()) + " to order"))
-thin = P[P.closing_qty < P.safety_stock_new]
-if len(thin):
-    alerts.append(("High", "Inventory", f"Physical stock below safety stock: {', '.join(thin.material_id)}",
-                   "Expedite open PO / confirm ASN today", "Production stop risk"))
-if otif < 90:
-    alerts.append(("Medium", "Procurement", f"Supplier OTIF {otif:.1f}% vs 90% rule", "Supplier reviews for bottom-5 scorecard suppliers", "—"))
+    alerts.append(("High", "Procurement", f"{len(stale)} open PO lines are more than 90 days past their promised date",
+                   "Cancel or re-confirm each line; open commitments are overstated", f"PKR {stale.committed_spend_PKR.sum() / 1e6:,.2f}m to verify"))
+if S.focus5 and TOP5 is not None:
+    alerts.append(("High", "Procurement", "Five recently late PO lines on A-class materials",
+                   "Call each supplier today (list in Predictive Risk view)", f"PKR {TOP5.line_value_PKR.sum() / 1e3:,.0f}k of material"))
 if top5 > 50:
-    alerts.append(("Medium", "Procurement / CPO", f"Top-5 suppliers hold {top5:.1f}% of spend; gelatin top supplier share 73%",
-                   "Qualify a second gelatin source (Kraljic: Strategic)", "Continuity of A-class material"))
+    alerts.append(("Medium", "CPO", f"Gelatin: top supplier holds 73% of category spend; top 5 suppliers hold {top5:.0f}% overall",
+                   "Qualify a second gelatin supplier (Kraljic: strategic)", "Continuity of the main gelling agent"))
+if otif < 90:
+    alerts.append(("Medium", "Procurement", f"Supplier OTIF {otif:.1f}% against a 95% target",
+                   "Quarterly reviews with the five lowest-scoring suppliers", "Fewer late receipts and lost production days"))
 if off_contract > 5:
-    alerts.append(("Medium", "Procurement", f"Off-contract spend PKR {off_contract:.2f}m (premium PKR {k('Off-contract price premium paid'):.2f}m)",
-                   "Enforce contract releases; block non-contract POs > threshold", f"PKR {k('Off-contract price premium paid'):.2f}m avoidable"))
-infeasible = SCEN[(SCEN.scenario_id == "S4") & (SCEN.status == "Infeasible")]
-if len(infeasible):
-    alerts.append(("Medium", "COO / Distribution", "Recommended 3-DC network has no feasible plan if one DC is lost",
-                   "Keep a standby 3PL/4th-DC agreement before closing DCs", f"Saving PKR {NET['saving'] / 1e3:,.0f}k/yr at risk"))
-if delay_mat != "(none)" and delay_days > 0:
-    row = P[P.material_id == delay_mat].iloc[0]
-    gap = max(0.0, delay_days - row.days_cover)
-    alerts.insert(0, ("High" if gap > 0 else "Low", "Supply Planning",
-                      f"{delay_mat} {row['name']} delayed {delay_days}d; stock covers {row.days_cover:.1f}d",
-                      "Air-freight / alternate supplier / re-sequence production" if gap > 0 else "Absorbed by stock – monitor",
-                      f"~{gap * pouches_per_day:,.0f} pouches at risk" if gap > 0 else "No production loss"))
-ALERTS = pd.DataFrame(alerts[:7], columns=["Priority", "Owner", "What is happening", "Recommended action", "Impact"])
+    alerts.append(("Medium", "Procurement", f"Off-contract spend PKR {off_contract:.2f}m",
+                   "Route purchases through contracts; block non-contract POs above a threshold",
+                   f"PKR {k('Off-contract price premium paid'):.2f}m premium avoidable"))
+if (SCEN.scenario_id.eq("S4") & SCEN.status.eq("Infeasible")).any():
+    alerts.append(("Medium", "COO", "Recommended 3-DC network has no feasible plan if one DC is lost",
+                   "Sign a standby 3PL / 4th-DC agreement before closing DCs", f"PKR {NET['saving'] / 1e3:,.0f}k/yr saving at risk"))
+order = {"High": 0, "Medium": 1, "Low": 2}
+ALERTS = sorted(alerts, key=lambda a: order[a[0]])[:7]
 
-# ---------------------------------------------------------------- layout
+# ---------------------------------------------------------------- header
 HERO = f"""<div class="cm-stripe"><div style="background:{CHILLI_ORANGE}"></div><div style="background:{YELLOW}"></div>
 <div style="background:{MAGENTA}"></div><div style="background:{BLUE}"></div><div style="background:{MILI}"></div><div style="background:{CHILLI}"></div></div>
 <div class="cm-hero"><h1><span class="c">Chilli</span> <span class="m">Milli</span> · Supply Chain Control Tower</h1>
@@ -218,95 +332,251 @@ if MASCOT:
     h_img.caption(MASCOT_CREDIT)
 else:
     st.markdown(HERO, unsafe_allow_html=True)
-if demand_up or lead_up or service != 0.98 or delay_days:
-    st.warning(f"SCENARIO ACTIVE: demand {demand_up:+d}% · lead time +{lead_up}d · service {service:.0%}"
-               + (f" · {delay_mat} delayed {delay_days}d" if delay_days and delay_mat != '(none)' else ""))
+
+
+def delta_box(col, label, before, after, fmt, worse_if_up=True, suffix=""):
+    diff = after - before
+    cls = "" if abs(diff) < 1e-9 else ("up" if (diff > 0) == worse_if_up else "down")
+    arrow = "" if not cls else ("▲" if diff > 0 else "▼")
+    col.markdown(f'<div class="delta"><div class="lab">{label}</div><div class="v">{fmt(before)} → '
+                 f'<span class="{cls}">{fmt(after)} {arrow}</span>{suffix}</div></div>', unsafe_allow_html=True)
+
+
+if scenario_on:
+    name = S.get("active") or "Custom scenario"
+    st.markdown(f"#### Scenario running: {name}")
+    c = st.columns(5)
+    delta_box(c[0], "Inventory value (PKR)", MB["inv"], MS["inv"], lambda v: f"{v / 1e6:,.2f}m",
+              suffix=f" ({(MS['inv'] / MB['inv'] - 1) * 100:+.1f}%)")
+    delta_box(c[1], "Materials needing action", MB["action"], MS["action"], lambda v: f"{v:.0f}")
+    delta_box(c[2], "Cash to order now (PKR)", MB["cash"], MS["cash"], lambda v: f"{v / 1e6:,.2f}m")
+    delta_box(c[3], "Production at risk (pouches)", MB["lost"], MS["lost"], lambda v: f"{v:,.0f}")
+    if S.dem >= 20:
+        delta_box(c[4], "Network fill rate (MILP)", 0.970, net_fill, lambda v: f"{v:.1%}", worse_if_up=False)
+    else:
+        delta_box(c[4], "Gelatin days of cover", MB["gel_cover"], MS["gel_cover"], lambda v: f"{v:.1f}", worse_if_up=False)
 
 ceo, proc, inv, risk, net = st.tabs(["CEO / COO", "Procurement & Suppliers", "Inventory & Production", "Predictive Risk", "Network"])
 
+# ================================================================ CEO / COO
 with ceo:
-    st.subheader("60-second view")
-    c = st.columns(4)
-    c[0].metric("Procurement spend (24 m, ex-tax)", pkr(k("Committed spend") * 1e6))
-    c[1].metric("Supplier OTIF", f"{otif:.1f}%", f"{otif - 95:.1f} pp vs 95% target")
-    c[2].metric("Forecast accuracy (100 − WAPE)", f"{100 - FORECAST_WAPE:.1f}%")
-    fg_fill = FG.shipped_pouches.sum() / FG.demand_pouches.sum()
-    c[3].metric("Customer fill rate (FG)", f"{fg_fill:.1%}")
-    c = st.columns(4)
-    c[0].metric("Safety + cycle stock value", pkr(new_inv), f"{(new_inv / base_inv - 1) * 100:+.1f}% vs base", delta_color="inverse")
-    c[1].metric("Materials below reorder point", int(P.below_ROP.sum()))
-    c[2].metric("Stale open POs (>90 d late)", len(stale))
-    c[3].metric("Network saving (MILP)", f"PKR {NET['saving'] / 1e3:,.0f}k/yr", f"{NET['saving_pct']:.1%}")
-    st.subheader("Priority alerts and actions")
-    st.dataframe(ALERTS, hide_index=True, width="stretch")
-    st.subheader("Why: production lost to material stockouts (diagnostic)")
-    lost = SO.dropna(subset=["lost_production_pouches"]).groupby("material_id").lost_production_pouches.sum().sort_values(ascending=False).head(8).reset_index()
-    lost = lost.merge(POL[["material_id", "name"]], on="material_id", how="left")
-    lost["material"] = lost.material_id + " " + lost.name.fillna("")
-    lost["k_pouches"] = lost.lost_production_pouches / 1000
-    st.altair_chart(bar(lost, "k_pouches", "material", CHILLI, "Thousand pouches of production lost (3 yrs)"), width="stretch", theme=None)
-    st.caption("Customer fill rate stays high because finished-goods stock absorbs the shortfalls; the cost shows up as lost production days.")
+    question("1", "What is happening?", "descriptive · six KPIs against target")
+    c = st.columns(3)
+    kpi(c[0], "Customer fill rate", f"{fg_fill:.1%}", "Target ≥ 98%", "green" if fg_fill >= .98 else "red")
+    kpi(c[1], "Supplier OTIF", f"{otif:.1f}%", "Target ≥ 95% · red below 90%", "red" if otif < 90 else "amber" if otif < 95 else "green")
+    kpi(c[2], "Forecast accuracy (100 − WAPE)", f"{100 - FORECAST_WAPE:.1f}%", "Target ≥ 90% · M1 holdout", "green")
+    c = st.columns(3)
+    kpi(c[0], "Production plan attainment", f"{attain:.1%}", "Target ≥ 95% · completed ÷ planned, 3 yrs", "red" if attain < .9 else "amber")
+    kpi(c[1], "Materials needing action", f"{MS['action']}", "Target 0 · expedite or order now", "red" if MS["action"] else "green")
+    kpi(c[2], "Stale open POs (> 90 days late)", f"{len(stale)}", f"Target 0 · PKR {stale.committed_spend_PKR.sum() / 1e6:,.2f}m", "red" if len(stale) else "green")
 
+    question("2", "Why is it happening?", "diagnostic · where production is lost")
+    left, right = st.columns([3, 2])
+    lost = (SO.dropna(subset=["lost_production_pouches"]).groupby("material_id").lost_production_pouches.sum()
+            .sort_values(ascending=False).head(6).reset_index().merge(POL[["material_id", "name"]], on="material_id", how="left"))
+    lost["material"] = lost.name.fillna(lost.material_id)
+    lost["k_pouches"] = lost.lost_production_pouches / 1000
+    left.altair_chart(bar(lost, "k_pouches", "material", CHILLI, "Thousand pouches of production lost (3 yrs)"), width="stretch", theme=None)
+    right.markdown(f"""
+- Customers stay served (**{fg_fill:.0%}** fill rate) because finished-goods stock absorbs the shocks.
+- The cost is hidden in the factory: only **{attain:.0%}** of planned pouches were made.
+- **Glucose syrup** shortages alone cost about **{lost.k_pouches.iloc[0]:,.0f}k pouches**, more than the next two materials combined.
+- Root causes: supplier OTIF **{otif:.1f}%**, and **{len(stale)}** dead POs that make the open-order book look healthier than it is.
+""")
+
+    question("3", "What is likely to happen?", "predictive · move a scenario in the sidebar")
+    if scenario_on:
+        st.markdown(f"Under **{S.get('active') or 'this custom scenario'}**: inventory changes **{(MS['inv'] / MB['inv'] - 1) * 100:+.1f}%**, "
+                    f"**{MS['action']}** materials need action (base {MB['action']}), "
+                    f"**PKR {MS['cash'] / 1e6:,.2f}m** must be ordered now"
+                    + (f", and about **{MS['lost']:,.0f} pouches** of production are at risk." if MS["lost"] else ".")
+                    + (f" The MILP shows fill rate falling to **{net_fill:.0%}** because the plant runs out of capacity." if S.dem >= 20 else ""))
+    else:
+        st.markdown("Base case: no material is projected to breach its reorder point before the next receipt, but **printed film** has "
+                    "almost no stock on the shelf and depends on one PO in transit. Try the five scenario buttons in the sidebar.")
+    st.caption("The PO-delay model was tested honestly and found no reliable signal (AUC 0.53), so forward-looking risk here comes from "
+               "inventory and scenario logic, not from ML.")
+
+    question("4", "What should management do?", f"prescriptive · {len(ALERTS)} priority actions")
+    cols = st.columns(2)
+    for i, a in enumerate(ALERTS):
+        alert_card(cols[i % 2], *a)
+
+# ================================================================ PROCUREMENT
 with proc:
     c = st.columns(4)
-    c[0].metric("Median PR → PO", f"{k('Median PR to PO issue'):.0f} days")
-    c[1].metric("On-time delivery", f"{k('On-time delivery'):.1f}%")
-    c[2].metric("PPV vs standard", f"PKR {k('PPV vs BOM v1.0 standard'):.2f}m", f"{k('PPV % of standard'):.1f}%", delta_color="inverse")
-    c[3].metric("3-way match exceptions", f"{k('3-way match exception rate'):.1f}%")
+    kpi(c[0], "Median PR → PO", f"{k('Median PR to PO issue'):.0f} days", "Target ≤ 5 days", "green")
+    kpi(c[1], "On-time delivery", f"{k('On-time delivery'):.1f}%", "Target ≥ 95%", "amber" if k("On-time delivery") >= 85 else "red")
+    kpi(c[2], "Price variance vs standard", f"PKR {k('PPV vs BOM v1.0 standard'):.2f}m", f"{k('PPV % of standard'):.1f}% above standard cost", "amber")
+    kpi(c[3], "3-way match exceptions", f"{k('3-way match exception rate'):.1f}%", "Target ≤ 5%", "amber")
+
+    closed = F[F.last_grn_date.notna()].copy()
+    closed["month"] = closed.last_grn_date.dt.to_period("M").dt.to_timestamp()
+    trend = closed.groupby("month").agg(otif=("otif_flag", lambda x: (x == "Y").mean() * 100)).reset_index()
+    line = alt.Chart(trend).mark_line(color=PLUM, point=alt.OverlayMarkDef(color=PLUM, size=40), strokeWidth=3).encode(
+        x=alt.X("month:T", title=None, axis=alt.Axis(format="%b %y")),
+        y=alt.Y("otif:Q", title="OTIF %", scale=alt.Scale(domain=[70, 100])),
+        tooltip=[alt.Tooltip("month:T", format="%b %Y"), alt.Tooltip("otif:Q", format=".1f")])
+    target = alt.Chart(pd.DataFrame({"y": [95]})).mark_rule(color=MILI, strokeDash=[6, 4], strokeWidth=2).encode(y="y:Q")
     left, right = st.columns(2)
-    sp = F.groupby("category").committed_spend_PKR.sum().sort_values(ascending=False).head(10).reset_index()
-    left.markdown("**Spend by supplier category (PKR)**")
-    left.altair_chart(bar(sp.assign(spend_PKR_m=sp.committed_spend_PKR / 1e6), "spend_PKR_m", "category", PLUM, "PKR million"), width="stretch", theme=None)
-    right.markdown("**Supplier risk ranking (lowest score first)**")
-    right.dataframe(SCORE.sort_values("score_0_100")[["supplier_name", "category", "spend_PKR", "otif_pct", "quality_accept_pct", "score_0_100", "grade"]]
-                    .head(10).round(1), hide_index=True, width="stretch")
-    st.markdown("**Open PO lines by age vs promised date**")
-    bins = pd.cut(open_.days_overdue, [-999, 0, 30, 90, 365, 9999], labels=["not yet due", "1–30 d late", "31–90 d late", "91–365 d late", ">1 yr late"])
-    st.dataframe(open_.groupby(bins, observed=False).agg(lines=("po_line_id", "count"), value_PKR=("committed_spend_PKR", "sum")).round(0), width="stretch")
-    st.markdown("**Kraljic segmentation and recommended sourcing strategy**")
-    st.dataframe(SEG[["material_id", "name", "spend_share_pct", "supply_risk_0_100", "kraljic_segment", "recommended_strategy"]].round(1), hide_index=True, width="stretch")
+    left.markdown("**Monthly supplier OTIF vs 95% target**")
+    left.altair_chart((line + target).properties(height=300, background="#FFFFFF", padding={"left": 10, "right": 18, "top": 10, "bottom": 10})
+                      .configure_axis(labelColor="#3D0C30", titleColor=PLUM_DARK, gridColor="#EFE3EA")
+                      .configure_view(stroke=None), width="stretch", theme=None)
+    left.caption("Never reaches target in 24 months: a structural supplier problem, not a bad month.")
 
+    sc = SCORE.copy()
+    sc["spend_m"] = sc.spend_PKR / 1e6
+    quad = alt.Chart(sc).mark_circle(opacity=.85, stroke="#fff").encode(
+        x=alt.X("spend_m:Q", title="Spend (PKR m, log scale)", scale=alt.Scale(type="log")),
+        y=alt.Y("otif_pct:Q", title="OTIF %", scale=alt.Scale(domain=[55, 100])),
+        size=alt.Size("spend_m:Q", legend=None, scale=alt.Scale(range=[40, 900])),
+        color=alt.Color("grade:N", title="Grade", scale=alt.Scale(domain=["A", "B", "C"], range=[MILI, YELLOW, CHILLI])),
+        tooltip=["supplier_name", "category", alt.Tooltip("spend_m", format=",.2f", title="Spend PKR m"),
+                 alt.Tooltip("otif_pct", format=".1f", title="OTIF %"), alt.Tooltip("score_0_100", format=".0f", title="Score")])
+    rule = alt.Chart(pd.DataFrame({"y": [95]})).mark_rule(color=CHILLI, strokeDash=[6, 4]).encode(y="y:Q")
+    right.markdown("**Supplier risk quadrant: spend vs delivery**")
+    right.altair_chart((quad + rule).properties(height=300, background="#FFFFFF", padding={"left": 10, "right": 18, "top": 10, "bottom": 10})
+                       .configure_axis(labelColor="#3D0C30", titleColor=PLUM_DARK, gridColor="#EFE3EA")
+                       .configure_legend(labelColor="#3D0C30", titleColor=PLUM_DARK).configure_view(stroke=None),
+                       width="stretch", theme=None)
+    right.caption("Bottom-right = big spend, weak delivery: the suppliers to review first. Hover for names.")
+
+    left, right = st.columns(2)
+    bins = pd.cut(open_.days_overdue, [-999, 0, 30, 90, 365, 9999],
+                  labels=["Not yet due", "1–30 days late", "31–90 days late", "91–365 days late", "Over 1 year late"])
+    age = open_.groupby(bins, observed=False).agg(lines=("po_line_id", "count")).reset_index().rename(columns={"days_overdue": "age"})
+    age_c = alt.Chart(age).mark_bar(cornerRadiusEnd=4, height=26).encode(
+        x=alt.X("lines:Q", title="Open PO lines"), y=alt.Y("age:N", sort=list(age.age), title=None),
+        color=alt.Color("age:N", legend=None, scale=alt.Scale(domain=list(age.age), range=[MILI, YELLOW, CHILLI_ORANGE, CHILLI, PLUM_DARK])),
+        tooltip=["age", "lines"])
+    left.markdown("**Open PO lines by age vs promised date**")
+    left.altair_chart(age_c.properties(height=230, background="#FFFFFF", padding={"left": 10, "right": 18, "top": 10, "bottom": 10})
+                      .configure_axis(labelColor="#3D0C30", titleColor=PLUM_DARK, gridColor="#EFE3EA", labelLimit=200)
+                      .configure_view(stroke=None), width="stretch", theme=None)
+    sp = F.groupby("category").committed_spend_PKR.sum().sort_values(ascending=False).head(8).reset_index()
+    right.markdown("**Spend by supplier category**")
+    right.altair_chart(bar(sp.assign(spend_m=sp.committed_spend_PKR / 1e6), "spend_m", "category", PLUM, "PKR million"),
+                       width="stretch", theme=None)
+
+    with st.expander("Supplier scorecard (lowest score first)"):
+        t = SCORE.sort_values("score_0_100")[["supplier_name", "category", "spend_PKR", "otif_pct", "quality_accept_pct", "score_0_100", "grade"]].copy()
+        t["spend_PKR"] = t.spend_PKR / 1e6
+        t.columns = ["Supplier", "Category", "Spend (PKR m)", "OTIF %", "Quality accepted %", "Score /100", "Grade"]
+        table(t, **{"Spend (PKR m)": "%.2f", "OTIF %": "%.1f", "Quality accepted %": "%.1f", "Score /100": "%.0f"})
+    with st.expander("Kraljic segmentation and sourcing strategy"):
+        t = SEG[["material_id", "name", "spend_share_pct", "supply_risk_0_100", "kraljic_segment", "recommended_strategy"]].copy()
+        t.columns = ["Material", "Name", "Spend share %", "Supply risk /100", "Segment", "Recommended strategy"]
+        table(t, **{"Spend share %": "%.1f", "Supply risk /100": "%.0f"})
+
+# ================================================================ INVENTORY
 with inv:
-    st.markdown(f"Policy recalculated live: z = {Z:.2f} · SS = z·√(L·σd² + d²·σL²) · ROP = d·L + SS")
-    show = P[["material_id", "name", "uom", "closing_qty", "on_order_qty", "daily_use_new", "days_cover", "safety_stock_new", "ROP_new", "below_ROP", "order_now_qty"]].copy()
-    show.columns = ["Material", "Name", "UoM", "On hand", "On order", "Daily use", "Days of cover", "Safety stock", "Reorder point", "Order now?", "Suggested qty"]
-    st.dataframe(show.sort_values(["Order now?", "Days of cover"], ascending=[False, True]).round(1), hide_index=True, width="stretch")
-    c = st.columns(3)
-    c[0].metric("Base inventory (SS + Q/2)", pkr(base_inv))
-    c[1].metric("Scenario inventory", pkr(new_inv), f"{(new_inv / base_inv - 1) * 100:+.1f}%", delta_color="inverse")
-    c[2].metric("Production plan attainment (3 yrs)", f"{PROD.completed_pouches.sum() / PROD.planned_pouches.sum():.1%}")
-    st.caption("10% inventory cut challenge: lower the service level slider and watch the inventory change and the extra materials flagged. "
-               "Recommendation: cut only C-class / low-risk items, not gelatin, glucose or film.")
+    c = st.columns(4)
+    kpi(c[0], "Inventory value (SS + Q/2)", f"PKR {MS['inv'] / 1e6:,.2f}m", f"{(MS['inv'] / MB['inv'] - 1) * 100:+.1f}% vs base case",
+        "amber" if MS["inv"] > MB["inv"] * 1.05 else "green")
+    kpi(c[1], "Expedite incoming PO", f"{(P.status == 'Expedite incoming PO').sum()}", "On-hand below safety stock", "red" if (P.status == "Expedite incoming PO").any() else "green")
+    kpi(c[2], "Order now", f"{(P.status == 'Order now').sum()}", f"PKR {MS['cash'] / 1e6:,.2f}m to release", "red" if (P.status == "Order now").any() else "green")
+    kpi(c[3], "Production plan attainment", f"{attain:.1%}", "Target ≥ 95%", "red")
 
+    st.markdown("**Stock health: days of cover on hand vs supplier lead time**")
+    h = P.copy()
+    h["label"] = h.name.str.replace(" - empty, purchased", "", regex=False) + " (" + h.criticality_class + ")"
+    h["cover"] = h.days_cover.clip(lower=0.6, upper=60)   # tiny stub so zero stock is still visible
+    ORDER = list(h.sort_values("days_cover").label)
+    STAT = ["Expedite incoming PO", "Order now", "Watch", "OK"]
+    bars = alt.Chart(h).mark_bar(cornerRadiusEnd=4, height=16).encode(
+        x=alt.X("cover:Q", title="Days of cover on hand (capped at 60)"),
+        y=alt.Y("label:N", sort=ORDER, title=None),
+        color=alt.Color("status:N", title="Status", scale=alt.Scale(domain=STAT, range=[CHILLI, CHILLI_ORANGE, YELLOW, MILI])),
+        tooltip=[alt.Tooltip("name"), "status", alt.Tooltip("days_cover", format=".1f", title="Days of cover"),
+                 alt.Tooltip("L", format=".0f", title="Lead time (days)"), alt.Tooltip("on_order_qty", format=",.0f", title="On order")])
+    ticks = alt.Chart(h).mark_tick(color=PLUM_DARK, thickness=3, size=20).encode(
+        x="L:Q", y=alt.Y("label:N", sort=ORDER, title=None))
+    st.altair_chart((bars + ticks).properties(height=26 * len(h), background="#FFFFFF", padding={"left": 10, "right": 18, "top": 10, "bottom": 10})
+                    .configure_axis(labelColor="#3D0C30", titleColor=PLUM_DARK, gridColor="#EFE3EA", labelLimit=260)
+                    .configure_legend(labelColor="#3D0C30", titleColor=PLUM_DARK, orient="top").configure_view(stroke=None),
+                    width="stretch", theme=None)
+    st.caption("Dark tick = supplier lead time. A bar shorter than its tick means stock runs out before a new order could arrive. (A/B/C) = criticality.")
+
+    ex = P[P.status != "OK"].sort_values("days_cover")
+    st.markdown(f"**Exceptions: {len(ex)} materials need attention**")
+    if len(ex):
+        t = ex[["name", "criticality_class", "status", "closing_qty", "on_order_qty", "uom", "days_cover", "L", "SS", "ROP", "order_qty_now"]].copy()
+        t.columns = ["Material", "Class", "Action", "On hand", "On order", "Unit", "Days of cover", "Lead time (d)", "Safety stock", "Reorder point", "Order qty now"]
+        table(t, **{c_: "%.1f" for c_ in ["On hand", "On order", "Days of cover", "Safety stock", "Reorder point", "Order qty now"]} | {"Lead time (d)": "%.0f"})
+    with st.expander("All materials and the live policy"):
+        st.markdown(f"SS = z·√(L·σd² + d²·σL²) · ROP = d·L + SS · z(A) = {ZMAP[S.svc]:.2f}, z(B/C) = {ZMAP[S.svc_bc]:.2f}")
+        t = P[["material_id", "name", "criticality_class", "status", "closing_qty", "on_order_qty", "d", "days_cover", "SS", "ROP", "Q"]].copy()
+        t.columns = ["ID", "Material", "Class", "Action", "On hand", "On order", "Daily use", "Days of cover", "Safety stock", "Reorder point", "Order size"]
+        table(t, **{c_: "%.1f" for c_ in ["On hand", "On order", "Daily use", "Days of cover", "Safety stock", "Reorder point", "Order size"]})
+    st.caption("Inventory −10% challenge: lowering service level alone saves about 8%. Reaching 10% also needs smaller orders on B/C items. "
+               "A-class materials (glucose, sugar, gelatin, film, display box) stay protected.")
+
+# ================================================================ RISK
 with risk:
-    st.subheader("PO delay prediction – honest status")
-    st.info("Leakage-safe logistic regression (time-based split, features known at PO issue): test ROC-AUC 0.53. "
-            "That is barely better than chance, because delays in the synthetic data are largely random. "
-            "We therefore do NOT rely on the model; the register below is prioritised by business rules (days overdue × material criticality), "
-            "and the model score is shown only as supporting information.")
-    if REG is not None:
-        R = REG.copy()
-        R["days_overdue"] = (CUT - R.promised_date).dt.days
-        R["rule_priority"] = np.select([(R.days_overdue > 90), (R.days_overdue > 0) & (R.criticality_class == "A"), (R.days_overdue > 0)],
-                                       ["1 Clean-up (stale)", "2 Expedite (A-class late)", "3 Chase (late)"], "4 Monitor (not due)")
-        st.markdown("**Five POs needing immediate attention** (recently late, highest criticality and value)")
-        top = R[(R.days_overdue > 0) & (R.days_overdue <= 90)].sort_values(["criticality_class", "line_value_PKR"], ascending=[True, False]).head(5)
-        st.dataframe(top[["po_line_id", "supplier_id", "material_id", "criticality_class", "line_value_PKR", "promised_date", "days_overdue", "risk"]],
-                     hide_index=True, width="stretch")
-        st.markdown("**Full prioritised risk register**")
-        st.dataframe(R.sort_values(["rule_priority", "line_value_PKR"], ascending=[True, False])[
-            ["rule_priority", "po_line_id", "supplier_id", "material_id", "criticality_class", "line_value_PKR", "days_overdue", "risk", "band"]],
-            hide_index=True, width="stretch")
+    question("R", "Risk heat map", "likelihood × impact, scored 1–5 by the team using the evidence shown")
+    film_short = bool((P.material_id.eq("PKG-001") & P.status.eq("Expedite incoming PO")).any())
+    RISKS = pd.DataFrame([
+        ("Gelatin supplier concentration", 4, 5, "Top supplier 73% of gelatin spend", "CPO"),
+        ("Stale open POs", 5, 3, f"{len(stale)} lines > 90 days late", "Procurement"),
+        ("Printed film stock-out", 4 if film_short else 2, 4, "On hand below safety stock" if film_short else "Covered", "Procurement"),
+        ("Glucose shortages stop production", 4, 4, f"{lost.k_pouches.iloc[0]:,.0f}k pouches lost in 3 yrs", "Supply planning"),
+        ("Supplier OTIF below target", 4, 3, f"OTIF {otif:.1f}% vs 95%", "Procurement"),
+        ("Loss of a distribution centre", 2, 5, "3-DC plan infeasible if one DC is lost", "COO"),
+        ("Demand surge beyond plant capacity", 3, 4, f"Fill rate {net_fill:.0%} at +20% demand (MILP)", "COO"),
+        ("Off-contract buying", 4, 2, f"PKR {off_contract:.2f}m off contract", "Procurement"),
+    ], columns=["Risk", "Likelihood", "Impact", "Evidence", "Owner"])
+    RISKS["Score"] = RISKS.Likelihood * RISKS.Impact
+    RISKS["Level"] = np.select([RISKS.Score >= 15, RISKS.Score >= 8], ["High", "Medium"], "Low")
+    grid = pd.DataFrame([(l_, i_, l_ * i_) for l_ in range(1, 6) for i_ in range(1, 6)], columns=["L", "I", "s"])
+    grid = grid.assign(x0=grid.L - .5, x1=grid.L + .5, y0=grid.I - .5, y1=grid.I + .5)
+    heat = alt.Chart(grid).mark_rect(stroke="#fff", strokeWidth=3).encode(
+        x=alt.X("x0:Q", title="Likelihood →", scale=alt.Scale(domain=[.5, 5.5]), axis=alt.Axis(values=[1, 2, 3, 4, 5], grid=False, format="d")),
+        x2="x1", y=alt.Y("y0:Q", title="Impact →", scale=alt.Scale(domain=[.5, 5.5]), axis=alt.Axis(values=[1, 2, 3, 4, 5], grid=False, format="d")),
+        y2="y1", color=alt.Color("s:Q", legend=None, scale=alt.Scale(domain=[1, 8, 15, 25], range=["#DDEFC9", "#FFF2B3", "#FFC9A6", "#F4A3A3"])))
+    jit = RISKS.groupby(["Likelihood", "Impact"]).cumcount()
+    RISKS["n"] = (RISKS.index + 1).astype(str)
+    pts = RISKS.assign(px=RISKS.Likelihood + jit * .3 - .15 * (RISKS.groupby(["Likelihood", "Impact"]).Risk.transform("count") - 1))
+    dots = alt.Chart(pts).mark_circle(size=560, color=PLUM, opacity=.95).encode(
+        x="px:Q", y="Impact:Q", tooltip=["Risk", "Evidence", "Owner", "Score"])
+    nums = alt.Chart(pts).mark_text(color="#fff", fontWeight="bold", fontSize=13).encode(x="px:Q", y="Impact:Q", text="n")
+    left, right = st.columns([2, 3])
+    left.altair_chart((heat + dots + nums).properties(height=360, background="#FFFFFF", padding={"left": 10, "right": 18, "top": 10, "bottom": 10})
+                      .configure_axis(labelColor="#3D0C30", titleColor=PLUM_DARK, labelAngle=0).configure_view(stroke=None),
+                      width="stretch", theme=None)
+    with right:
+        t = RISKS.sort_values("Score", ascending=False)[["n", "Risk", "Level", "Score", "Evidence", "Owner"]].rename(columns={"n": "#"})
+        table(t)
+
+    question("ML", "PO delay prediction: honest status", "")
+    st.info("A leakage-safe logistic regression (time-based split, only facts known when the PO is issued) scored a test ROC-AUC of 0.53, "
+            "barely better than chance, because delays in the synthetic data are largely random. We therefore do not rely on it. "
+            "POs are prioritised by business rules (days overdue × material criticality); the model score is shown for reference only.")
+    if R is not None:
+        st.markdown("**Five POs needing immediate attention** (recently late, A-class first, highest value)")
+        t = TOP5[["po_line_id", "supplier_id", "material_id", "criticality_class", "line_value_PKR", "promised_date", "days_overdue"]].copy()
+        t["promised_date"] = t.promised_date.dt.strftime("%d %b %Y")
+        t.columns = ["PO line", "Supplier", "Material", "Class", "Value (PKR)", "Promised", "Days late"]
+        table(t, **{"Value (PKR)": "%,.0f"})
+        with st.expander("Full prioritised PO risk register"):
+            t = R.sort_values(["Priority", "line_value_PKR"], ascending=[True, False])[
+                ["Priority", "po_line_id", "supplier_id", "material_id", "criticality_class", "line_value_PKR", "days_overdue", "risk"]].copy()
+            t.columns = ["Priority", "PO line", "Supplier", "Material", "Class", "Value (PKR)", "Days late", "Model score"]
+            table(t, **{"Value (PKR)": "%,.0f", "Model score": "%.2f"})
     else:
         st.error("Run 05- Capstone/ml/01_PO_Delay_Baseline.ipynb first to create po_risk_register.csv")
 
+# ================================================================ NETWORK
 with net:
     c = st.columns(4)
-    c[0].metric("Recommended DCs", NET["rec_dcs"])
-    c[1].metric("Annual saving", f"PKR {NET['saving'] / 1e3:,.0f}k", f"{NET['saving_pct']:.1%}")
-    c[2].metric("Cost per pouch", f"PKR {NET['cpu_r']:.2f}", f"{NET['cpu_r'] - NET['cpu_b']:+.2f}", delta_color="inverse")
-    c[3].metric("Saving range (sensitivity)", f"{NET['sens_min'] / 1e3:,.0f}–{NET['sens_max'] / 1e3:,.0f}k")
-    st.markdown("**Stress tests from the MILP (M3)**")
-    st.dataframe(SCEN[["scenario", "plan", "status", "open_dcs", "fill_rate", "cost_per_unit_served", "saving_vs_scenario_baseline_annual", "note"]].round(3),
-                 hide_index=True, width="stretch")
-    st.caption("This is the only optimisation in the Control Tower (PuLP MILP). Demand +20% exceeds plant capacity: fill rate falls to ~84% in every design.")
+    kpi(c[0], "Recommended DCs", NET["rec_dcs"], "Optimised with a MILP (PuLP)", "grey")
+    kpi(c[1], "Annual saving", f"PKR {NET['saving'] / 1e3:,.0f}k", f"{NET['saving_pct']:.1%} of network cost", "green")
+    kpi(c[2], "Cost per pouch", f"PKR {NET['cpu_r']:.2f}", f"Was PKR {NET['cpu_b']:.2f}", "green")
+    kpi(c[3], "Saving range", f"{NET['sens_min'] / 1e3:,.0f}–{NET['sens_max'] / 1e3:,.0f}k", "Sensitivity to cost assumptions", "grey")
+    st.markdown("**Stress tests from the MILP**")
+    t = SCEN[["scenario", "plan", "status", "open_dcs", "fill_rate", "cost_per_unit_served", "saving_vs_scenario_baseline_annual", "note"]].copy()
+    t["fill_rate"] = t.fill_rate * 100
+    t.columns = ["Scenario", "Plan", "Status", "Open DCs", "Fill rate %", "Cost per pouch (PKR)", "Annual saving (PKR)", "Note"]
+    table(t, **{"Fill rate %": "%.1f", "Cost per pouch (PKR)": "%.2f", "Annual saving (PKR)": "%,.0f"})
+    st.caption("The only optimisation in this Control Tower. At +20% demand the plant, not the network, is the bottleneck: "
+               "fill rate falls to about 84% in every design.")
