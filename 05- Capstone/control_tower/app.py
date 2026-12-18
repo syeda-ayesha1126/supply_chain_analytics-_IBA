@@ -46,6 +46,18 @@ st.set_page_config(page_title="Chili Mili Control Tower", page_icon="🌶️", l
 PLUM, PLUM_DARK, CHILLI, CHILLI_ORANGE, MILI = "#92236C", "#641650", "#C42222", "#FF8F29", "#7EC143"
 MAGENTA, YELLOW, BLUE, CREAM = "#E30D7D", "#F6D804", "#3D56A5", "#FBF4F8"
 FLAME, MAROON, GOLD = CHILLI_ORANGE, PLUM_DARK, YELLOW            # aliases used by the charts below
+def bar(df, x, y, color, x_title):
+    """Horizontal bar chart in the Chilli Milli style: white card, readable labels, value tooltip."""
+    return (alt.Chart(df).mark_bar(color=color, cornerRadiusEnd=4, height=22)
+            .encode(x=alt.X(x, title=x_title, axis=alt.Axis(format=",.0f")),
+                    y=alt.Y(y, sort="-x", title=None),
+                    tooltip=[alt.Tooltip(y), alt.Tooltip(x, format=",.0f")])
+            .properties(height=max(220, 34 * len(df)), background="#FFFFFF", padding={"left": 10, "right": 18, "top": 10, "bottom": 10})
+            .configure_axis(labelColor="#3D0C30", titleColor="#641650", labelFontSize=13, titleFontSize=13,
+                            gridColor="#EFE3EA", domainColor="#C9B3C1", labelLimit=320)
+            .configure_view(stroke=None))
+
+
 ASSETS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _IMG = (".png", ".jpg", ".jpeg", ".webp")
@@ -77,6 +89,9 @@ st.markdown(f"""
   .stTabs [role="tab"][aria-selected="true"] p {{ color: #FFFFFF !important; }}
   .stTabs [role="tab"][aria-selected="true"] {{ background: {PLUM} !important; color: #FFFFFF !important; }}
   h2, h3 {{ color: {PLUM_DARK} !important; }}
+  .stApp [data-testid="stMain"] p, .stApp [data-testid="stMain"] li, .stApp [data-testid="stMain"] strong,
+  .stApp [data-testid="stMain"] [data-testid="stCaptionContainer"] {{ color: #3D0C30; }}
+  .cm-hero p {{ color: #F7E3EF !important; }}
 </style>""", unsafe_allow_html=True)
 
 
@@ -226,8 +241,10 @@ with ceo:
     st.dataframe(ALERTS, hide_index=True, width="stretch")
     st.subheader("Why: production lost to material stockouts (diagnostic)")
     lost = SO.dropna(subset=["lost_production_pouches"]).groupby("material_id").lost_production_pouches.sum().sort_values(ascending=False).head(8).reset_index()
-    st.altair_chart(alt.Chart(lost).mark_bar(color=CHILLI, cornerRadiusEnd=4).encode(x=alt.X("lost_production_pouches", title="Pouches of production lost (3 yrs)"),
-                    y=alt.Y("material_id", sort="-x", title=None), tooltip=list(lost.columns)), width="stretch")
+    lost = lost.merge(POL[["material_id", "name"]], on="material_id", how="left")
+    lost["material"] = lost.material_id + " " + lost.name.fillna("")
+    lost["k_pouches"] = lost.lost_production_pouches / 1000
+    st.altair_chart(bar(lost, "k_pouches", "material", CHILLI, "Thousand pouches of production lost (3 yrs)"), width="stretch", theme=None)
     st.caption("Customer fill rate stays high because finished-goods stock absorbs the shortfalls; the cost shows up as lost production days.")
 
 with proc:
@@ -239,7 +256,7 @@ with proc:
     left, right = st.columns(2)
     sp = F.groupby("category").committed_spend_PKR.sum().sort_values(ascending=False).head(10).reset_index()
     left.markdown("**Spend by supplier category (PKR)**")
-    left.altair_chart(alt.Chart(sp).mark_bar(color=PLUM, cornerRadiusEnd=4).encode(x=alt.X("committed_spend_PKR", title="PKR"), y=alt.Y("category", sort="-x", title=None)), width="stretch")
+    left.altair_chart(bar(sp.assign(spend_PKR_m=sp.committed_spend_PKR / 1e6), "spend_PKR_m", "category", PLUM, "PKR million"), width="stretch", theme=None)
     right.markdown("**Supplier risk ranking (lowest score first)**")
     right.dataframe(SCORE.sort_values("score_0_100")[["supplier_name", "category", "spend_PKR", "otif_pct", "quality_accept_pct", "score_0_100", "grade"]]
                     .head(10).round(1), hide_index=True, width="stretch")
