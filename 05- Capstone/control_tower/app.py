@@ -134,7 +134,13 @@ st.markdown(f"""<style>
  .kpi .tgt {{ color:#6B5563; font-size:.8rem; }}
  .dot {{ display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:6px; }}
  .pill {{ display:inline-block; border-radius:999px; padding:1px 9px; font-size:.72rem; font-weight:700; color:#fff; float:right; }}
- .q {{ display:flex; align-items:center; gap:10px; margin:18px 0 8px; }}
+ .q {{ display:flex; align-items:center; gap:10px; margin:12px 0 6px; }}
+ .kc {{ background:#fff; border-radius:10px; padding:9px 12px; border:1px solid #EFDDE8; border-top:5px solid; }}
+ .kc .lab {{ color:{PLUM_DARK}; font-weight:600; font-size:.8rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }}
+ .kc .val {{ color:#3D0C30; font-weight:800; font-size:1.55rem; line-height:1.15; margin:2px 0; }}
+ .kc .tgt {{ color:#6B5563; font-size:.72rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }}
+ .strip {{ background:#fff; border:1px solid #EFDDE8; border-radius:10px; padding:8px 14px; font-size:.84rem; color:#3D0C30; display:flex; gap:16px; flex-wrap:nowrap; white-space:nowrap; overflow:hidden; align-items:center; }}
+ .strip b {{ color:{PLUM_DARK}; }}
  .q .n {{ background:{PLUM_DARK}; color:#fff; border-radius:8px; padding:2px 10px; font-weight:800; }}
  .q .t {{ color:{PLUM_DARK}; font-weight:800; font-size:1.25rem; }}
  .q .s {{ color:#6B5563; font-size:.9rem; }}
@@ -165,6 +171,12 @@ def kpi(col, label, value, target, rag):
     col.markdown(f"""<div class="kpi"><div class="lab"><span class="dot" style="background:{c}"></span>{label}
     <span class="pill" style="background:{c}">{word}</span></div><div class="val">{value}</div>
     <div class="tgt">{target}</div></div>""", unsafe_allow_html=True)
+
+
+def kpic(col, label, value, target, rag):
+    c, word = RAG[rag]
+    col.markdown(f"""<div class="kc" style="border-top-color:{c}" title="{word}"><div class="lab"><span class="dot" style="background:{c}"></span>{label}</div>
+    <div class="val">{value}</div><div class="tgt">{target}</div></div>""", unsafe_allow_html=True)
 
 
 def question(n, title, sub):
@@ -383,23 +395,16 @@ ceo, proc, inv, risk = st.tabs(["CEO / Executive", "Procurement & Supplier", "In
 # ================================================================ CEO / COO
 with ceo:
     question("1", "What is happening?", "descriptive · six KPIs against target")
-    c = st.columns(3)
-    kpi(c[0], "Customer fill rate", f"{fg_fill:.1%}", "Target ≥ 98%", "green" if fg_fill >= .98 else "red")
-    kpi(c[1], "Supplier OTIF", f"{otif:.1f}%", "Target ≥ 95% · red below 90%", "red" if otif < 90 else "amber" if otif < 95 else "green")
-    kpi(c[2], "Forecast accuracy (100 − WAPE)", f"{100 - FORECAST_WAPE:.1f}%", "Target ≥ 90% · M1 holdout", "green")
-    c = st.columns(3)
-    kpi(c[0], "Production plan attainment", f"{attain:.1%}", "Target ≥ 95% · completed ÷ planned, 3 yrs", "red" if attain < .9 else "amber")
-    kpi(c[1], "Materials needing action", f"{MS['action']}", "Target 0 · expedite or order now", "red" if MS["action"] else "green")
-    kpi(c[2], "Stale open POs (> 90 days late)", f"{len(stale)}", f"Target 0 · PKR {stale.committed_spend_PKR.sum() / 1e6:,.2f}m", "red" if len(stale) else "green")
-
-    st.markdown('<div style="margin:14px 0 6px;color:#341539;font-weight:700">Company context · published figures '
-                '<span class="pill" style="background:#3D56A5;float:none">REAL · IIL Annual Report 2025</span></div>', unsafe_allow_html=True)
-    c = st.columns(4)
-    kpi(c[0], "Group net sales FY2025", f"PKR {float(rv('Net sales FY2025')) / 1000:,.1f}bn", "−3.4% vs FY2024 · p.189", "grey")
-    kpi(c[1], "Inventory turnover", f"{float(rv('Inventory turnover FY2025')):.2f}×", "Cost of sales ÷ average inventory · p.194", "grey")
-    kpi(c[2], "Days in inventory", f"{float(rv('Days in inventory FY2025')):.0f} days", "Up from 64 days in FY2024 · p.194", "amber")
-    kpi(c[3], "Average inventory", f"PKR {float(rv('Average inventory FY2025')) / 1000:,.1f}bn", "Working capital tied up · p.194", "grey")
-    st.caption("Group-level published figures for context. Every other number on this page is from the synthetic Chili Mili model.")
+    c = st.columns(6, gap="small")
+    kpic(c[0], "Customer fill rate", f"{fg_fill:.1%}", "Target ≥ 98%", "green" if fg_fill >= .98 else "red")
+    kpic(c[1], "Supplier OTIF", f"{otif:.1f}%", "Target ≥ 95%", "red" if otif < 90 else "amber" if otif < 95 else "green")
+    kpic(c[2], "Forecast accuracy", f"{100 - FORECAST_WAPE:.1f}%", "Target ≥ 90% · 100 − WAPE", "green")
+    kpic(c[3], "Plan attainment", f"{attain:.1%}", "Target ≥ 95% · 3 yrs", "red" if attain < .9 else "amber")
+    kpic(c[4], "Materials to act on", f"{MS['action']}", "Target 0", "red" if MS["action"] else "green")
+    kpic(c[5], "Stale POs > 90 days", f"{len(stale)}", f"Target 0 · PKR {stale.committed_spend_PKR.sum() / 1e6:,.2f}m", "red" if len(stale) else "green")
+    st.markdown(f"""<div style="font-size:.75rem;color:#6B5563;margin:4px 0 8px">Top bar: <span style="color:{MILI}">■</span> on track ·
+    <span style="color:#E3A600">■</span> watch · <span style="color:{CHILLI}">■</span> act now</div>
+    <div class="strip"><span><b>Company context</b> <span class="pill" style="background:#3D56A5;float:none">REAL · Annual Report 2025</span></span> <span>Net sales <b>PKR {float(rv('Net sales FY2025')) / 1000:,.1f}bn</b> (−3.4%)</span> <span>Inventory turnover <b>{float(rv('Inventory turnover FY2025')):.2f}×</b></span> <span>Days in inventory <b>{float(rv('Days in inventory FY2025')):.0f}</b> (FY24: 64)</span> <span>Avg inventory <b>PKR {float(rv('Average inventory FY2025')) / 1000:,.1f}bn</b></span></div>""", unsafe_allow_html=True)
 
     question("2", "Why is it happening?", "diagnostic · where production is lost")
     left, right = st.columns([3, 2])
@@ -479,11 +484,11 @@ with ceo:
                    "PKR figures from 2 years of procure-to-pay data are shown per year.")
 
     question("5", "Distribution and sourcing decision", "the only optimised result · MILP (PuLP), Milestone 3")
-    c = st.columns(4)
-    kpi(c[0], "Recommended DCs", NET["rec_dcs"], "Close 3 of 6 distribution centres", "grey")
-    kpi(c[1], "Annual saving", f"PKR {NET['saving'] / 1e3:,.0f}k", f"{NET['saving_pct']:.1%} of network cost · range {NET['sens_min'] / 1e3:,.0f}–{NET['sens_max'] / 1e3:,.0f}k", "green")
-    kpi(c[2], "Freight CO₂e", f"{ESG_NET.loc['MILP', 'vs']:+.1f}%", "vs current network · cost and carbon trade off", "amber")
-    kpi(c[3], "Resilience", "No backup", "If one DC is lost the 3-DC plan is infeasible", "red")
+    c = st.columns(4, gap="small")
+    kpic(c[0], "Recommended DCs", NET["rec_dcs"], "Close 3 of 6 distribution centres", "grey")
+    kpic(c[1], "Annual saving", f"PKR {NET['saving'] / 1e3:,.0f}k", f"{NET['saving_pct']:.1%} of network cost · range {NET['sens_min'] / 1e3:,.0f}–{NET['sens_max'] / 1e3:,.0f}k", "green")
+    kpic(c[2], "Freight CO₂e", f"{ESG_NET.loc['MILP', 'vs']:+.1f}%", "vs current network · cost and carbon trade off", "amber")
+    kpic(c[3], "Resilience", "No backup", "If one DC is lost the 3-DC plan is infeasible", "red")
     with st.expander("MILP stress tests"):
         t = SCEN[["scenario", "plan", "status", "open_dcs", "fill_rate", "cost_per_unit_served", "saving_vs_scenario_baseline_annual", "note"]].copy()
         t["fill_rate"] = t.fill_rate * 100
