@@ -147,6 +147,13 @@ st.markdown(f"""<style>
  [data-testid="stSidebar"] .stButton button {{ background:#FFFFFF; border:0; }}
  [data-testid="stSidebar"] .stButton button p {{ color:{PLUM_DARK} !important; font-weight:700; }}
  [data-testid="stSidebar"] .stButton button:hover {{ background:{YELLOW}; }}
+ [data-testid="stMainBlockContainer"], .block-container {{ padding-top: 1.2rem !important; }}
+ [data-testid="stHeader"] {{ height: 2.4rem; background: transparent; }}
+ [data-testid="stSidebarHeader"] {{ height: 2rem; padding: .4rem 1rem 0; }}
+ [data-testid="stSidebarUserContent"] {{ padding-top: 0 !important; }}
+ [data-testid="stSidebar"] h1 {{ padding-top: 0; font-size: 1.5rem; }}
+ .cm-hero {{ padding: 16px 26px !important; }} .cm-hero h1 {{ font-size: 1.9rem !important; }}
+ .mascot-credit {{ font-size: .68rem; color: #7A6271; line-height: 1.25; margin-top: -6px; }}
  .up {{ color:{RED_T}; }} .down {{ color:{GREEN_T}; }}
 </style>""", unsafe_allow_html=True)
 
@@ -326,10 +333,10 @@ HERO = f"""<div class="cm-stripe"><div style="background:{CHILLI_ORANGE}"></div>
 <span class="cm-chip" style="background:{MILI};color:#24400D">Data as at {CUT:%d %b %Y}</span></p>
 <p>From raw material to retail shelf · {DISCLAIMER}</p></div>"""
 if MASCOT:
-    h_txt, h_img = st.columns([5, 1], vertical_alignment="center")
+    h_txt, h_img = st.columns([7, 1], vertical_alignment="center")
     h_txt.markdown(HERO, unsafe_allow_html=True)
     h_img.image(MASCOT, width="stretch")
-    h_img.caption(MASCOT_CREDIT)
+    h_img.markdown(f'<div class="mascot-credit">© Candyland / Ismail Industries Ltd</div>', unsafe_allow_html=True)
 else:
     st.markdown(HERO, unsafe_allow_html=True)
 
