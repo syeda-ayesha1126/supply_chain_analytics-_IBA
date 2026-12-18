@@ -23,7 +23,7 @@ Over one semester, I followed a single real product, **CandyLand Chili Mili** (a
 
 Each milestone builds on the previous one: the forecast from Milestone 1 drives the inventory model in Milestone 2, which feeds the distribution network in Milestone 3 and the procurement system in Milestone 4. The **capstone Control Tower** brings all of them together in one decision-support app.
 
-**Capstone business problem.** Customers are served (100% fill rate), but the factory makes only about 80% of its production plan because key materials run short, suppliers deliver on time and in full only 84.8% of the time, and 209 open purchase orders are long overdue. *Which decisions restore reliable supply at the lowest working capital, and what are they worth?*
+**Capstone business problem.** Customers are served (100% fill rate),but in our synthetic model the factory completes only about 80% of its production plan, mostly on days held back by material shortages, suppliers deliver on time and in full only 84.8% of the time, and 209 open purchase orders are long overdue. *Which decisions restore reliable supply at the lowest working capital, and what are they worth?*
 
 > ⚠️ All models use synthetic data calibrated to public information. None of it is company internal data. The only real figures are published facts from the Ismail Industries Annual Report 2025, each tagged **REAL** with its page number in [`Data/Real Data/IIL_Annual_Report_2025_facts.csv`](Data/Real%20Data/IIL_Annual_Report_2025_facts.csv).
 
