@@ -154,6 +154,8 @@ st.markdown(f"""<style>
  [data-testid="stSidebar"] h1 {{ padding-top: 0; font-size: 1.5rem; }}
  .cm-hero {{ padding: 16px 26px !important; }} .cm-hero h1 {{ font-size: 1.9rem !important; }}
  .mascot-credit {{ font-size: .68rem; color: #7A6271; line-height: 1.25; margin-top: -6px; }}
+ [data-testid="stMain"] [data-testid="stCheckbox"] label > span + div {{ background-color:#FFFFFF !important; border:2px solid {PLUM_DARK} !important; }}
+ [data-testid="stMain"] [data-testid="stCheckbox"] label:has(input:checked) > span + div {{ background-color:{CHILLI} !important; border-color:{CHILLI} !important; }}
  .up {{ color:{RED_T}; }} .down {{ color:{GREEN_T}; }}
 </style>""", unsafe_allow_html=True)
 
@@ -430,6 +432,51 @@ with ceo:
     cols = st.columns(2)
     for i, a in enumerate(ALERTS):
         alert_card(cols[i % 2], *a)
+
+    question("Rs", "Business value: what management can approve today", "tick the actions you approve · totals update live")
+    P2P_YEARS = 2.0                                         # procure-to-pay data covers Jul 2024 – Jun 2026
+    cost_pouch = float(FG.std_cost_per_pouch.iloc[-1])
+    margin_pouch = cost_pouch / (1 - 0.2076) * 0.2076       # IIL gross margin 20.76% (REAL, Annual Report 2025 p.189)
+    inv_release = max(0.0, MB["inv"] - MS["inv"])
+    VALUE = [
+        # key, action, PKR, type, evidence, owner
+        ("v_net", "Redesign network to 3 DCs (with a standby 3PL)", NET["saving"], "Saving / year",
+         f"MILP result; sensitivity range PKR {NET['sens_min'] / 1e3:,.0f}–{NET['sens_max'] / 1e3:,.0f}k", "COO"),
+        ("v_leak", "Make suppliers invoice at the negotiated price", k("Savings leakage") * 1e6 / P2P_YEARS, "Saving / year",
+         f"PKR {k('Savings leakage'):.2f}m leaked over 2 yrs (incl. PKR {k('Volume discount not applied on invoice'):.2f}m volume discounts not applied)", "Procurement"),
+        ("v_contract", "Stop off-contract buying", k("Off-contract price premium paid") * 1e6 / P2P_YEARS, "Saving / year",
+         f"PKR {k('Off-contract price premium paid'):.2f}m premium over 2 yrs", "Procurement"),
+        ("v_epd", "Pay on time to capture 2/10 early-payment discounts", k("Early-payment discount leakage") * 1e6 / P2P_YEARS, "Saving / year",
+         f"PKR {k('Early-payment discount leakage'):.3f}m missed over 2 yrs", "Finance"),
+        ("v_recover", "Recover open volume-discount claims from suppliers", k("of which still unrecovered (open)") * 1e6, "One-off cash",
+         "Open 3-way-match exceptions", "Finance"),
+        ("v_stale", "Clean up 209 stale open POs", stale.committed_spend_PKR.sum(), "Commitment to verify",
+         "Overstated open commitments; not a profit, frees budget and planning accuracy", "Procurement"),
+    ]
+    if inv_release > 0:
+        VALUE.append(("v_inv", f"Adopt the inventory policy in '{S.get('active') or 'this scenario'}'", inv_release, "One-off cash",
+                      "Working capital released vs base policy", "Inventory"))
+    if MS["lost"] > 0:
+        VALUE.append(("v_risk", f"Act on the {S.dmat} delay alert now", MS["lost"] * margin_pouch, "Risk avoided",
+                      f"{MS['lost']:,.0f} pouches × PKR {margin_pouch:.2f} gross margin per pouch", "Supply Planning"))
+    left, right = st.columns([3, 2])
+    approved = []
+    with left:
+        for key, act, val, typ, ev, own in VALUE:
+            if st.checkbox(f"**{act}** — PKR {val / 1e6:,.2f}m · {typ}", key=key):
+                approved.append((typ, val))
+            st.caption(f"{ev} · Owner: {own}")
+    tot = lambda rows, t: sum(v for ty, v in rows if ty == t)
+    allrows = [(typ, val) for _, _, val, typ, _, _ in VALUE]
+    with right:
+        for typ, colr in [("Saving / year", MILI), ("One-off cash", BLUE), ("Risk avoided", CHILLI_ORANGE), ("Commitment to verify", "#9C8A96")]:
+            if tot(allrows, typ) == 0:
+                continue
+            st.markdown(f"""<div class="kpi" style="margin-bottom:10px;border-left:7px solid {colr};border-radius:0 12px 12px 0">
+            <div class="lab">{typ}</div><div class="val">PKR {tot(approved, typ) / 1e6:,.2f}m</div>
+            <div class="tgt">approved · of PKR {tot(allrows, typ) / 1e6:,.2f}m available</div></div>""", unsafe_allow_html=True)
+        st.caption("Categories are never added together: a yearly saving, one-off cash, avoided risk and a commitment check are different kinds of value. "
+                   "PKR figures from 2 years of procure-to-pay data are shown per year.")
 
     question("5", "Distribution and sourcing decision", "the only optimised result · MILP (PuLP), Milestone 3")
     c = st.columns(4)
