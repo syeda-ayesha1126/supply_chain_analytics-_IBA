@@ -135,9 +135,9 @@ st.markdown(f"""<style>
  .dot {{ display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:6px; }}
  .pill {{ display:inline-block; border-radius:999px; padding:1px 9px; font-size:.72rem; font-weight:700; color:#fff; float:right; }}
  .q {{ display:flex; align-items:center; gap:10px; margin:12px 0 6px; }}
- .kc {{ background:#fff; border-radius:10px; padding:9px 12px; border:1px solid #EFDDE8; border-top:5px solid; }}
+ .kc {{ background:#fff; border-radius:10px; padding:10px 10px 9px; text-align:center; border:1px solid #EFDDE8; border-top:5px solid; }}
  .kc .lab {{ color:{PLUM_DARK}; font-weight:600; font-size:.8rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }}
- .kc .val {{ color:#3D0C30; font-weight:800; font-size:1.55rem; line-height:1.15; margin:2px 0; }}
+ .kc .val {{ color:#3D0C30; font-weight:900; font-size:2.25rem; line-height:1.1; margin:4px 0 2px; }}
  .kc .tgt {{ color:#6B5563; font-size:.72rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }}
  .strip {{ background:#fff; border:1px solid #EFDDE8; border-radius:10px; padding:8px 14px; font-size:.84rem; color:#3D0C30; display:flex; gap:16px; flex-wrap:nowrap; white-space:nowrap; overflow:hidden; align-items:center; }}
  .strip b {{ color:{PLUM_DARK}; }}
@@ -176,7 +176,7 @@ def kpi(col, label, value, target, rag):
 def kpic(col, label, value, target, rag):
     c, word = RAG[rag]
     col.markdown(f"""<div class="kc" style="border-top-color:{c}" title="{word}"><div class="lab"><span class="dot" style="background:{c}"></span>{label}</div>
-    <div class="val">{value}</div><div class="tgt">{target}</div></div>""", unsafe_allow_html=True)
+    <div class="val" style="{'font-size:1.45rem;white-space:nowrap' if len(str(value)) > 9 else ''}">{value}</div><div class="tgt">{target}</div></div>""", unsafe_allow_html=True)
 
 
 def question(n, title, sub):
@@ -390,6 +390,32 @@ if scenario_on:
     else:
         delta_box(c[4], "Gelatin days of cover", MB["gel_cover"], MS["gel_cover"], lambda v: f"{v:.1f}", worse_if_up=False)
 
+P2P_YEARS = 2.0                                         # procure-to-pay data covers Jul 2024 – Jun 2026
+cost_pouch = float(FG.std_cost_per_pouch.iloc[-1])
+margin_pouch = cost_pouch / (1 - 0.2076) * 0.2076       # IIL gross margin 20.76% (REAL, Annual Report 2025 p.189)
+inv_release = max(0.0, MB["inv"] - MS["inv"])
+VALUE = [
+    # key, action, PKR, type, evidence, owner
+    ("v_net", "Redesign network to 3 DCs (with a standby 3PL)", NET["saving"], "Saving / year",
+     f"MILP result; sensitivity range PKR {NET['sens_min'] / 1e3:,.0f}–{NET['sens_max'] / 1e3:,.0f}k", "COO"),
+    ("v_leak", "Make suppliers invoice at the negotiated price", k("Savings leakage") * 1e6 / P2P_YEARS, "Saving / year",
+     f"PKR {k('Savings leakage'):.2f}m leaked over 2 yrs (incl. PKR {k('Volume discount not applied on invoice'):.2f}m volume discounts not applied)", "Procurement"),
+    ("v_contract", "Stop off-contract buying", k("Off-contract price premium paid") * 1e6 / P2P_YEARS, "Saving / year",
+     f"PKR {k('Off-contract price premium paid'):.2f}m premium over 2 yrs", "Procurement"),
+    ("v_epd", "Pay on time to capture 2/10 early-payment discounts", k("Early-payment discount leakage") * 1e6 / P2P_YEARS, "Saving / year",
+     f"PKR {k('Early-payment discount leakage'):.3f}m missed over 2 yrs", "Finance"),
+    ("v_recover", "Recover open volume-discount claims from suppliers", k("of which still unrecovered (open)") * 1e6, "One-off cash",
+     "Open 3-way-match exceptions", "Finance"),
+    ("v_stale", "Clean up 209 stale open POs", stale.committed_spend_PKR.sum(), "Commitment to verify",
+     "Overstated open commitments; not a profit, frees budget and planning accuracy", "Procurement"),
+]
+if inv_release > 0:
+    VALUE.append(("v_inv", f"Adopt the inventory policy in '{S.get('active') or 'this scenario'}'", inv_release, "One-off cash",
+                  "Working capital released vs base policy", "Inventory"))
+if MS["lost"] > 0:
+    VALUE.append(("v_risk", f"Act on the {S.dmat} delay alert now", MS["lost"] * margin_pouch, "Risk avoided",
+                  f"{MS['lost']:,.0f} pouches × PKR {margin_pouch:.2f} gross margin per pouch", "Supply Planning"))
+
 ceo, proc, inv, risk = st.tabs(["CEO / Executive", "Procurement & Supplier", "Inventory & User Department", "Predictive Risk & ESG"])
 
 # ================================================================ CEO / COO
@@ -406,6 +432,12 @@ with ceo:
     <span style="color:#E3A600">■</span> watch · <span style="color:{CHILLI}">■</span> act now</div>
     <div class="strip"><span><b>Company context</b> <span class="pill" style="background:#3D56A5;float:none">REAL · Annual Report 2025</span></span> <span>Net sales <b>PKR {float(rv('Net sales FY2025')) / 1000:,.1f}bn</b> (−3.4%)</span> <span>Inventory turnover <b>{float(rv('Inventory turnover FY2025')):.2f}×</b></span> <span>Days in inventory <b>{float(rv('Days in inventory FY2025')):.0f}</b> (FY24: 64)</span> <span>Avg inventory <b>PKR {float(rv('Average inventory FY2025')) / 1000:,.1f}bn</b></span></div>""", unsafe_allow_html=True)
 
+    sav_av = sum(v for _, _, v, t_, _, _ in VALUE if t_ == "Saving / year")
+    st.markdown(f"""<div style="background:{PLUM_DARK};color:#fff;border-radius:12px;padding:12px 18px;margin:10px 0 4px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+    <span style="font-size:1.05rem"><b>Bottom line:</b> 3 critical issues · {len(VALUE)} decisions ·
+    <b style="color:{YELLOW};font-size:1.35rem">PKR {sav_av / 1e6:,.2f}m a year</b> in recurring savings available</span>
+    <a href="#decisions" target="_self" style="background:{YELLOW};color:{PLUM_DARK};padding:6px 14px;border-radius:999px;font-weight:800;text-decoration:none">Approve decisions ↓</a></div>""", unsafe_allow_html=True)
+
     question("2", "Why is it happening?", "diagnostic · where production is lost")
     left, right = st.columns([3, 2])
     lost = (SO.dropna(subset=["lost_production_pouches"]).groupby("material_id").lost_production_pouches.sum()
@@ -420,72 +452,61 @@ with ceo:
 - Root causes: supplier OTIF **{otif:.1f}%**, and **{len(stale)}** dead POs that make the open-order book look healthier than it is.
 """)
 
-    question("3", "What is likely to happen?", "predictive · move a scenario in the sidebar")
-    if scenario_on:
-        st.markdown(f"Under **{S.get('active') or 'this custom scenario'}**: inventory changes **{(MS['inv'] / MB['inv'] - 1) * 100:+.1f}%**, "
-                    f"**{MS['action']}** materials need action (base {MB['action']}), "
-                    f"**PKR {MS['cash'] / 1e6:,.2f}m** must be ordered now"
-                    + (f", and about **{MS['lost']:,.0f} pouches** of production are at risk." if MS["lost"] else ".")
-                    + (f" The MILP shows fill rate falling to **{net_fill:.0%}** because the plant runs out of capacity." if S.dem >= 20 else ""))
-    else:
-        st.markdown("Base case: no material is projected to breach its reorder point before the next receipt, but **printed film** has "
-                    "almost no stock on the shelf and depends on one PO in transit. Try the five scenario buttons in the sidebar.")
-    st.caption("Three PO-delay models (logistic, gradient boosting, neural network) were tested and found no reliable signal (AUC 0.49–0.54), so forward-looking risk here comes from "
-               "inventory and scenario logic, not from ML.")
+    question("3", "What is likely to happen?", "predictive · 12-week forecast and the five guideline scenarios")
+    left, right = st.columns([2, 3])
+    fa = FC[FC.Type == "Actual"].tail(26); ff = FC[FC.Type == "Future"].copy()
+    wk_f = float(ff.Forecast.iloc[0]) * (1 + S.dem / 100); ff = ff.assign(F=wk_f, lo=wk_f * .8, hi=wk_f * 1.2)
+    mini = (alt.Chart(ff).mark_area(color=YELLOW, opacity=.35).encode(x="Week_Start_Date:T", y="lo:Q", y2="hi:Q")
+            + alt.Chart(fa).mark_line(color=PLUM, strokeWidth=2.5).encode(x=alt.X("Week_Start_Date:T", title=None, axis=alt.Axis(format="%b %y")),
+                                                                         y=alt.Y("Actual_Demand:Q", title="Pouches / week"))
+            + alt.Chart(ff).mark_line(color=CHILLI, strokeWidth=3).encode(x="Week_Start_Date:T", y="F:Q"))
+    left.markdown(f"**Demand: next 12 weeks ≈ {wk_f * 12:,.0f} pouches** (±20% band)")
+    left.altair_chart(mini.properties(height=210, background="#FFFFFF", padding={"left": 8, "right": 12, "top": 8, "bottom": 8})
+                      .configure_axis(labelColor="#3D0C30", titleColor=PLUM_DARK, gridColor="#EFE3EA").configure_view(stroke=None),
+                      width="stretch", theme=None)
+    rows_ = []
+    for nm, kw in [("Demand +20%", dict(dem=20)), ("Lead time +7 days", dict(lead=7)), ("Inventory −10%", dict(svc_bc=0.90, q_bc=-30)),
+                   ("Gelatin delayed 30 days", dict(dmat="RM-003", ddays=30))]:
+        _, m_ = engine(**kw)
+        rows_.append([nm, m_["action"], m_["cash"] / 1e6, (m_["inv"] / MB["inv"] - 1) * 100, m_["lost"]])
+    rows_.append(["Five POs need attention", MB["action"], 0.0, 0.0, 0.0])
+    so = pd.DataFrame(rows_, columns=["If…", "Act on", "Order (PKR m)", "Inventory %", "At risk (pouches)"])
+    with right:
+        st.markdown(f"**If… then…** (base case: {MB['action']} material to act on, printed film almost empty)")
+        table(so, **{"Order (PKR m)": "%.2f", "Inventory %": "%+.1f", "At risk (pouches)": "%,.0f"})
+        st.caption("Click a scenario in the sidebar to run it live. PO delays could not be predicted (3 models, AUC 0.49–0.54), so these are scenario forecasts, not ML.")
 
-    question("4", "What should management do?", f"prescriptive · {len(ALERTS)} priority actions")
-    cols = st.columns(2)
-    for i, a in enumerate(ALERTS):
-        alert_card(cols[i % 2], *a)
-
-    question("Rs", "Business value: what management can approve today", "tick the actions you approve · totals update live")
-    P2P_YEARS = 2.0                                         # procure-to-pay data covers Jul 2024 – Jun 2026
-    cost_pouch = float(FG.std_cost_per_pouch.iloc[-1])
-    margin_pouch = cost_pouch / (1 - 0.2076) * 0.2076       # IIL gross margin 20.76% (REAL, Annual Report 2025 p.189)
-    inv_release = max(0.0, MB["inv"] - MS["inv"])
-    VALUE = [
-        # key, action, PKR, type, evidence, owner
-        ("v_net", "Redesign network to 3 DCs (with a standby 3PL)", NET["saving"], "Saving / year",
-         f"MILP result; sensitivity range PKR {NET['sens_min'] / 1e3:,.0f}–{NET['sens_max'] / 1e3:,.0f}k", "COO"),
-        ("v_leak", "Make suppliers invoice at the negotiated price", k("Savings leakage") * 1e6 / P2P_YEARS, "Saving / year",
-         f"PKR {k('Savings leakage'):.2f}m leaked over 2 yrs (incl. PKR {k('Volume discount not applied on invoice'):.2f}m volume discounts not applied)", "Procurement"),
-        ("v_contract", "Stop off-contract buying", k("Off-contract price premium paid") * 1e6 / P2P_YEARS, "Saving / year",
-         f"PKR {k('Off-contract price premium paid'):.2f}m premium over 2 yrs", "Procurement"),
-        ("v_epd", "Pay on time to capture 2/10 early-payment discounts", k("Early-payment discount leakage") * 1e6 / P2P_YEARS, "Saving / year",
-         f"PKR {k('Early-payment discount leakage'):.3f}m missed over 2 yrs", "Finance"),
-        ("v_recover", "Recover open volume-discount claims from suppliers", k("of which still unrecovered (open)") * 1e6, "One-off cash",
-         "Open 3-way-match exceptions", "Finance"),
-        ("v_stale", "Clean up 209 stale open POs", stale.committed_spend_PKR.sum(), "Commitment to verify",
-         "Overstated open commitments; not a profit, frees budget and planning accuracy", "Procurement"),
-    ]
-    if inv_release > 0:
-        VALUE.append(("v_inv", f"Adopt the inventory policy in '{S.get('active') or 'this scenario'}'", inv_release, "One-off cash",
-                      "Working capital released vs base policy", "Inventory"))
-    if MS["lost"] > 0:
-        VALUE.append(("v_risk", f"Act on the {S.dmat} delay alert now", MS["lost"] * margin_pouch, "Risk avoided",
-                      f"{MS['lost']:,.0f} pouches × PKR {margin_pouch:.2f} gross margin per pouch", "Supply Planning"))
+    st.markdown('<div id="decisions"></div>', unsafe_allow_html=True)
+    question("4", "What should management do?", f"prescriptive · tick the decisions you approve · totals update live")
     left, right = st.columns([3, 2])
     approved = []
     with left:
         for key, act, val, typ, ev, own in VALUE:
-            if st.checkbox(f"**{act}** — PKR {val / 1e6:,.2f}m · {typ}", key=key):
+            if st.checkbox(f"**{act}** — PKR {val / 1e6:,.2f}m · {typ} · {own}", key=key, help=ev):
                 approved.append((typ, val))
-            st.caption(f"{ev} · Owner: {own}")
     tot = lambda rows, t: sum(v for ty, v in rows if ty == t)
     allrows = [(typ, val) for _, _, val, typ, _, _ in VALUE]
     with right:
         for typ, colr in [("Saving / year", MILI), ("One-off cash", BLUE), ("Risk avoided", CHILLI_ORANGE), ("Commitment to verify", "#9C8A96")]:
             if tot(allrows, typ) == 0:
                 continue
-            st.markdown(f"""<div class="kpi" style="margin-bottom:10px;border-left:7px solid {colr};border-radius:0 12px 12px 0">
-            <div class="lab">{typ}</div><div class="val">PKR {tot(approved, typ) / 1e6:,.2f}m</div>
-            <div class="tgt">approved · of PKR {tot(allrows, typ) / 1e6:,.2f}m available</div></div>""", unsafe_allow_html=True)
-        st.caption("Categories are never added together: a yearly saving, one-off cash, avoided risk and a commitment check are different kinds of value. "
-                   "PKR figures from 2 years of procure-to-pay data are shown per year.")
+            ap, av = tot(approved, typ), tot(allrows, typ)
+            big = f"PKR {ap / 1e6:,.2f}m" if ap else f'<span style="color:#B9A3B2">PKR {av / 1e6:,.2f}m</span>'
+            sub = f"approved · of PKR {av / 1e6:,.2f}m available" if ap else "available · tick to approve"
+            st.markdown(f"""<div class="kc" style="margin-bottom:8px;border-top:0;border-left:7px solid {colr};text-align:left">
+            <div class="lab">{typ}</div><div class="val" style="font-size:1.7rem">{big}</div><div class="tgt">{sub}</div></div>""", unsafe_allow_html=True)
+        st.caption("Never added together: yearly savings, one-off cash, avoided risk and commitments are different kinds of value. Hover a decision for its evidence.")
+    covered = ("past their promised", "Off-contract", "3-DC network", "delayed")
+    ops = [a_ for a_ in ALERTS if not any(cv in a_[2] for cv in covered)]
+    if ops:
+        st.markdown(f"**Operational alerts** · {len(ops)} actions with no direct PKR saving")
+        cols = st.columns(len(ops) if len(ops) <= 3 else 3)
+        for i, a_ in enumerate(ops):
+            alert_card(cols[i % len(cols)], *a_)
 
     question("5", "Distribution and sourcing decision", "the only optimised result · MILP (PuLP), Milestone 3")
     c = st.columns(4, gap="small")
-    kpic(c[0], "Recommended DCs", NET["rec_dcs"], "Close 3 of 6 distribution centres", "grey")
+    kpic(c[0], "Recommended DCs", NET["rec_dcs"].replace("+", " · "), "Close 3 of 6 distribution centres", "grey")
     kpic(c[1], "Annual saving", f"PKR {NET['saving'] / 1e3:,.0f}k", f"{NET['saving_pct']:.1%} of network cost · range {NET['sens_min'] / 1e3:,.0f}–{NET['sens_max'] / 1e3:,.0f}k", "green")
     kpic(c[2], "Freight CO₂e", f"{ESG_NET.loc['MILP', 'vs']:+.1f}%", "vs current network · cost and carbon trade off", "amber")
     kpic(c[3], "Resilience", "No backup", "If one DC is lost the 3-DC plan is infeasible", "red")
