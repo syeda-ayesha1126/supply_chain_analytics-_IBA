@@ -1,0 +1,13 @@
+pillar,indicator,value,unit,note
+E,"Freight CO2e, current network",3.28,t CO2e / year,Network flows × DEFRA factor
+E,"Freight CO2e, recommended MILP network",3.33,t CO2e / year,+1.6% vs current
+E,"Freight CO2e per pouch, recommended",2.06,g CO2e / pouch,Primary + secondary legs
+E,Plastic film per pouch,0.82,g / pouch,BOM incl. 1% scrap
+E,Plastic film per year (FY2026),1.43,tonnes,Not recyclable in most local streams (multi-layer)
+E,Transit damage,0.147,% of pouches shipped,Shipments data
+S,Local sourcing share,76.8,% of spend,Domestic suppliers
+S,Halal and food-safety certification,ISO 22000 + SANHA Halal,all Candyland products,"REAL: IIL Annual Report 2025, p.131"
+G,On-contract buying,89.4,% of PO lines,Contract compliance flag
+G,Off-contract spend,7.38,PKR m,Maverick buying
+G,3-way-match exceptions,7.5,% of invoices,Control weakness indicator
+G,Stale open POs (> 90 days late),209,PO lines,Open-commitment data quality

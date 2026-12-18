@@ -21,9 +21,11 @@
 ##  About this portfolio
 Over one semester, I followed a single real product, **CandyLand Chili Mili** (an 18 g snack pouch made by **Ismail Industries Limited**, PSX: ISIL), through every stage of the supply chain: how much to make, how much to stock, and how to move it to customers.
 
-Each milestone builds on the previous one, so the forecast from Milestone 1 drives the inventory model in Milestone 2, which feeds the distribution network in Milestone 3.
+Each milestone builds on the previous one: the forecast from Milestone 1 drives the inventory model in Milestone 2, which feeds the distribution network in Milestone 3 and the procurement system in Milestone 4. The **capstone Control Tower** brings all of them together in one decision-support app.
 
-> ⚠️ All models use synthetic data calibrated to public information. None of it is company internal data.
+**Capstone business problem.** Customers are served (100% fill rate), but the factory makes only about 80% of its production plan because key materials run short, suppliers deliver on time and in full only 84.8% of the time, and 209 open purchase orders are long overdue. *Which decisions restore reliable supply at the lowest working capital, and what are they worth?*
+
+> ⚠️ All models use synthetic data calibrated to public information. None of it is company internal data. The only real figures are published facts from the Ismail Industries Annual Report 2025, each tagged **REAL** with its page number in [`Data/Real Data/IIL_Annual_Report_2025_facts.csv`](Data/Real%20Data/IIL_Annual_Report_2025_facts.csv).
 
 ##  Milestones at a glance
 
@@ -32,13 +34,15 @@ Each milestone builds on the previous one, so the forecast from Milestone 1 driv
 | 1 | [**Demand Forecasting**](01-Forecasting) | How much demand should we plan for the next 12 weeks? | Plan **414,504 units**; commit 80% now, keep 20% flexible. Best model WAPE **6.98%** | [Dashboard](01-Forecasting/MGT353_Forecasting_M1_Ayesha_IsmailIndustries-Dashboard.html) |
 | 2 | [**Inventory Management**](02-%20Inventory) | How much stock should we hold, and when should we reorder? | Fill rate **95.5% → 98.8%**, relevant cost **down about 80%** | [🔴 Live app](https://chilimili-inventory-analytics.streamlit.app/) |
 | 3 | [**Distribution Network**](03-%20Network%20Sourcing) | Is the current 6-DC network the cheapest way to serve demand? | Keep **3 of 6 DCs**, save **PKR 564k/yr (4.3%)** | [🔴 Live dashboard](https://syeda-ayesha1126.github.io/supply_chain_analytics-_IBA/03-%20Network%20Sourcing/dashboards/Distribution_Dashboards_interactive.html) |
-| 4 | [Risk & ESG](04-%20Risk-ESG) | *Coming soon* | | |
-| 5 | [Capstone](05-%20Capstone) | *Coming soon* | | |
+| 4 | [**Procurement Analytics**](Milestone%204/Chili_Mili_Milestone4) | Where is procure-to-pay losing time, money and reliability? | OTIF **84.8%**, PKR **7.38m** off-contract spend, **111/111** validation checks pass | [Folder](Milestone%204/Chili_Mili_Milestone4) |
+| 5 | [**Risk & ESG**](04-%20Risk-ESG) | What are the main supply risks, and what does the supply chain cost the environment? | Cheapest network adds **+1.6% freight CO₂e**; 1.43 t plastic film/yr; 9-risk register | [Notebook](04-%20Risk-ESG/01_Risk_ESG_Indicators.ipynb) |
+| 6 | [**Capstone: Control Tower**](05-%20Capstone) | What should management do now? | 4 dashboards, 5 live scenarios, ≤7 priority actions; ML tested honestly | [🔴 Live app](LIVE_APP_URL) |
 
 ```
- Forecast demand  ──▶  Set inventory policy  ──▶  Design distribution network  ──▶  Risk & ESG  ──▶  Capstone
-   (Milestone 1)          (Milestone 2)               (Milestone 3)                (M4)          (M5)
+ Forecast demand ──▶ Inventory policy ──▶ Network design ──▶ Procurement (BOM → POs) ──▶ Risk & ESG ──▶ Control Tower
+   (Milestone 1)       (Milestone 2)       (Milestone 3)        (Milestone 4)              (ESG)        (Capstone)
 ```
+The chain is checked in [`05- Capstone/integration/01_Golden_Thread.ipynb`](05-%20Capstone/integration/01_Golden_Thread.ipynb): annual demand agrees within 1–2% across all milestones, and PO quantities match BOM requirements for all 17 materials.
 
 ##  Highlights
 
@@ -80,12 +84,22 @@ MILP optimisation of the DC footprint, with sensitivity analysis
 | [`Data/`](Data) | Synthetic datasets used across the course |
 | [`00- Initial Working/`](00-%20Initial%20Working%20) | Early exploratory notebook |
 
+## 🤖 AI assistance disclosure
+AI tools (including Claude) were used to help write and debug code, structure notebooks, review calculations and draft documentation. Every model, number and recommendation was checked against the underlying data, and I can explain and reproduce each step. AI-use logs for each milestone are in the milestone folders. Data generation used fixed seeds (42) so results are reproducible.
+
+## 👥 Contributions
+| Name | Contribution |
+|---|---|
+| Syeda Ayesha | ADD YOUR CONTRIBUTIONS HERE |
+
 ## ▶️ Run it locally
 ```bash
 git clone https://github.com/syeda-ayesha1126/supply_chain_analytics-_IBA.git
 cd supply_chain_analytics-_IBA
 pip install -r requirements.txt
-streamlit run "02- Inventory/app.py"     # inventory dashboard
+streamlit run "05- Capstone/control_tower/app.py"   # capstone Control Tower
+streamlit run "02- Inventory/app.py"                # inventory dashboard
+pip install -r requirements-notebooks.txt           # extra packages to re-run the notebooks
 ```
 Each milestone folder has its own README with full reproduction steps.
 

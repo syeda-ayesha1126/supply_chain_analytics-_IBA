@@ -1,0 +1,5 @@
+model,tonne_km,pouches,tCO2e_per_year,g_CO2e_per_pouch,vs_baseline_%
+Baseline (as-is rule),61760.9663,3229352.0,3.2777,2.0299,0.0
+"LP-A: all 6 DCs, HUB only",61760.9663,3229352.001,3.2777,2.0299,0.0
+"LP-B: all 6 DCs, HUB + co-packer contracted",41995.3377,3327601.0,2.2287,1.3395,-32.0034
+MILP: optimised DCs and co-packer decision,62772.3168,3229352.0,3.3313,2.0632,1.6375

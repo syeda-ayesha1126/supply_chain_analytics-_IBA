@@ -1,0 +1,10 @@
+risk,likelihood,impact,evidence,mitigation,owner,score
+Gelatin supplier concentration,4,5,Top supplier 73% of gelatin spend (M4 Kraljic),Qualify second halal gelatin source,CPO,20
+Glucose shortages stop production,4,4,Largest production loss in inventory v1.0,Raise safety stock / second supplier,Supply planning,16
+Stale open POs,5,3,209 lines > 90 days late (M4),Clean up: cancel or re-confirm,Procurement,15
+Supplier OTIF below target,4,3,OTIF 84.8% vs 95% (M4),Quarterly supplier reviews,Procurement,12
+Demand surge beyond plant capacity,3,4,Fill rate 84% at +20% demand (M3 S2),Co-packer contract option,COO,12
+Flooding or extreme heat damages stock,3,4,Named by IIL itself: Annual Report 2025 p.95 (REAL),"Flood gates, drainage, temperature-controlled warehouses",Operations,12
+Loss of a distribution centre,2,5,3-DC plan infeasible if one DC is lost (M3 S4),Standby 3PL agreement,COO,10
+Off-contract buying,4,2,PKR 7.38m off contract (M4),Enforce contract releases,Procurement,8
+Network cost vs carbon trade-off,3,2,MILP network +1.6% freight CO2e,Report CO2 alongside cost; test co-packer,COO / Sustainability,6

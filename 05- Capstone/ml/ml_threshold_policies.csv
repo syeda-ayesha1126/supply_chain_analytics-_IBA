@@ -1,0 +1,5 @@
+policy,TP_caught,FP_false_alarms,FN_missed,TN,recall,precision,cost_PKR
+"Model, threshold 0.15",259,1668,31,252,0.8931,0.1344,4886000
+Flag every PO,290,1920,0,0,1.0,0.1312,3840000
+Flag no PO,0,0,290,1920,0.0,0.0,14500000
+Flag A-class materials only,118,906,172,1014,0.4069,0.1152,10412000

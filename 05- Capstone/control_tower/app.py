@@ -43,7 +43,7 @@ DISCLAIMER = "Synthetic data calibrated to public information. Not Ismail Indust
 st.set_page_config(page_title="Chili Mili Control Tower", page_icon="🌶️", layout="wide")
 
 # ---------------------------------------------------------------- Chilli Milli theme (colours sampled from the brand artwork)
-PLUM, PLUM_DARK, CHILLI, CHILLI_ORANGE, MILI = "#92236C", "#641650", "#C42222", "#FF8F29", "#7EC143"
+PLUM, PLUM_DARK, CHILLI, CHILLI_ORANGE, MILI = "#92236C", "#341539", "#C42222", "#FF8F29", "#7EC143"
 MAGENTA, YELLOW, BLUE, CREAM = "#E30D7D", "#F6D804", "#3D56A5", "#FBF4F8"
 FLAME, MAROON, GOLD = CHILLI_ORANGE, PLUM_DARK, YELLOW            # aliases used by the charts below
 def bar(df, x, y, color, x_title):
@@ -53,7 +53,7 @@ def bar(df, x, y, color, x_title):
                     y=alt.Y(y, sort="-x", title=None),
                     tooltip=[alt.Tooltip(y), alt.Tooltip(x, format=",.0f")])
             .properties(height=max(220, 34 * len(df)), background="#FFFFFF", padding={"left": 10, "right": 18, "top": 10, "bottom": 10})
-            .configure_axis(labelColor="#3D0C30", titleColor="#641650", labelFontSize=13, titleFontSize=13,
+            .configure_axis(labelColor="#3D0C30", titleColor="#341539", labelFontSize=13, titleFontSize=13,
                             gridColor="#EFE3EA", domainColor="#C9B3C1", labelLimit=320)
             .configure_view(stroke=None))
 
@@ -77,7 +77,7 @@ st.markdown(f"""
   [data-testid="stSidebar"] [data-testid="stSelectbox"] label, [data-testid="stSidebar"] [data-testid="stSelectbox"] label * {{ color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }}
   .cm-stripe {{ display: flex; height: 8px; border-radius: 18px 18px 0 0; overflow: hidden; }}
   .cm-stripe div {{ flex: 1; }}
-  .cm-hero {{ background: {PLUM}; border-radius: 0 0 18px 18px; padding: 20px 28px; margin-bottom: 14px; }}
+  .cm-hero {{ background: {PLUM_DARK}; border-radius: 0 0 18px 18px; padding: 20px 28px; margin-bottom: 14px; }}
   .cm-hero h1 {{ color: #FFFFFF; margin: 0; font-size: 2.1rem; font-weight: 800; }}
   .cm-hero .c {{ color: {CHILLI_ORANGE}; }} .cm-hero .m {{ color: {MILI}; }}
   .cm-hero p  {{ color: #F7E3EF; margin: 4px 0 0 0; font-size: .95rem; }}
@@ -87,7 +87,7 @@ st.markdown(f"""
   [data-testid="stMetricValue"] {{ color: {PLUM}; font-weight: 800; }}
   .stTabs [role="tab"] {{ background: #F3DDEA; border-radius: 10px 10px 0 0; padding: 8px 16px; color: {PLUM_DARK}; font-weight: 600; }}
   .stTabs [role="tab"][aria-selected="true"] p {{ color: #FFFFFF !important; }}
-  .stTabs [role="tab"][aria-selected="true"] {{ background: {PLUM} !important; color: #FFFFFF !important; }}
+  .stTabs [role="tab"][aria-selected="true"] {{ background: {PLUM_DARK} !important; color: #FFFFFF !important; }}
   h2, h3 {{ color: {PLUM_DARK} !important; }}
   .stApp [data-testid="stMain"] p, .stApp [data-testid="stMain"] li, .stApp [data-testid="stMain"] strong,
   .stApp [data-testid="stMain"] [data-testid="stCaptionContainer"] {{ color: #3D0C30; }}
@@ -135,7 +135,7 @@ st.markdown(f"""<style>
  .dot {{ display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:6px; }}
  .pill {{ display:inline-block; border-radius:999px; padding:1px 9px; font-size:.72rem; font-weight:700; color:#fff; float:right; }}
  .q {{ display:flex; align-items:center; gap:10px; margin:18px 0 8px; }}
- .q .n {{ background:{PLUM}; color:#fff; border-radius:8px; padding:2px 10px; font-weight:800; }}
+ .q .n {{ background:{PLUM_DARK}; color:#fff; border-radius:8px; padding:2px 10px; font-weight:800; }}
  .q .t {{ color:{PLUM_DARK}; font-weight:800; font-size:1.25rem; }}
  .q .s {{ color:#6B5563; font-size:.9rem; }}
  .alert {{ background:#fff; border-radius:12px; padding:12px 14px; border:1px solid #EFDDE8; border-left:7px solid; margin-bottom:10px; }}
@@ -324,6 +324,19 @@ if (SCEN.scenario_id.eq("S4") & SCEN.status.eq("Infeasible")).any():
 order = {"High": 0, "Medium": 1, "Low": 2}
 ALERTS = sorted(alerts, key=lambda a: order[a[0]])[:7]
 
+# ---------------------------------------------------------------- ESG outputs (04- Risk-ESG)
+ESG_DIR = os.path.join(ROOT, "04- Risk-ESG")
+ESG = pd.read_csv(os.path.join(ESG_DIR, "esg_indicators.csv"))
+ESG_NET = pd.read_csv(os.path.join(ESG_DIR, "network_co2_by_design.csv"))
+ESG_NET["key"] = ESG_NET.model.str.split(":").str[0].str.split(" ").str[0]
+ESG_NET = ESG_NET.set_index("key").rename(columns={"vs_baseline_%": "vs"})
+
+INTEG = os.path.join(ROOT, "05- Capstone", "integration")
+FC = pd.read_csv(os.path.join(INTEG, "forecast_weekly.csv"), parse_dates=["Week_Start_Date"])
+REQ = pd.read_csv(os.path.join(INTEG, "material_requirements_next12w.csv"))
+REAL = pd.read_csv(os.path.join(ROOT, "Data", "Real Data", "IIL_Annual_Report_2025_facts.csv")).set_index("fact")
+rv = lambda f: REAL.loc[f, "value"]
+
 # ---------------------------------------------------------------- header
 HERO = f"""<div class="cm-stripe"><div style="background:{CHILLI_ORANGE}"></div><div style="background:{YELLOW}"></div>
 <div style="background:{MAGENTA}"></div><div style="background:{BLUE}"></div><div style="background:{MILI}"></div><div style="background:{CHILLI}"></div></div>
@@ -363,7 +376,7 @@ if scenario_on:
     else:
         delta_box(c[4], "Gelatin days of cover", MB["gel_cover"], MS["gel_cover"], lambda v: f"{v:.1f}", worse_if_up=False)
 
-ceo, proc, inv, risk, net = st.tabs(["CEO / COO", "Procurement & Suppliers", "Inventory & Production", "Predictive Risk", "Network"])
+ceo, proc, inv, risk = st.tabs(["CEO / Executive", "Procurement & Supplier", "Inventory & User Department", "Predictive Risk & ESG"])
 
 # ================================================================ CEO / COO
 with ceo:
@@ -376,6 +389,15 @@ with ceo:
     kpi(c[0], "Production plan attainment", f"{attain:.1%}", "Target ≥ 95% · completed ÷ planned, 3 yrs", "red" if attain < .9 else "amber")
     kpi(c[1], "Materials needing action", f"{MS['action']}", "Target 0 · expedite or order now", "red" if MS["action"] else "green")
     kpi(c[2], "Stale open POs (> 90 days late)", f"{len(stale)}", f"Target 0 · PKR {stale.committed_spend_PKR.sum() / 1e6:,.2f}m", "red" if len(stale) else "green")
+
+    st.markdown('<div style="margin:14px 0 6px;color:#341539;font-weight:700">Company context · published figures '
+                '<span class="pill" style="background:#3D56A5;float:none">REAL · IIL Annual Report 2025</span></div>', unsafe_allow_html=True)
+    c = st.columns(4)
+    kpi(c[0], "Group net sales FY2025", f"PKR {float(rv('Net sales FY2025')) / 1000:,.1f}bn", "−3.4% vs FY2024 · p.189", "grey")
+    kpi(c[1], "Inventory turnover", f"{float(rv('Inventory turnover FY2025')):.2f}×", "Cost of sales ÷ average inventory · p.194", "grey")
+    kpi(c[2], "Days in inventory", f"{float(rv('Days in inventory FY2025')):.0f} days", "Up from 64 days in FY2024 · p.194", "amber")
+    kpi(c[3], "Average inventory", f"PKR {float(rv('Average inventory FY2025')) / 1000:,.1f}bn", "Working capital tied up · p.194", "grey")
+    st.caption("Group-level published figures for context. Every other number on this page is from the synthetic Chili Mili model.")
 
     question("2", "Why is it happening?", "diagnostic · where production is lost")
     left, right = st.columns([3, 2])
@@ -401,13 +423,25 @@ with ceo:
     else:
         st.markdown("Base case: no material is projected to breach its reorder point before the next receipt, but **printed film** has "
                     "almost no stock on the shelf and depends on one PO in transit. Try the five scenario buttons in the sidebar.")
-    st.caption("The PO-delay model was tested honestly and found no reliable signal (AUC 0.53), so forward-looking risk here comes from "
+    st.caption("Three PO-delay models (logistic, gradient boosting, neural network) were tested and found no reliable signal (AUC 0.49–0.54), so forward-looking risk here comes from "
                "inventory and scenario logic, not from ML.")
 
     question("4", "What should management do?", f"prescriptive · {len(ALERTS)} priority actions")
     cols = st.columns(2)
     for i, a in enumerate(ALERTS):
         alert_card(cols[i % 2], *a)
+
+    question("5", "Distribution and sourcing decision", "the only optimised result · MILP (PuLP), Milestone 3")
+    c = st.columns(4)
+    kpi(c[0], "Recommended DCs", NET["rec_dcs"], "Close 3 of 6 distribution centres", "grey")
+    kpi(c[1], "Annual saving", f"PKR {NET['saving'] / 1e3:,.0f}k", f"{NET['saving_pct']:.1%} of network cost · range {NET['sens_min'] / 1e3:,.0f}–{NET['sens_max'] / 1e3:,.0f}k", "green")
+    kpi(c[2], "Freight CO₂e", f"{ESG_NET.loc['MILP', 'vs']:+.1f}%", "vs current network · cost and carbon trade off", "amber")
+    kpi(c[3], "Resilience", "No backup", "If one DC is lost the 3-DC plan is infeasible", "red")
+    with st.expander("MILP stress tests"):
+        t = SCEN[["scenario", "plan", "status", "open_dcs", "fill_rate", "cost_per_unit_served", "saving_vs_scenario_baseline_annual", "note"]].copy()
+        t["fill_rate"] = t.fill_rate * 100
+        t.columns = ["Scenario", "Plan", "Status", "Open DCs", "Fill rate %", "Cost per pouch (PKR)", "Annual saving (PKR)", "Note"]
+        table(t, **{"Fill rate %": "%.1f", "Cost per pouch (PKR)": "%.2f", "Annual saving (PKR)": "%,.0f"})
 
 # ================================================================ PROCUREMENT
 with proc:
@@ -485,7 +519,43 @@ with inv:
     kpi(c[2], "Order now", f"{(P.status == 'Order now').sum()}", f"PKR {MS['cash'] / 1e6:,.2f}m to release", "red" if (P.status == "Order now").any() else "green")
     kpi(c[3], "Production plan attainment", f"{attain:.1%}", "Target ≥ 95%", "red")
 
-    st.markdown("**Stock health: days of cover on hand vs supplier lead time**")
+
+    question("D", "Demand versus availability", "Milestone 1 forecast → BOM → materials needed vs stock")
+    fut = FC[FC.Type == "Future"].copy()
+    wk = float(fut.Forecast.iloc[0]) * (1 + S.dem / 100)
+    c = st.columns(4)
+    kpi(c[0], "Forecast demand, next 12 weeks", f"{wk * 12:,.0f}", f"{wk:,.0f} pouches/week · Naive model (M1)" + (f" · scenario {S.dem:+d}%" if S.dem else ""), "grey")
+    kpi(c[1], "Forecast accuracy", f"{100 - FORECAST_WAPE:.1f}%", "12-week holdout, WAPE 6.98% · re-checked", "green")
+    rq = REQ.copy()
+    rq["weeks_covered"] = rq.available / (rq.need_12w / 12 * (1 + S.dem / 100))
+    rq["lead_weeks"] = (rq.lead_mean_days + S.lead) / 7
+    short = rq[rq.weeks_covered < rq.lead_weeks]
+    kpi(c[2], "Materials covering less than lead time", f"{len(short)}", ", ".join(short.component_name.str.replace(" - empty, purchased", "", regex=False).head(3)) or "None", "red" if len(short) else "green")
+    kpi(c[3], "80/20 supply plan (M1)", f"{wk * 12 * .8:,.0f}", "Commit 80% now, keep 20% flexible", "grey")
+    act = FC[FC.Type == "Actual"].tail(52)
+    hold = FC[FC.Type == "Holdout"]
+    fut = fut.assign(F=wk, lo=wk * .8, hi=wk * 1.2)
+    band = alt.Chart(fut).mark_area(color=YELLOW, opacity=.35).encode(x="Week_Start_Date:T", y="lo:Q", y2="hi:Q")
+    l_act = alt.Chart(act).mark_line(color=PLUM, strokeWidth=2.5).encode(
+        x=alt.X("Week_Start_Date:T", title=None, axis=alt.Axis(format="%b %y")), y=alt.Y("Actual_Demand:Q", title="Pouches per week"),
+        tooltip=[alt.Tooltip("Week_Start_Date:T", format="%d %b %Y"), alt.Tooltip("Actual_Demand:Q", format=",.0f")])
+    l_hold = alt.Chart(hold).mark_line(color=CHILLI_ORANGE, strokeDash=[5, 3], strokeWidth=2.5).encode(x="Week_Start_Date:T", y="Naive_Forecast:Q")
+    l_fut = alt.Chart(fut).mark_line(color=CHILLI, strokeWidth=3).encode(x="Week_Start_Date:T", y="F:Q",
+        tooltip=[alt.Tooltip("Week_Start_Date:T", format="%d %b %Y"), alt.Tooltip("F:Q", format=",.0f", title="Forecast")])
+    left, right = st.columns([3, 2])
+    left.markdown("**Weekly demand: last 52 weeks actual (plum), holdout test (orange dashes), next 12 weeks forecast (red, ±20% band)**")
+    left.altair_chart((band + l_act + l_hold + l_fut).properties(height=280, background="#FFFFFF", padding={"left": 10, "right": 18, "top": 10, "bottom": 10})
+                      .configure_axis(labelColor="#3D0C30", titleColor=PLUM_DARK, gridColor="#EFE3EA").configure_view(stroke=None),
+                      width="stretch", theme=None)
+    right.markdown("**Weeks of forecast demand covered by stock + open orders**")
+    t = rq.sort_values("weeks_covered").head(8)[["component_name", "weeks_covered", "lead_weeks", "need_12w", "available", "component_uom"]].copy()
+    t["component_name"] = t.component_name.str.replace(" - empty, purchased", "", regex=False)
+    t.columns = ["Material", "Weeks covered", "Lead time (weeks)", "Need, 12 weeks", "On hand + on order", "Unit"]
+    with right:
+        table(t, **{"Weeks covered": "%.1f", "Lead time (weeks)": "%.1f", "Need, 12 weeks": "%,.0f", "On hand + on order": "%,.0f"})
+    right.caption("Covered < lead time means an order must be placed now. Move the demand or lead-time slider to see it change.")
+
+    question("S", "Stock health", "days of cover on hand vs supplier lead time")
     h = P.copy()
     h["label"] = h.name.str.replace(" - empty, purchased", "", regex=False) + " (" + h.criticality_class + ")"
     h["cover"] = h.days_cover.clip(lower=0.6, upper=60)   # tiny stub so zero stock is still visible
@@ -532,6 +602,7 @@ with risk:
         ("Loss of a distribution centre", 2, 5, "3-DC plan infeasible if one DC is lost", "COO"),
         ("Demand surge beyond plant capacity", 3, 4, f"Fill rate {net_fill:.0%} at +20% demand (MILP)", "COO"),
         ("Off-contract buying", 4, 2, f"PKR {off_contract:.2f}m off contract", "Procurement"),
+        ("Flooding or extreme heat damages stock", 3, 4, "Named by IIL itself (Annual Report 2025 p.95)", "Operations"),
     ], columns=["Risk", "Likelihood", "Impact", "Evidence", "Owner"])
     RISKS["Score"] = RISKS.Likelihood * RISKS.Impact
     RISKS["Level"] = np.select([RISKS.Score >= 15, RISKS.Score >= 8], ["High", "Medium"], "Low")
@@ -556,9 +627,29 @@ with risk:
         table(t)
 
     question("ML", "PO delay prediction: honest status", "")
-    st.info("A leakage-safe logistic regression (time-based split, only facts known when the PO is issued) scored a test ROC-AUC of 0.53, "
-            "barely better than chance, because delays in the synthetic data are largely random. We therefore do not rely on it. "
-            "POs are prioritised by business rules (days overdue × material criticality); the model score is shown for reference only.")
+    MLC = pd.read_csv(os.path.join(ML, "ml_model_comparison.csv"))
+    MLP_ = pd.read_csv(os.path.join(ML, "ml_threshold_policies.csv"))
+    st.markdown("Target: **is a PO line late?** (last receipt after promised date). Features: only facts known when the PO is issued "
+                "(supplier history, material, origin, lead time, value, month). Train on POs issued before Jan 2026, test on Jan–Jun 2026.")
+    left, right = st.container(), st.container()
+    mc = MLC.rename(columns={"model": "Model", "test_ROC_AUC": "ROC-AUC (0.5 = coin flip)", "test_PR_AUC": "PR-AUC",
+                             "late_rate_baseline_PR_AUC": "PR-AUC of random guess"})[["Model", "ROC-AUC (0.5 = coin flip)", "PR-AUC", "PR-AUC of random guess"]]
+    with left:
+        st.markdown("**Three models, same data: none beats chance**")
+        table(mc, **{"ROC-AUC (0.5 = coin flip)": "%.3f", "PR-AUC": "%.3f", "PR-AUC of random guess": "%.3f"})
+        st.caption("The neural network (our deep learning test) scored lowest. More complexity added nothing, so we did not deploy it.")
+    pt = MLP_.copy()
+    pt["recall"] = pt.recall * 100
+    pt["cost_PKR"] = pt.cost_PKR / 1e6
+    pt = pt[["policy", "TP_caught", "FN_missed", "FP_false_alarms", "recall", "cost_PKR"]]
+    pt.columns = ["Policy (test period)", "Late POs caught", "Missed (false negatives)", "False alarms", "Recall %", "Cost (PKR m)"]
+    with right:
+        st.markdown("**Which alert policy costs least?**")
+        table(pt, **{"Recall %": "%.0f", "Cost (PKR m)": "%.2f"})
+        st.caption("ASSUMED costs: a missed late PO PKR 50,000 (disruption, expediting); a false alarm PKR 2,000 (a buyer's call). "
+                   "Because a miss costs 25× a false alarm and the model cannot tell late from on-time, following up every PO is cheapest.")
+    st.info("Decision: no ML model is deployed. POs are prioritised by business rules (days overdue × material criticality). "
+            "Better predictors would need new data, e.g. supplier dispatch notices (ASN), port congestion and FX events.")
     if R is not None:
         st.markdown("**Five POs needing immediate attention** (recently late, A-class first, highest value)")
         t = TOP5[["po_line_id", "supplier_id", "material_id", "criticality_class", "line_value_PKR", "promised_date", "days_overdue"]].copy()
@@ -573,17 +664,46 @@ with risk:
     else:
         st.error("Run 05- Capstone/ml/01_PO_Delay_Baseline.ipynb first to create po_risk_register.csv")
 
-# ================================================================ NETWORK
-with net:
+    question("ESG", "Sustainability and governance", "SECP ESG Disclosure Guidelines · added with faculty approval")
+    e = ESG.set_index("indicator")
+    v = lambda n: e.loc[n, "value"]
     c = st.columns(4)
-    kpi(c[0], "Recommended DCs", NET["rec_dcs"], "Optimised with a MILP (PuLP)", "grey")
-    kpi(c[1], "Annual saving", f"PKR {NET['saving'] / 1e3:,.0f}k", f"{NET['saving_pct']:.1%} of network cost", "green")
-    kpi(c[2], "Cost per pouch", f"PKR {NET['cpu_r']:.2f}", f"Was PKR {NET['cpu_b']:.2f}", "green")
-    kpi(c[3], "Saving range", f"{NET['sens_min'] / 1e3:,.0f}–{NET['sens_max'] / 1e3:,.0f}k", "Sensitivity to cost assumptions", "grey")
-    st.markdown("**Stress tests from the MILP**")
-    t = SCEN[["scenario", "plan", "status", "open_dcs", "fill_rate", "cost_per_unit_served", "saving_vs_scenario_baseline_annual", "note"]].copy()
-    t["fill_rate"] = t.fill_rate * 100
-    t.columns = ["Scenario", "Plan", "Status", "Open DCs", "Fill rate %", "Cost per pouch (PKR)", "Annual saving (PKR)", "Note"]
-    table(t, **{"Fill rate %": "%.1f", "Cost per pouch (PKR)": "%.2f", "Annual saving (PKR)": "%,.0f"})
-    st.caption("The only optimisation in this Control Tower. At +20% demand the plant, not the network, is the bottleneck: "
-               "fill rate falls to about 84% in every design.")
+    kpi(c[0], "Freight CO₂e, recommended network", f"{float(v('Freight CO2e, recommended MILP network')):.2f} t/yr",
+        f"{v('Freight CO2e per pouch, recommended')} g per pouch · +1.6% vs current", "amber")
+    kpi(c[1], "Plastic film", f"{float(v('Plastic film per year (FY2026)')):.2f} t/yr", f"{v('Plastic film per pouch')} g multi-layer film per pouch", "amber")
+    kpi(c[2], "Local sourcing", f"{float(v('Local sourcing share')):.1f}%", "Share of spend with Pakistani suppliers", "green")
+    kpi(c[3], "On-contract buying", f"{float(v('On-contract buying')):.1f}%", f"PKR {v('Off-contract spend')}m off contract · {v('3-way-match exceptions')}% match exceptions", "amber")
+    left, right = st.columns([3, 2])
+    co = ESG_NET.reset_index()
+    co["design"] = co.model.str.replace(r"^(LP-A|LP-B|MILP): ?", "", regex=True).str.replace("Baseline (as-is rule)", "Current network (6 DCs)", regex=False)
+    co.loc[co.key == "MILP", "design"] = "Recommended MILP (3 DCs)"
+    co.loc[co.key == "LP-B", "design"] = "6 DCs + co-packer"
+    co = co[co.key != "LP-A"]
+    cc = alt.Chart(co).mark_bar(cornerRadiusEnd=4, height=28).encode(
+        x=alt.X("tCO2e_per_year:Q", title="Freight t CO₂e per year"), y=alt.Y("design:N", sort="-x", title=None),
+        color=alt.Color("design:N", legend=None, scale=alt.Scale(domain=list(co.design), range=[PLUM, MILI, CHILLI])),
+        tooltip=["design", alt.Tooltip("tCO2e_per_year", format=".2f"), alt.Tooltip("g_CO2e_per_pouch", format=".2f", title="g per pouch"),
+                 alt.Tooltip("vs", format="+.1f", title="% vs current")])
+    left.markdown("**Freight CO₂e by network design**")
+    left.altair_chart(cc.properties(height=170, background="#FFFFFF", padding={"left": 10, "right": 18, "top": 10, "bottom": 10})
+                      .configure_axis(labelColor="#3D0C30", titleColor=PLUM_DARK, gridColor="#EFE3EA", labelLimit=260)
+                      .configure_view(stroke=None), width="stretch", theme=None)
+    right.markdown("""
+**What it means**
+- The cheapest network is **not** the greenest: closing 3 DCs saves PKR 564k/yr but adds 1.6% freight CO₂e.
+- A co-packer would cut freight CO₂e by about 32%.
+- For an 18 g sweet, **packaging (1.43 t of plastic film a year) matters more than trucks**.
+- Governance is the weakest pillar: off-contract buying, match exceptions and 209 stale POs.
+""")
+    st.markdown('<div style="margin:6px 0;color:#341539;font-weight:700">What Ismail Industries itself discloses '
+                '<span class="pill" style="background:#3D56A5;float:none">REAL · Annual Report 2025</span></div>', unsafe_allow_html=True)
+    c = st.columns(3)
+    kpi(c[0], "Solar capacity at factories", f"{float(rv('Solar generation capacity at factories')):.2f} MW", "p.100", "green")
+    kpi(c[1], "Candyland certification", "ISO 22000 · Halal", "SANHA halal, all Candyland products · p.131", "green")
+    kpi(c[2], "Quantified GHG, energy, water", "Not yet reported", "Company cites data-collection challenges · p.80", "amber")
+    st.caption("Our freight CO₂e estimate fills part of the gap the company names on p.80: a supply-chain view of Scope 3 transport emissions.")
+    with st.expander("All ESG indicators and method"):
+        t = ESG.copy(); t.columns = ["Pillar", "Indicator", "Value", "Unit", "Note"]
+        table(t)
+        st.caption("Freight CO₂e = tonne-km from the Milestone 3 network flows × 0.10614 kg CO₂e/t-km (UK DEFRA/BEIS 2022, diesel HGV average laden). "
+                   "The comparison between designs is more reliable than the absolute tonnes. No energy, water or workforce data exist, so those areas are out of scope.")

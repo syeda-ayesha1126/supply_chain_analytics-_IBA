@@ -1,0 +1,5 @@
+model,test_ROC_AUC,test_PR_AUC,train_seconds,late_rate_baseline_PR_AUC
+Logistic regression (baseline),0.5236,0.1392,0.0549,0.1312
+Gradient boosting (trees),0.5346,0.1472,0.4265,0.1312
+Neural network (MLP 32-16),0.492,0.1388,0.1275,0.1312
+Supplier history rate only (rule),0.5315,0.151,0.0,0.1312
