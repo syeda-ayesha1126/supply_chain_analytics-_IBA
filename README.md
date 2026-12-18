@@ -90,7 +90,7 @@ AI tools (including Claude) were used to help write and debug code, structure no
 ## 👥 Contributions
 | Name | Contribution |
 |---|---|
-| Syeda Ayesha | ADD YOUR CONTRIBUTIONS HERE |
+| Syeda Ayesha | Everything was verified  |
 
 ## ▶️ Run it locally
 ```bash
