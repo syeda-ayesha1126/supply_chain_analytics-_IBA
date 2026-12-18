@@ -20,8 +20,8 @@ Customers are served (100% fill rate), but the factory makes only **80% of its p
 | Dashboard | Main content |
 |---|---|
 | **CEO / Executive** | **Business value panel: management ticks the actions it approves and sees yearly savings (PKR 1.12m/yr available), one-off cash, risk avoided and commitments to verify, never added together**; six KPIs vs target; published company context (inventory turnover 5.34×, 68 days); why production is lost; scenario outlook; up to 7 priority actions with owner and PKR impact; network decision (MILP) |
-| **Procurement & Supplier** | PR-to-PO time, OTD, price variance, match exceptions; monthly OTIF vs 95% target; supplier risk quadrant; open-PO ageing; spend by category; scorecard and Kraljic |
-| **Inventory & User Department** | Forecast vs actual and next 12 weeks; weeks of demand covered vs lead time; stock health chart; exception list; live safety stock and reorder point |
+| **Procurement & Supplier** | Category filter and one-supplier drill-down (KPIs + its open POs); payment terms and discount opportunities; PR-to-PO time, OTD, price variance, match exceptions; monthly OTIF vs 95% target; supplier risk quadrant; open-PO ageing; spend by category; scorecard and Kraljic |
+| **Inventory & User Department** | Criticality and material-type filters; excess and slow-moving stock list; Forecast vs actual and next 12 weeks; weeks of demand covered vs lead time; stock health chart; exception list; live safety stock and reorder point |
 | **Predictive Risk & ESG** | Risk heat map (9 risks); ML results and alert-policy costs; five POs needing attention; freight CO₂e by network design; real IIL ESG disclosures |
 
 ## Executive Decision Challenge (sidebar buttons)

@@ -498,22 +498,49 @@ with proc:
     kpi(c[2], "Price variance vs standard", f"PKR {k('PPV vs BOM v1.0 standard'):.2f}m", f"{k('PPV % of standard'):.1f}% above standard cost", "amber")
     kpi(c[3], "3-way match exceptions", f"{k('3-way match exception rate'):.1f}%", "Target ≤ 5%", "amber")
 
-    closed = F[F.last_grn_date.notna()].copy()
+    st.markdown('<div style="margin:12px 0 4px;color:#341539;font-weight:700">Filter and drill down</div>', unsafe_allow_html=True)
+    fc1, fc2 = st.columns(2)
+    cats = ["All categories"] + sorted(F.category.dropna().unique())
+    sel_cat = fc1.selectbox("Supplier category", cats, key="f_cat")
+    Fp = F if sel_cat == "All categories" else F[F.category == sel_cat]
+    sup_rank = Fp.groupby("supplier_name").committed_spend_PKR.sum().sort_values(ascending=False)
+    sel_sup = fc2.selectbox("Drill into one supplier", ["None"] + list(sup_rank.index), key="f_sup")
+    SC_F = SCORE if sel_cat == "All categories" else SCORE[SCORE.category == sel_cat]
+    if sel_sup != "None":
+        row = SCORE[SCORE.supplier_name == sel_sup]
+        Fs = F[F.supplier_name == sel_sup]
+        os_ = Fs[Fs.line_status != "closed"].copy()
+        os_["days_overdue"] = (CUT - os_.promised_date).dt.days
+        c = st.columns(5)
+        r0 = row.iloc[0] if len(row) else None
+        kpi(c[0], "Spend", f"PKR {Fs.committed_spend_PKR.sum() / 1e6:,.2f}m", f"{Fs.committed_spend_PKR.sum() / F.committed_spend_PKR.sum():.1%} of total", "grey")
+        if r0 is not None:
+            kpi(c[1], "OTIF", f"{r0.otif_pct:.1f}%", "Target ≥ 95%", "red" if r0.otif_pct < 90 else "amber" if r0.otif_pct < 95 else "green")
+            kpi(c[2], "Quality accepted", f"{r0.quality_accept_pct:.1f}%", "Share of qty lines without rejection", "green" if r0.quality_accept_pct >= 97 else "amber")
+            kpi(c[3], "Score / grade", f"{r0.score_0_100:.0f} · {r0.grade}", "Supplier scorecard (M4)", "red" if r0.grade == "C" else "amber" if r0.grade == "B" else "green")
+        kpi(c[4], "Open PO lines", f"{len(os_)}", f"{(os_.days_overdue > 0).sum()} past promised date", "red" if (os_.days_overdue > 90).any() else "grey")
+        if len(os_):
+            t = os_.sort_values("days_overdue", ascending=False)[["po_line_id", "material_id", "name", "line_value_PKR", "promised_date", "days_overdue"]].copy()
+            t["promised_date"] = t.promised_date.dt.strftime("%d %b %Y")
+            t.columns = ["PO line", "Material", "Name", "Value (PKR)", "Promised", "Days late"]
+            st.markdown(f"**Open POs with {sel_sup}**")
+            table(t, **{"Value (PKR)": "%,.0f"})
+    closed = Fp[Fp.last_grn_date.notna()].copy()
     closed["month"] = closed.last_grn_date.dt.to_period("M").dt.to_timestamp()
     trend = closed.groupby("month").agg(otif=("otif_flag", lambda x: (x == "Y").mean() * 100)).reset_index()
     line = alt.Chart(trend).mark_line(color=PLUM, point=alt.OverlayMarkDef(color=PLUM, size=40), strokeWidth=3).encode(
         x=alt.X("month:T", title=None, axis=alt.Axis(format="%b %y")),
-        y=alt.Y("otif:Q", title="OTIF %", scale=alt.Scale(domain=[70, 100])),
+        y=alt.Y("otif:Q", title="OTIF %", scale=alt.Scale(domain=[min(70, 5 * int(trend.otif.min() // 5)), 100])),
         tooltip=[alt.Tooltip("month:T", format="%b %Y"), alt.Tooltip("otif:Q", format=".1f")])
     target = alt.Chart(pd.DataFrame({"y": [95]})).mark_rule(color=MILI, strokeDash=[6, 4], strokeWidth=2).encode(y="y:Q")
     left, right = st.columns(2)
-    left.markdown("**Monthly supplier OTIF vs 95% target**")
+    left.markdown(f"**Monthly supplier OTIF vs 95% target** · {sel_cat}")
     left.altair_chart((line + target).properties(height=300, background="#FFFFFF", padding={"left": 10, "right": 18, "top": 10, "bottom": 10})
                       .configure_axis(labelColor="#3D0C30", titleColor=PLUM_DARK, gridColor="#EFE3EA")
                       .configure_view(stroke=None), width="stretch", theme=None)
     left.caption("Never reaches target in 24 months: a structural supplier problem, not a bad month.")
 
-    sc = SCORE.copy()
+    sc = SC_F.copy()
     sc["spend_m"] = sc.spend_PKR / 1e6
     quad = alt.Chart(sc).mark_circle(opacity=.85, stroke="#fff").encode(
         x=alt.X("spend_m:Q", title="Spend (PKR m, log scale)", scale=alt.Scale(type="log")),
@@ -531,9 +558,10 @@ with proc:
     right.caption("Bottom-right = big spend, weak delivery: the suppliers to review first. Hover for names.")
 
     left, right = st.columns(2)
-    bins = pd.cut(open_.days_overdue, [-999, 0, 30, 90, 365, 9999],
+    open_f = open_ if sel_cat == "All categories" else open_[open_.category == sel_cat]
+    bins = pd.cut(open_f.days_overdue, [-999, 0, 30, 90, 365, 9999],
                   labels=["Not yet due", "1–30 days late", "31–90 days late", "91–365 days late", "Over 1 year late"])
-    age = open_.groupby(bins, observed=False).agg(lines=("po_line_id", "count")).reset_index().rename(columns={"days_overdue": "age"})
+    age = open_f.groupby(bins, observed=False).agg(lines=("po_line_id", "count")).reset_index().rename(columns={"days_overdue": "age"})
     age_c = alt.Chart(age).mark_bar(cornerRadiusEnd=4, height=26).encode(
         x=alt.X("lines:Q", title="Open PO lines"), y=alt.Y("age:N", sort=list(age.age), title=None),
         color=alt.Color("age:N", legend=None, scale=alt.Scale(domain=list(age.age), range=[MILI, YELLOW, CHILLI_ORANGE, CHILLI, PLUM_DARK])),
@@ -542,10 +570,28 @@ with proc:
     left.altair_chart(age_c.properties(height=230, background="#FFFFFF", padding={"left": 10, "right": 18, "top": 10, "bottom": 10})
                       .configure_axis(labelColor="#3D0C30", titleColor=PLUM_DARK, gridColor="#EFE3EA", labelLimit=200)
                       .configure_view(stroke=None), width="stretch", theme=None)
-    sp = F.groupby("category").committed_spend_PKR.sum().sort_values(ascending=False).head(8).reset_index()
-    right.markdown("**Spend by supplier category**")
-    right.altair_chart(bar(sp.assign(spend_m=sp.committed_spend_PKR / 1e6), "spend_m", "category", PLUM, "PKR million"),
+    grp = "category" if sel_cat == "All categories" else "supplier_name"
+    sp = Fp.groupby(grp).committed_spend_PKR.sum().sort_values(ascending=False).head(8).reset_index()
+    right.markdown("**Spend by supplier category**" if grp == "category" else f"**Spend by supplier · {sel_cat}**")
+    right.altair_chart(bar(sp.assign(spend_m=sp.committed_spend_PKR / 1e6), "spend_m", grp, PLUM, "PKR million"),
                        width="stretch", theme=None)
+
+    question("Rs", "Payment terms and discount opportunities", "KPIs: all suppliers · chart follows the category filter")
+    c = st.columns(4)
+    kpi(c[0], "Early-payment discounts missed", f"PKR {k('Early-payment discount leakage') * 1e3:,.0f}k", "2/10 Net 30 terms not used · 2 years", "amber")
+    kpi(c[1], "Volume discounts not applied", f"PKR {k('Volume discount not applied on invoice') * 1e3:,.0f}k", f"PKR {k('of which still unrecovered (open)') * 1e3:,.0f}k still to recover", "amber")
+    kpi(c[2], "Payments after due date", f"{k('Payments after due date'):.1f}%", "Of payment allocations · supplier goodwill risk", "amber")
+    kpi(c[3], "Overdue payables", f"PKR {k('Overdue balance at cut-off') * 1e3:,.0f}k", "Open and past due at cut-off", "amber")
+    pt = Fp.groupby("payment_terms").committed_spend_PKR.sum().sort_values(ascending=False).reset_index()
+    left, right = st.columns([3, 2])
+    left.markdown("**Spend by payment terms**")
+    left.altair_chart(bar(pt.assign(spend_m=pt.committed_spend_PKR / 1e6), "spend_m", "payment_terms", BLUE, "PKR million"), width="stretch", theme=None)
+    right.markdown("""
+**Actions**
+- Pay **2/10 Net 30** invoices within 10 days: 2% off with no extra cost.
+- Check every invoice against the agreed volume discount before paying.
+- Clear overdue payables first with suppliers rated A and B, to protect priority.
+""")
 
     with st.expander("Supplier scorecard (lowest score first)"):
         t = SCORE.sort_values("score_0_100")[["supplier_name", "category", "spend_PKR", "otif_pct", "quality_accept_pct", "score_0_100", "grade"]].copy()
@@ -603,7 +649,15 @@ with inv:
     right.caption("Covered < lead time means an order must be placed now. Move the demand or lead-time slider to see it change.")
 
     question("S", "Stock health", "days of cover on hand vs supplier lead time")
-    h = P.copy()
+    fi1, fi2 = st.columns(2)
+    f_cls = fi1.multiselect("Criticality class", ["A", "B", "C"], default=["A", "B", "C"], key="f_cls")
+    types = sorted(P.type.unique())
+    f_typ = fi2.multiselect("Material type", types, default=types, key="f_typ")
+    PF = P[P.criticality_class.isin(f_cls) & P.type.isin(f_typ)]
+    if PF.empty:
+        st.info("No materials match these filters.")
+        PF = P
+    h = PF.copy()
     h["label"] = h.name.str.replace(" - empty, purchased", "", regex=False) + " (" + h.criticality_class + ")"
     h["cover"] = h.days_cover.clip(lower=0.6, upper=60)   # tiny stub so zero stock is still visible
     ORDER = list(h.sort_values("days_cover").label)
@@ -622,15 +676,31 @@ with inv:
                     width="stretch", theme=None)
     st.caption("Dark tick = supplier lead time. A bar shorter than its tick means stock runs out before a new order could arrive. (A/B/C) = criticality.")
 
-    ex = P[P.status != "OK"].sort_values("days_cover")
+    ex = PF[PF.status != "OK"].sort_values("days_cover")
     st.markdown(f"**Exceptions: {len(ex)} materials need attention**")
     if len(ex):
         t = ex[["name", "criticality_class", "status", "closing_qty", "on_order_qty", "uom", "days_cover", "L", "SS", "ROP", "order_qty_now"]].copy()
         t.columns = ["Material", "Class", "Action", "On hand", "On order", "Unit", "Days of cover", "Lead time (d)", "Safety stock", "Reorder point", "Order qty now"]
         table(t, **{c_: "%.1f" for c_ in ["On hand", "On order", "Days of cover", "Safety stock", "Reorder point", "Order qty now"]} | {"Lead time (d)": "%.0f"})
+    question("X", "Excess and slow-moving stock", "working capital that could be released")
+    xs = PF.copy()
+    xs["max_level"] = xs.ROP + xs.Q
+    xs["excess_qty"] = (xs.closing_qty - xs.max_level).clip(lower=0)
+    xs["excess_PKR"] = xs.excess_qty * xs.std_cost_PKR
+    xs["slow"] = xs.days_cover > 60
+    flag = xs[(xs.excess_qty > 0) | xs.slow].sort_values("excess_PKR", ascending=False)
+    c = st.columns(3)
+    kpi(c[0], "Materials above maximum level", f"{(xs.excess_qty > 0).sum()}", "On hand > reorder point + order size", "amber" if (xs.excess_qty > 0).any() else "green")
+    kpi(c[1], "Excess stock value", f"PKR {xs.excess_PKR.sum() / 1e3:,.0f}k", "Cash tied up above the policy maximum", "amber" if xs.excess_PKR.sum() > 0 else "green")
+    kpi(c[2], "Slow-moving (> 60 days of cover)", f"{int(xs.slow.sum())}", "Review order sizes and MOQs", "amber" if xs.slow.any() else "green")
+    if len(flag):
+        t = flag[["name", "criticality_class", "type", "closing_qty", "uom", "days_cover", "max_level", "excess_qty", "excess_PKR"]].copy()
+        t.columns = ["Material", "Class", "Type", "On hand", "Unit", "Days of cover", "Max level", "Excess qty", "Excess (PKR)"]
+        table(t, **{"On hand": "%.1f", "Days of cover": "%.0f", "Max level": "%.1f", "Excess qty": "%.1f", "Excess (PKR)": "%,.0f"})
+        st.caption("Action: pause replenishment for excess items, lower order sizes or MOQs for slow movers, and move stock between DCs before writing off.")
     with st.expander("All materials and the live policy"):
         st.markdown(f"SS = z·√(L·σd² + d²·σL²) · ROP = d·L + SS · z(A) = {ZMAP[S.svc]:.2f}, z(B/C) = {ZMAP[S.svc_bc]:.2f}")
-        t = P[["material_id", "name", "criticality_class", "status", "closing_qty", "on_order_qty", "d", "days_cover", "SS", "ROP", "Q"]].copy()
+        t = PF[["material_id", "name", "criticality_class", "status", "closing_qty", "on_order_qty", "d", "days_cover", "SS", "ROP", "Q"]].copy()
         t.columns = ["ID", "Material", "Class", "Action", "On hand", "On order", "Daily use", "Days of cover", "Safety stock", "Reorder point", "Order size"]
         table(t, **{c_: "%.1f" for c_ in ["On hand", "On order", "Daily use", "Days of cover", "Safety stock", "Reorder point", "Order size"]})
     st.caption("Inventory −10% challenge: lowering service level alone saves about 8%. Reaching 10% also needs smaller orders on B/C items. "
