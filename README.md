@@ -90,7 +90,7 @@ AI tools (including Claude) were used to help write and debug code, structure no
 ## 👥 Contributions
 | Name | Contribution |
 |---|---|
-| Syeda Ayesha | Everything was verified  |
+| Syeda Ayesha | problem framing, data generation and validation, forecasting (M1), inventory policy and BOM (M2), network MILP (M3), procurement analytics (M4), Risk & ESG, ML model comparison, Control Tower dashboard, documentation. AI-assisted code was reviewed and verified by me |
 
 ## ▶️ Run it locally
 ```bash
